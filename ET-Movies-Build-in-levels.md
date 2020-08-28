@@ -18,10 +18,13 @@ Here are the fields that will be exported for a movie:
                 "View Count", "Last Viewed at",
                 "Tagline", "Release Date", "Writers",
                 "Country", "Duration", "Directors",
-                "Roles", "Audience Rating", "User Rating"
-            ],
-            "level3": [
-                "Media ID", "Title", "Sort title", 
+                "Roles", "Audience Rating", "User Rating
+
+
+### level3
+* Media ID
+* Title
+Sort title", 
                 "Studio", "Content Rating", "Year",
                 "Rating", "Summary",
                 "View Count", "Last Viewed at",
@@ -41,9 +44,12 @@ Here are the fields that will be exported for a movie:
                 "MetaData Language", "Poster url",
                 "Art url", "Chapter Source",
                 "Chapter Title", "Chapter Count"
-            ],
-            "level4": [
-                "Media ID", "Title", "Sort title", 
+
+
+### level4
+* Media ID
+* Title
+* Sort title", 
                 "Studio", "Content Rating", "Year",
                 "Rating", "Summary",
                 "View Count", "Last Viewed at",
