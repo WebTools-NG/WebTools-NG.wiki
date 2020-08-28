@@ -97,22 +97,31 @@ All of above, as well as
 * Video Stream Color Trc
 * Video Stream Cabac
 * Video Stream Anamorphic
-*Video Stream Language Code", "Video Stream Language",
-                "Video Stream Bitrate", "Video Stream Bit Depth",
-                "Video Stream Duration", "Video Stream Required Bandwidths",
-                "Video Stream Level", "Audio Stream Selected",
-                "Audio Stream Default", "Audio Stream Codec",
-                "Audio Stream Index", "Audio Stream Channels",
-                "Audio Stream Bitrate", "Audio Stream Language",
+*Video Stream Language Code
+* Video Stream Language
+* Video Stream Bitrate
+* Video Stream Bit Depth
+* Video Stream Duration
+* Video Stream Required Bandwidths
+* Video Stream Level
+* Audio Stream Selected
+* Audio Stream Default
+* Audio Stream Codec
+* Audio Stream Index
+* Audio Stream Channels
+* Audio Stream Bitrate
+* Audio Stream Language
 * Audio Stream Language Code
 * Audio Stream Audio Channel Layout
 * Audio Stream Bit Depth
 * Audio Stream Bitrate Mode
 * Audio Stream Codec ID
-* Audio Stream Duration",
-                "Audio Stream Profile","Audio Stream Sampling Rate",
-                "Audio Stream Required Bandwidths",
-                "Subtitle Stream Codec", "Subtitle Stream Language",
+* Audio Stream Duration
+* Audio Stream Profile
+* Audio Stream Sampling Rate
+* Audio Stream Required Bandwidths
+* Subtitle Stream Codec
+* Subtitle Stream Language
 * Subtitle Stream Language Code
 * Subtitle Stream Codec ID
 * Subtitle Stream Format
