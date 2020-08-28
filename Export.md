@@ -11,10 +11,12 @@ To configure the Export tool module click on settings (displayed under the Expor
 
 ***
 
-1. Default "Original Title" to "Title", if empty -- This setting allows Export to use the Title in place of the Original Title if the Original Title is blank.
+1. Default "Original Title" to "Title", if empty -- This setting allows Export to use Title if the Original Title is blank.
 2. Default "Sort Title" to "Title", if empty -- This setting allows Export to use Title if the Sort Title is blank.
-3. Autosize column (xlsx only) -- This setting allows the column width to be automatically set in the output file. This only applies if you are outputting to an .xlsx file.
-4. Autosize row (xlsx only) -- This setting allows the row height to be automatically set in the output file. This only applies if you are outputting to an .xlsx file.
+3. Autosize column (xlsx only) -- This setting allows the column width to be automatically set in the output file.
+4. Autosize row (xlsx only) -- This setting allows the row height to be automatically set in the output file.
+
+**Note:** (xlsx only) -- the setting only applies if you are outputting to an .xlsx file.
 
 ***
 
