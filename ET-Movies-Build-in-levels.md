@@ -75,12 +75,17 @@ All of above, as well as
 All of above, as well as
 
 * Video Stream Title
-* Video Stream Default", "Video Stream Index",
-                "Video Stream Pixel Format", "Video Stream Profile", 
-                "Video Stream Ref Frames", "Video Stream Scan Type", 
-                "Video Stream Stream Identifier", "Video Stream Width",
-                "Video Stream Pixel Aspect Ratio", "Video Stream Height",
-                "Video Stream Has Scaling Matrix", "Video Stream Frame Rate Mode",
+* Video Stream Default
+* Video Stream Index
+* Video Stream Pixel Format
+* Video Stream Profile
+* Video Stream Ref Frames
+* Video Stream Scan Type
+* Video Stream Stream Identifier
+* Video Stream Width
+* Video Stream Pixel Aspect Ratio
+* Video Stream Height
+* Video Stream Has Scaling Matrix", "Video Stream Frame Rate Mode",
                 "Video Stream Frame Rate", "Video Stream Codec",
                 "Video Stream Codec ID", "Video Stream Chroma Sub Sampling",
                 "Video Stream Color Primaries", "Video Stream Color Range",
