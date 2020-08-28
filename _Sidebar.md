@@ -1,4 +1,4 @@
-## WebTools-NG 4 Plex Media Server
+## WebTools-NG for Plex Media Server
 * [[Home|Home]]
 * [[About WebTools-NG|About]]
 * [[Installing WebTools-NG|Install]]
