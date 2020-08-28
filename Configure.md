@@ -6,4 +6,4 @@ To configure the Export tools module, see this page.
 
 ***
 
-[[Back|Home]] | [[Next|Install]]
+[[Back|Install]] | [[Next|Export]]
