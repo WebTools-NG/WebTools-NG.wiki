@@ -34,17 +34,29 @@ All of above, as well as
 * Extras
 * Extras-behindthescenes
 * Extras-deleted
-* Extras-featurette", "Extras-interview",
-                "Extras-scene", "Extras-short",
-                "Extras-trailer", "Collections",
-                "Original Title", "Added", "Updated",
-                "Audio Languages", "Audio Title",
-                "Subtitle Languages", "Subtitle Title",
-                "Subtitle Codec", "Subtitle Forced",
-                "Accessible", "Exists", "MetaDB Link",
-                "MetaData Language", "Poster url",
-                "Art url", "Chapter Source",
-                "Chapter Title
+* Extras-featurette
+* Extras-interview
+* Extras-scene
+* Extras-short
+* Extras-trailer
+* Collections
+* Original Title
+* Added
+* Updated
+* Audio Languages
+* Audio Title
+* Subtitle Languages
+* Subtitle Title
+* Subtitle Codec
+* Subtitle Forced
+* Accessible
+* Exists
+* MetaDB Link
+* MetaData Language
+* Poster url
+* Art url
+* Chapter Source
+* Chapter Title
 * Chapter Count
 
 
