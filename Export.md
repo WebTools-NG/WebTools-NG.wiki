@@ -1,6 +1,15 @@
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/WebTools-48x48.png) Export tool module
 
-To configure the Export tool module click on settings (displayed under the Export tool module menu item when Export is selected.
+To configure the Export tool module click on settings (displayed under the Export tool module menu item when Export is selected. First, make sure you have selected a server to work with. Then, select which library you wish to output from the Select Media drop down menu.
+
+Next, select the level of output you wish to have from the Export Level drop down menu.
+
+### Level 1
+### Level 2
+### Level 3
+### Level 4
+### Level 5
+### Level 6
 
 ***
 
