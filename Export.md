@@ -4,12 +4,9 @@ To configure the Export tool module click on settings (displayed under the Expor
 
 Next, select the level of output you wish to have from the Export Level drop down menu.
 
-### Level 1
-### Level 2
-### Level 3
-### Level 4
-### Level 5
-### Level 6
+### Build-in levels
+To see the Build-in levels, look [here](https://github.com/WebTools-NG/WebTools-NG/wiki/ET-Movies-Build-in-levels)
+
 
 ***
 
