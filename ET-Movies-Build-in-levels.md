@@ -53,12 +53,14 @@ All of above, as well as
 
 * Video Resolution
 * Bitrate
-* Width", "Height", "Aspect Ratio",
-                "Audio Channels", "Audio Codec",
-                "Video Codec", "Container",
-                "Video FrameRate"               
-            ],
-
+* Width
+* Height
+* Aspect Ratio
+* Audio Channels
+* Audio Codec
+* Video Codec
+* Container
+* Video FrameRate
 
 ### level5
 All of above, as well as
