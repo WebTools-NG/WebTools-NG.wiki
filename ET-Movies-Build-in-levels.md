@@ -107,5 +107,5 @@ All of above, as well as
                 "Subtitle Stream Language Code", "Subtitle Stream Codec ID",
                 "Subtitle Stream Format", "Subtitle Stream Title",
                 "Subtitle Stream Selected", 
-                "Subtitle Stream Required Bandwidths",
-                "Subtitle Header Compression"
+* Subtitle Stream Required Bandwidths
+* Subtitle Header Compression
