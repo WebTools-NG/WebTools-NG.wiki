@@ -64,12 +64,16 @@ All of above, as well as
 All of above, as well as
 
 * Part File Combined
-* Part File", "Part File Path", "Part Size",
-                "Part Size as Bytes", "Part Indexed",
-                "Part Duration", "Part Container",
-                "Part Optimized for Streaming",
-                "Part Deep Analysis Version",
-                "Required Bandwidths"
+* Part File
+* Part File Path
+* Part Size
+* Part Size as Bytes
+* Part Indexed
+* Part Duration
+* Part Container
+* Part Optimized for Streaming
+* Part Deep Analysis Version
+* Required Bandwidths
 
 ### level6
 All of above, as well as
