@@ -1,3 +1,25 @@
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/WebTools-820x512.png)
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/WebTools-48x48.png) Welcome to the WebTools Help Wiki!
 
-# Welcome to the WebTools-NG wiki!
+![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/WebTools-820x512.png)
+
+[![GitHub issues](https://img.shields.io/github/issues/ukdtom/WebTools.bundle.svg?style=flat)](https://github.com/ukdtom/WebTools.bundle/issues)
+[![Release](https://img.shields.io/github/release/ukdtom/WebTools.bundle.svg?style=flat)](https://github.com/ukdtom/WebTools.bundle/releases/latest)
+[![Download latest release](https://img.shields.io/github/downloads/ukdtom/WebTools.bundle/latest/total.svg)](https://github.com/ukdtom/WebTools.bundle/releases/latest)
+[![Download total](https://img.shields.io/github/downloads/ukdtom/WebTools.bundle/total.svg)](https://github.com/ukdtom/WebTools.bundle/releases)
+[![master](https://img.shields.io/badge/master-stable-green.svg?maxAge=2592000)]()
+![Maintenance](https://img.shields.io/badge/Maintained-Yes-green.svg)
+
+***
+
+
+WebTools-NG is a plug-in designed to help users of Plex Media Server, organise and maintain their media and server.
+
+**Note:** Before using WebTools-NG, you must have a fully installed and working Plex Media Server installation. To download and to configure Plex Media Server, see the support pages at [Plex](https://support.plex.tv/hc/en-us).
+
+A huge thanks goes to our friends @ [POEditor](https://poeditor.com), since they kindly provided us with a [translation site](https://poeditor.com/join/project/8uRxEmAE4M) for free, since WebTools-NG is an Open-Source project
+
+**Note:** If you find any mistakes or omissions in this wiki, please alert [trumpy81](https://forums.plex.tv/u/trumpy81/summary), thanks!
+
+***
+
+[[Next|About]]
