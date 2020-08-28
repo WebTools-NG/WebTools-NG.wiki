@@ -1,4 +1,4 @@
-## WebTools-NG 4 Plex
+## WebTools-NG
 * [[Home|Home]]
 * [[About WebTools-NG|About]]
 * [[Installing WebTools-NG|Install]]
