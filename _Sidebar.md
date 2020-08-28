@@ -1,30 +1,19 @@
 ## WebTools 4 Plex
 * [[Home|Home]]
-* [[About WebTools|About]]
-* [[Installing WebTools|Install]]
-* [[Configure WebTools|Configure]]
-* [[Locating WebTools|Locate-WT]]
+* [[About WebTools-NG|About]]
+* [[Installing WebTools-NG|Install]]
+* [[Configure WebTools-NG|Configure]]
 
 ### Tools
-* [[Subtitles|Subs]]
-* [[Logs (PMS)|Logs]]
-* [[UAS (Unsupported App Store)|UAS]]
-* [[Find Media|FindMedia]]
-* [[Playlist|Playlists]]
-* [[TechInfo|TechInfo]]
+* [[Export|Export]]
 
 ### Options
 * [[Language|Language]]
 * [[About Us|About Us]]
-* [[Theme|Themes]]
-* [[Change Log|Change-Log]]
-* [[Factory Reset|Reset]]
-* [[Logout|Logout]]
 
 ### Help
-* [[WT Forum|WT-Forum]]
-* [[WT Github|WT-Github]]
-* [[WT Online Help|WT-Manual]]
+* [[WT-NG Forum|WT-NG-Forum]]
+* [[WT-NG Github|WT-Github]]
 * [[Known Issues|Known-Issues]]
 * [[FAQ|FAQ]]
 
@@ -39,6 +28,3 @@
 
 ### License
 * [[License|License]]
-
-## Beta
-* [[Beta program|Beta]]
