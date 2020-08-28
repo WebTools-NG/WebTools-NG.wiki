@@ -44,104 +44,38 @@ All of above, as well as
                 "Accessible", "Exists", "MetaDB Link",
                 "MetaData Language", "Poster url",
                 "Art url", "Chapter Source",
-                "Chapter Title", "Chapter Count"
+                "Chapter Title
+* Chapter Count
 
 
 ### level4
-* Media ID
-* Title
-* Sort title", 
-                "Studio", "Content Rating", "Year",
-                "Rating", "Summary",
-                "View Count", "Last Viewed at",
-                "Tagline", "Release Date", "Writers",
-                "Country", "Duration", "Directors",
-                "Roles", "Audience Rating", "User Rating",
-                "Labels", "Locked Fields", "Extras",
-                "Extras-behindthescenes", "Extras-deleted",
-                "Extras-featurette", "Extras-interview",
-                "Extras-scene", "Extras-short",
-                "Extras-trailer", "Collections",
-                "Original Title", "Added", "Updated",
-                "Audio Languages", "Audio Title",
-                "Subtitle Languages", "Subtitle Title",
-                "Subtitle Codec", "Subtitle Forced",
-                "Accessible", "Exists", "MetaDB Link",
-                "MetaData Language", "Poster url",
-                "Art url", "Chapter Source",
-                "Chapter Title", "Chapter Count",
-                "Video Resolution", "Bitrate",
-                "Width", "Height", "Aspect Ratio",
+All of above, as well as
+
+* Video Resolution
+* Bitrate
+* Width", "Height", "Aspect Ratio",
                 "Audio Channels", "Audio Codec",
                 "Video Codec", "Container",
                 "Video FrameRate"               
             ],
-            "level5": [
-                "Media ID", "Title", "Sort title", 
-                "Studio", "Content Rating", "Year",
-                "Rating", "Summary",
-                "View Count", "Last Viewed at",
-                "Tagline", "Release Date", "Writers",
-                "Country", "Duration", "Directors",
-                "Roles", "Audience Rating", "User Rating",
-                "Labels", "Locked Fields", "Extras",
-                "Extras-behindthescenes", "Extras-deleted",
-                "Extras-featurette", "Extras-interview",
-                "Extras-scene", "Extras-short",
-                "Extras-trailer", "Collections",
-                "Original Title", "Added", "Updated",
-                "Audio Languages", "Audio Title",
-                "Subtitle Languages", "Subtitle Title",
-                "Subtitle Codec", "Subtitle Forced",
-                "Accessible", "Exists", "MetaDB Link",
-                "MetaData Language", "Poster url",
-                "Art url", "Chapter Source",
-                "Chapter Title", "Chapter Count",
-                "Video Resolution", "Bitrate",
-                "Width", "Height", "Aspect Ratio",
-                "Audio Channels", "Audio Codec",
-                "Video Codec", "Container",
-                "Video FrameRate", "Part File Combined",
-                "Part File", "Part File Path", "Part Size",
+
+
+### level5
+All of above, as well as
+
+* Part File Combined
+* Part File", "Part File Path", "Part Size",
                 "Part Size as Bytes", "Part Indexed",
                 "Part Duration", "Part Container",
                 "Part Optimized for Streaming",
                 "Part Deep Analysis Version",
                 "Required Bandwidths"
-            ],
-            "level6": [
-                "Media ID", "Title", "Sort title", 
-                "Studio", "Content Rating", "Year",
-                "Rating", "Summary",
-                "View Count", "Last Viewed at",
-                "Tagline", "Release Date", "Writers",
-                "Country", "Duration", "Directors",
-                "Roles", "Audience Rating", "User Rating",
-                "Labels", "Locked Fields", "Extras",
-                "Extras-behindthescenes", "Extras-deleted",
-                "Extras-featurette", "Extras-interview",
-                "Extras-scene", "Extras-short",
-                "Extras-trailer", "Collections",
-                "Original Title", "Added", "Updated",
-                "Audio Languages", "Audio Title",
-                "Subtitle Languages", "Subtitle Title",
-                "Subtitle Codec", "Subtitle Forced",
-                "Accessible", "Exists", "MetaDB Link",
-                "MetaData Language", "Poster url",
-                "Art url", "Chapter Source",
-                "Chapter Title", "Chapter Count",
-                "Video Resolution", "Bitrate",
-                "Width", "Height", "Aspect Ratio",
-                "Audio Channels", "Audio Codec",
-                "Video Codec", "Container",
-                "Video FrameRate", "Part File Combined",
-                "Part File", "Part File Path", "Part Size",
-                "Part Size as Bytes", "Part Indexed",
-                "Part Duration", "Part Container",
-                "Part Optimized for Streaming",
-                "Part Deep Analysis Version",
-                "Required Bandwidths", "Video Stream Title",
-                "Video Stream Default", "Video Stream Index",
+
+### level6
+All of above, as well as
+
+* Video Stream Title
+* Video Stream Default", "Video Stream Index",
                 "Video Stream Pixel Format", "Video Stream Profile", 
                 "Video Stream Ref Frames", "Video Stream Scan Type", 
                 "Video Stream Stream Identifier", "Video Stream Width",
