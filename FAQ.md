@@ -9,7 +9,7 @@
     * We made it work with plex.tv auth, but need help with the rest
 * Where are my local settings stored
   * In the App, you'll find a top menu that allows you to open the log directory.
-    * Go one directory up
+  * Go one directory up
 * Do you log anything from me
   * Nope, all logs are kept on your workstation, so it's your call to post logs if asked for them
 * Is this safe
