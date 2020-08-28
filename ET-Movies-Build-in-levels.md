@@ -15,9 +15,15 @@ Here are the fields that will be exported for a movie:
 
 * View Count
 * Last Viewed at
-* Tagline", "Release Date", "Writers",
-                "Country", "Duration", "Directors",
-                "Roles", "Audience Rating", "User Rating
+* Tagline
+* Release Date
+* Writers
+* Country
+* Duration
+* Directors
+* Roles
+* Audience Rating
+* User Rating
 
 
 ### level3
