@@ -1,6 +1,6 @@
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/WebTools-48x48.png) About WebTools-NG 
 
-WebTools-NG is a standalone program for Windows and Linux, that contains a handy module that will assist you in Maintaining a [Plex Media Server](https://www.plex.tv/)
+WebTools-NG is a standalone program for Windows and Linux, that contains handy modules that will assist you in Maintaining a [Plex Media Server](https://www.plex.tv/)
 
 Tool Modules currently available in WebTools-NG include:
 
