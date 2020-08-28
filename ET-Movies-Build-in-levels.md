@@ -11,12 +11,11 @@ Here are the fields that will be exported for a movie:
 * Summary
 
 ### level2
-* Media ID
-* Title", "Sort title", 
-                "Studio", "Content Rating", "Year",
-                "Rating", "Summary",
-                "View Count", "Last Viewed at",
-                "Tagline", "Release Date", "Writers",
+  All of above, as well as
+
+* View Count
+* Last Viewed at
+* Tagline", "Release Date", "Writers",
                 "Country", "Duration", "Directors",
                 "Roles", "Audience Rating", "User Rating
 
