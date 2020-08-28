@@ -10,4 +10,4 @@ Download for Linux
 
 ***
 
-[[Back|Home]] | [[Next|Configure]]
+[[Back|About]] | [[Next|Configure]]
