@@ -27,18 +27,14 @@ Here are the fields that will be exported for a movie:
 
 
 ### level3
-* Media ID
-* Title
-Sort title", 
-                "Studio", "Content Rating", "Year",
-                "Rating", "Summary",
-                "View Count", "Last Viewed at",
-                "Tagline", "Release Date", "Writers",
-                "Country", "Duration", "Directors",
-                "Roles", "Audience Rating", "User Rating",
-                "Labels", "Locked Fields", "Extras",
-                "Extras-behindthescenes", "Extras-deleted",
-                "Extras-featurette", "Extras-interview",
+All of above, as well as
+
+* Labels
+* Locked Fields
+* Extras
+* Extras-behindthescenes
+* Extras-deleted
+* Extras-featurette", "Extras-interview",
                 "Extras-scene", "Extras-short",
                 "Extras-trailer", "Collections",
                 "Original Title", "Added", "Updated",
