@@ -15,7 +15,7 @@
 * [[WT-NG Forum|WT-NG-Forum]]
 * [[WT-NG Github|WT-Github]]
 * [[Known Issues|Known-Issues]]
-* [[FAQ|FAQ]]
+* [[FAQ: Frequently asked Questions|FAQ]]
 
 ### Credits
 * [[Credits|Credits]]
