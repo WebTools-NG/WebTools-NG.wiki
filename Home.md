@@ -12,7 +12,7 @@
 ***
 
 
-WebTools-NG is a plug-in designed to help users of Plex Media Server, organise and maintain their media and server.
+WebTools-NG is a standalone program designed to help users of Plex Media Server, organise and maintain their media and server.
 
 **Note:** Before using WebTools-NG, you must have a fully installed and working Plex Media Server installation. To download and to configure Plex Media Server, see the support pages at [Plex](https://support.plex.tv/hc/en-us).
 
