@@ -16,7 +16,7 @@ WebTools-NG is a standalone program designed to help users of Plex Media Server,
 
 **Note:** Before using WebTools-NG, you must have a fully installed and working Plex Media Server installation. To download and to configure Plex Media Server, see the support pages at [Plex](https://support.plex.tv/hc/en-us).
 
-A huge thanks goes to our friends @ [POEditor](https://poeditor.com), since they kindly provided us with a [translation site](https://poeditor.com/join/project/8uRxEmAE4M) for free, since WebTools-NG is an Open-Source project
+A huge thanks goes to our friends @ [POEditor](https://poeditor.com), since they kindly provided us with a [translation site](https://poeditor.com/join/project?hash=yFjdfkDfup) for free, since WebTools-NG is an Open-Source project
 
 **Note:** If you find any mistakes or omissions in this wiki, please alert [trumpy81](https://forums.plex.tv/u/trumpy81/summary), thanks!
 
