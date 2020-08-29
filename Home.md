@@ -18,7 +18,7 @@
 
 A huge thanks goes to our friends @ [POEditor](https://poeditor.com), they kindly provided us with a [translation site](https://poeditor.com/join/project?hash=yFjdfkDfup) for free, since WebTools-NG is an Open-Source project
 
-**Note:** If you find any mistakes or omissions in this wiki, please alert [trumpy81](https://forums.plex.tv/u/trumpy81/summary), thanks!
+**Note:** If you find any mistakes or omissions in this Wiki, please alert [trumpy81](https://forums.plex.tv/u/trumpy81/summary), thanks!
 
 ***
 
