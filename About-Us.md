@@ -16,7 +16,7 @@ Him too --> Casper (aka [CPSO](https://forums.plex.tv/u/CPSO/summary)), a Plex c
 
 ***
 
-The Wiki was tossed together by trumpy81 (some bum on the Plex forums).
+The Wiki was tossed together by [trumpy81](https://forums.plex.tv/u/trumpy81/summary) (some bum on the Plex forums).
 
 Language translations are provided by our friends @ [POEditor](https://poeditor.com)
 
