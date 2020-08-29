@@ -2,7 +2,9 @@
 
 Before you can use WebTools-NG you need to sign in. A Sign in with plex.tv dialogue will open and you can enter your Plex username and password. For security reasons, the password will NOT be saved.
 
-The username will be saved if you enable the Save Username checkbox, but you will need to enter the password each time you open WebTools-NG. We apologise for this minor inconvenience, but in this day and age we found it necessary to implement things this way to keep you and your Plex Media Server safe.
+The username will be saved if you enable the Save Username checkbox, but you will need to enter the password each time you open WebTools-NG.
+
+We apologise for this minor inconvenience, but in this day and age we found it necessary to implement things this way to keep you and your Plex Media Server safe.
 
 *** 
 
