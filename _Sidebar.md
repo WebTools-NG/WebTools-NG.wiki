@@ -20,5 +20,5 @@
 ### Contact
 * [[Contact|Contact]]
 
-### License
-* [[License|License]]
+### Licenses
+* [[Licenses|Licenses]]
