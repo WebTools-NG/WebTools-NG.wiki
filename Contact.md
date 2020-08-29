@@ -2,4 +2,4 @@
 
 ***
 
-[[Back|FAQ]] | [[Next|License]]
+[[Back|About Us]] | [[Next|Licenses]]
