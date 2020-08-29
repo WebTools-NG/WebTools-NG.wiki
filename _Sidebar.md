@@ -17,12 +17,6 @@
 * [[Known Issues|Known-Issues]]
 * [[FAQ: Frequently asked Questions|FAQ]]
 
-### Credits
-* [[Credits|Credits]]
-
-### Developer
-* [[Developer|Developer]]
-
 ### Contact
 * [[Contact|Contact]]
 
