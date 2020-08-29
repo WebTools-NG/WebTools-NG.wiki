@@ -32,5 +32,9 @@ OttoKerner
 
 ***
 
+From everyone here, thank you for using WebTools-NG. We hope you enjoy it and find it useful. :)
+
+***
+
 [[Back|Language]] | [[Next|Contact]]
 
