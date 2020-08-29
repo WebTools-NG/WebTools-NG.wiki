@@ -6,7 +6,7 @@
   * You need to sign-in so we can gather a list of the servers you own
 * Why can't I use Google or other Authentication to sign-in
   * Because we are stupid ;)
-    * We made it work with plex.tv auth, but need help with the rest
+    * We made it work with plex.tv authentication, but need help with the rest
 * Where are my local settings stored
   * In the App, you'll find a top menu that allows you to open the log directory.
   * Go one directory up
