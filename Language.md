@@ -15,3 +15,8 @@ If that is the case, then perhaps you could contribute to making WebTools-NG bet
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/Translator.png)
 
 We wish to thank you in advance for helping to make WebTools-NG the best app on the web, besides Plex Media Server of course ;)
+
+***
+
+[[Back|Export]] | [[Next|About Us]]
+
