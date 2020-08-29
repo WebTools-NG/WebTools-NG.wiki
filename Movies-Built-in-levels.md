@@ -1,5 +1,5 @@
 Here are the fields that will be exported for a movie:
-Level 1
+### Level 1
 
     Media ID
     Title
@@ -10,7 +10,7 @@ Level 1
     Rating
     Summary
 
-level2
+### Level 2
 
 All of above, as well as
 
@@ -26,7 +26,7 @@ All of above, as well as
     Audience Rating
     User Rating
 
-level3
+### Level 3
 
 All of above, as well as
 
@@ -60,7 +60,7 @@ All of above, as well as
     Chapter Title
     Chapter Count
 
-level4
+### Level 4
 
 All of above, as well as
 
@@ -75,7 +75,7 @@ All of above, as well as
     Container
     Video FrameRate
 
-level5
+### Level 5
 
 All of above, as well as
 
@@ -91,7 +91,7 @@ All of above, as well as
     Part Deep Analysis Version
     Required Bandwidths
 
-level6
+### Level 6
 
 All of above, as well as
 
