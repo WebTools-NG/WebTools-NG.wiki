@@ -2,9 +2,9 @@
 
 About who?
 
-OH, Us ... hmmm ... not much to say here, move along ... lol
+Oh, Us ... hmmm ... not much to say here, move along ... lol
 
-OH OK ... WebTools-NG was brought to you by:
+Oh OK ... WebTools-NG was brought to you by:
 
 Him
 
