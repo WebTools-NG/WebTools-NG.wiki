@@ -17,5 +17,5 @@
 
 ***
 
-[[Back|Known Issues]] | [[Next|Credits]]
+[[Back|Known Issues]] | [[Next|Contact]]
 
