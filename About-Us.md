@@ -30,8 +30,6 @@ dane22
 
 OttoKerner
 
-trumpy81
-
 ***
 
 [[Back|Language]] | [[Next|Contact]]
