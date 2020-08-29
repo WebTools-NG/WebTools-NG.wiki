@@ -13,7 +13,7 @@
 
 ### Help
 * [[WT-NG Forum|WT-NG-Forum]]
-* [[WT-NG Github|WT-Github]]
+* [[WT-NG Github|WT-NG-Github]]
 * [[Known Issues|Known-Issues]]
 * [[FAQ: Frequently asked Questions|FAQ]]
 
