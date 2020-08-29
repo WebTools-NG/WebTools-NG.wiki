@@ -1,6 +1,6 @@
-# Export-Tools built-in levels
+# Export Tools built-in levels
 
-Export-Tools comes with some default levels, that you can export
+Export Tools comes with some default levels, that you can export
 
 * [Movies](Movies-Built-in-levels)
 * Shows
