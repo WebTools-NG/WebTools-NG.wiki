@@ -1,4 +1,6 @@
-# This is an ongoing list of questions we get all the time
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/WebTools-48x48.png) FAQ (Frequently Asked Questions)
+
+This is an ongoing list of questions we get all the time
 
 * What is WebTools-NG
   * See [here](About)
