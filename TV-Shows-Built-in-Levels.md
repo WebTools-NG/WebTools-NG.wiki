@@ -2,5 +2,5 @@
 
 ***
 
-[[Back|Movies-Built-in-levels]] | [[Next|Install]]
+[[Back|Movies-Built-in-levels]] | [[Next|Episodes Built-in Levels]]
 
