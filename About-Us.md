@@ -12,7 +12,7 @@ Him --> Tommy (aka [dane22](https://forums.plex.tv/u/dane22/summary)), a Plex co
 
 and 
 
-Him too --> Casper (aka [CPSO](https://forums.plex.tv/u/CPSO/summary)), a Plex community member (CPSO on GitHub)
+Him too --> Casper (aka [CPSO](https://forums.plex.tv/u/CPSO/summary)), a Plex community member ([CPSO](https://github.com/CPSO) on GitHub)
 
 ***
 
