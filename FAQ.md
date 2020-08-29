@@ -4,7 +4,7 @@
   * See [here](About)
 * Why do I need to sign-in towards plex.tv
   * You need to sign-in so we can gather a list of the servers you own
-* Why can't I use like Google Auth to sign-in
+* Why can't I use Google Authentication to sign-in
   * Because we are stupid ;)
     * We made it work with plex.tv auth, but need help with the rest
 * Where are my local settings stored
@@ -13,4 +13,4 @@
 * Do you log anything from me
   * Nope, all logs are kept on your workstation, so it's your call to post logs if asked for them
 * Is this safe
-  * We hope/think so, since everything is done using Plex Auth
+  * We hope/think so, since everything is done using Plex Authentication
