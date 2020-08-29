@@ -13,3 +13,8 @@ and
 Him too
 
 The Wiki was tossed together by trumpy81 (some bum on the Plex forums).
+
+***
+
+[[Back|Language]] | [[Next|WT-NG Forum]]
+
