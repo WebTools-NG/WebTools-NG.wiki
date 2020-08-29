@@ -5,9 +5,9 @@ To configure the Export tool module click on settings (displayed under the Expor
 Next, select the level of output you wish to have from the Export Level drop down menu.
 
 ### Levels
-To see the Build-in levels, look [here](https://github.com/WebTools-NG/WebTools-NG/wiki/Export-Tools-Built-in-defined-levels)
+To see the Built-in levels, go [here](https://github.com/WebTools-NG/WebTools-NG/wiki/Export-Tools-Built-in-defined-levels)
 
-To see howto create a custom level, look [here]()
+To see how to create a custom level, go [here]()
 
 
 ***
