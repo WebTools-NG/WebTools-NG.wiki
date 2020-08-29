@@ -1,6 +1,8 @@
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/WebTools-48x48.png) Licenses
 
-Yep, we have some, but they are top secret ... lol
+License for this app is `Mozilla Public License 2.0`
+
+You can read it [here](https://github.com/WebTools-NG/WebTools-NG/blob/master/LICENSE)
 
 ***
 
