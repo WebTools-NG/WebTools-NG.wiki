@@ -18,5 +18,5 @@ We wish to thank you in advance for helping to make WebTools-NG the best app on 
 
 ***
 
-[[Back|Export]] | [[Next|WT-NG Forum]]
+[[Back|Export]] | [[Next|Contact]]
 
