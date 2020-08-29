@@ -19,5 +19,5 @@ This is an ongoing list of questions we get all the time
 
 ***
 
-[[Back|Known Issues]] | [[Next|Contact]]
+[[Back|Known Issues]] | [[Next|About Us]]
 
