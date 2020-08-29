@@ -22,7 +22,7 @@ Language translations are provided by our friends @ [POEditor](https://poeditor.
 
 ***
 
-### Translators and Beta Testers
+**Translators and Beta Testers**
 
 CPSO
 
