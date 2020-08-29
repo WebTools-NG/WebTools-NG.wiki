@@ -9,13 +9,15 @@
 
 ### Options
 * [[Language|Language]]
-* [[About Us|About Us]]
 
 ### Help
 * [[WT-NG Forum|WT-NG-Forum]]
 * [[WT-NG Github|WT-NG-Github]]
 * [[Known Issues|Known-Issues]]
 * [[FAQ: Frequently asked Questions|FAQ]]
+
+### About Us
+* [[About Us|About Us]]
 
 ### Contact
 * [[Contact|Contact]]
