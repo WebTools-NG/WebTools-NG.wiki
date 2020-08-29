@@ -8,8 +8,6 @@ Then, select which library you wish to output from the Select Media drop down me
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/LibrarySelect.png)
 
-Next, select the level of output you wish to have from the Export Level drop down menu.
-
 ### Export Levels
 
 Next, select the Export Level you wish to use from the Export Level drop down menu.
