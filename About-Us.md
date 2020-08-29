@@ -4,7 +4,7 @@ About who?
 
 OH, Us ... hmmm ... not much to say here, move along ... lol
 
-OH OK, WebTools-NG was brought to you by:
+OH OK ... WebTools-NG was brought to you by:
 
 Him
 
