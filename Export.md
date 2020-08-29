@@ -1,11 +1,22 @@
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/WebTools-48x48.png) Export Tools module
 
-To configure the Export Tools module click on settings (displayed under the Export Tools module menu item when Export Tools is selected). First, make sure you have selected a server to work with. Then, select which library you wish to output from the Select Media drop down menu.
+To configure the Export Tools module click on settings (displayed under the Export Tools module menu item when Export Tools is selected). First, make sure you have selected a server to work with.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/ServerSelect.png)
+
+Then, select which library you wish to output from the Select Media drop down menu.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/LibrarySelect.png)
 
 Next, select the level of output you wish to have from the Export Level drop down menu.
 
-### Levels
-To see the Built-in levels, go [here](https://github.com/WebTools-NG/WebTools-NG/wiki/Export-Tools-Built-in-defined-levels)
+### Export Levels
+
+Next, select the Export Level you wish to use from the Export Level drop down menu.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/LevelSelect.png)
+
+To see a list of the Built-in levels, go [here](https://github.com/WebTools-NG/WebTools-NG/wiki/Export-Tools-Built-in-defined-levels)
 
 To see how to create a custom level, go [here]()
 
