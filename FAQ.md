@@ -14,3 +14,8 @@
   * Nope, all logs are kept on your workstation, so it's your call to post logs if asked for them
 * Is this safe
   * We hope/think so, since everything is done using Plex Authentication
+
+***
+
+[[Back|Known Issues]] | [[Next|Credits]]
+
