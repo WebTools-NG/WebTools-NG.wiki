@@ -21,8 +21,11 @@ Language translations are provided by our friends @ [POEditor](https://poeditor.
 ### Translators and Beta Testers
 
 CPSO
+
 dane22
+
 OttoKerner
+
 trumpy81
 
 ***
