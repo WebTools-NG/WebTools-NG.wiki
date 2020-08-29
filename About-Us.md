@@ -6,11 +6,11 @@ Oh, Us ... hmmm ... not much to say here, move along ... lol
 
 Oh OK ... WebTools-NG was brought to you by:
 
-Him
+Him ... Tommy (aka dane22), a Plex community member (ukdtom on GitHub)
 
 and 
 
-Him too
+Him too ... Casper (aka CPSO), a Plex community member (CPSO on GitHub)
 
 The Wiki was tossed together by trumpy81 (some bum on the Plex forums).
 
