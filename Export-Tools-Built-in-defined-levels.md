@@ -1,4 +1,4 @@
-# Export-Tools build-in levels
+# Export-Tools built-in levels
 
 Export-Tools comes with some default levels, that you can export
 
