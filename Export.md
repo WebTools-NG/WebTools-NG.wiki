@@ -14,7 +14,7 @@ Next, select the Export Level you wish to use from the Export Level drop down me
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/LevelSelect.png)
 
-To see a list of the Built-in levels, go [here](https://github.com/WebTools-NG/WebTools-NG/wiki/Export-Tools-Built-in-defined-levels)
+To see a list of the Built-in levels, go [here](https://github.com/WebTools-NG/WebTools-NG/wiki/Export-Tools-Built-in-Levels)
 
 To see how to create a custom level, go [here]()
 
