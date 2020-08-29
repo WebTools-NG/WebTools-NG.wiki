@@ -37,4 +37,3 @@ From everyone here, thank you for using WebTools-NG. We hope you enjoy it and fi
 ***
 
 [[Back|Language]] | [[Next|Contact]]
-
