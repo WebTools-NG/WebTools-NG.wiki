@@ -4,7 +4,7 @@ The WebTools-NG program does not need to be configured, although before you do a
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/ServerSelect.png)
 
-To configure the Export tools module, see this page [[Export|Export]].
+To configure the Export Tools module, see this page [[Export|Export]].
 
 ***
 
