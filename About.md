@@ -4,8 +4,8 @@
 
 Tool Modules currently available in WebTools-NG include:
 
-## Export
-Export allows you to output a .csv or .xlsx file that contains a full list of your selected Plex library contents.
+## Export Tools
+Export Tools allows you to output a .csv or .xlsx file that contains a full list of your selected Plex library contents.
 
 This is handy for diagnosing problems with your Plex library or if you simply want to see what information Plex holds about your media.
 
