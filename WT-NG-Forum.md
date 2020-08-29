@@ -5,5 +5,5 @@ If you have question regarding WebTools-NG, we have a forum thread on the [Plex 
 
 ***
 
-[[Back|About Us]] | [[Next|WT-NG Github]]
+[[Back|Language]] | [[Next|WT-NG Github]]
 
