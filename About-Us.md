@@ -14,6 +14,8 @@ and
 
 Him too ... Casper (aka CPSO), a Plex community member (CPSO on GitHub)
 
+***
+
 The Wiki was tossed together by trumpy81 (some bum on the Plex forums).
 
 Language translations are provided by our friends @ [POEditor](https://poeditor.com)
