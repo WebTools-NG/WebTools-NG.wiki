@@ -2,6 +2,7 @@
 
 Here we list known issues.
 
-***
+* Switch Language
+  * When switching language, the top menu is not updated to the new language until after a restart of the app [ #32 ]
 
 [[Back|WT-NG Github]] | [[Next|FAQ]]
