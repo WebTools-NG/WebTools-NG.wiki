@@ -9,4 +9,4 @@ Here we list known issues.
 * No Icon for Linux
   * This is sadly an Electron issue, and out of our hands
 
-[[Back|WT-NG Github]] | [[Next|FAQ]]
+[[Home|Home]]| [[Next|FAQ]]
