@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/WebTools-48x48.png) Contact
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48x48.png) Contact
 
 To report any issues with WebTools-NG please add an issue report [here](https://github.com/WebTools-NG/WebTools-NG/issues)
 
