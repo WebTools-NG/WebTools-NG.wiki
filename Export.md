@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/WebTools-48x48.png) Export Tools module
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48x48.png) Export Tools module
 
 To configure the Export Tools module click on settings (displayed under the Export Tools module menu item when Export Tools is selected). First, make sure you have selected a server to work with.
 
