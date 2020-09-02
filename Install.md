@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/Images/WebTools-48x48.png) Installing WebTools-NG
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48x48.png) Installing WebTools-NG
 
 To install WebTools-NG, simply download the package required for your OS and install it like any other program on your OS.
 
