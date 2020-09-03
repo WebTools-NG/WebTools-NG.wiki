@@ -7,7 +7,7 @@ Here we list known issues.
 * Switch Language
   * When switching language, the top menu is not updated to the new language until after a restart of the app [#32](https://github.com/WebTools-NG/WebTools-NG/issues/32)
 
-## Linux OS
+## Linux OS ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Tux-265x314.png)
 
 * No Icon for Linux
   * This is sadly an Electron issue, and out of our hands
