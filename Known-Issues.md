@@ -9,6 +9,9 @@ Here we list known issues.
 
 ## Linux OS ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Tux-265x314.png)
 
+<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Tux-265x314.png" width="48" height="48" />
+
+
 * No Icon for Linux
   * This is sadly an Electron issue, and out of our hands
 
