@@ -16,6 +16,8 @@ This is an ongoing list of questions we get all the time
   * Nope, all logs are kept on your workstation, so it's your call to post logs if asked for them
 * Is this safe
   * We hope/think so, since everything is done using Plex authentication
+* I can only select my own servers?
+  * This is by design, since WebTools-NG is an admin tool to PMS Owners
 
 ***
 
