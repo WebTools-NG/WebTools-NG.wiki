@@ -53,7 +53,7 @@ All of above, as well as
     Subtitle Forced
     Accessible
     Exists
-    MetaDB Link
+    MetaDB Link (Supports IMDB, TheMovieDB, Data18) (Note: Legacy after PMS V1.20.1.3213 if new Plex Agent is used)
     MetaData Language
     Poster url
     Art url
