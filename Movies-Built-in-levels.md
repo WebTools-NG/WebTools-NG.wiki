@@ -57,7 +57,7 @@ All of above, as well as
     MetaData Language
     Poster url
     Art url
-    Chapter Source
+    Chapter Source (Can be either N/A, agent, media, mixed depending on where the info was fetched from)
     Chapter Title
     Chapter Count
 
@@ -77,6 +77,7 @@ All of above, as well as
     Video FrameRate
 
 ### Level 5
+**Note**: With the word Part we mean the actual media files
 
 All of above, as well as
 
@@ -85,7 +86,7 @@ All of above, as well as
     Part File Path
     Part Size
     Part Size as Bytes
-    Part Indexed
+    Part Indexed (Has a bif file been generated)
     Part Duration
     Part Container
     Part Optimized for Streaming
