@@ -29,4 +29,4 @@
 * [[Licenses|Licenses]]
 
 ### Beta Testing
-* [[Beta Testing|beta]]
+* [[Beta Testing|Beta-Testing]]
