@@ -9,9 +9,7 @@
 
 ### Options
 * [[Language|Language]]
-
-### Translating
-* [[Translating WebTools-NG|Translator]]
+* [[Global Settings|Global Settings]]
 
 ### Help
 * [[WT-NG Forum|WT-NG-Forum]]
