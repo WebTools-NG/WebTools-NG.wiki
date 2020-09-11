@@ -39,5 +39,5 @@ But first of all, to answer some questions here:
 
 ***
 
-[[Back|Export]] | [[Next|WT-NG Forum]]
+[[Back|Export]] | [[Next|Global Settings]]
 
