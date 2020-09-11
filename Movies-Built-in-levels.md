@@ -31,6 +31,8 @@ All of above, as well as
 
 All of above, as well as
 
+    IMDB      (Only with new movie agent)
+    TMDB      (Only with new movie agent)
     Labels
     Locked Fields
     Extras
@@ -54,7 +56,7 @@ All of above, as well as
     Accessible
     Exists
     MetaDB Link (Supports IMDB, TheMovieDB, Data18) (Note: Legacy after PMS V1.20.1.3213 if new Plex Agent is used)
-    MetaData Language
+    MetaData Language (Supports IMDB, TheMovieDB, Data18) (Note: Legacy after PMS V1.20.1.3213 if new Plex Agent is used)
     Poster url
     Art url
     Chapter Source (Can be either N/A, agent, media, mixed depending on where the info was fetched from)
