@@ -5,10 +5,10 @@
 * [[Configure WebTools-NG|Configure]]
 
 ### Menus
-* File [[File Menu|File Menu]]
-* Edit [[Edit Menu|Edit Menu]]
-* View [[View Menu|View Menu]]
-* Help [[Help Menu|Help Menu]]
+* [[File Menu|File Menu]]
+* [[Edit Menu|Edit Menu]]
+* [[View Menu|View Menu]]
+* [[Help Menu|Help Menu]]
 
 ### Tools
 * [[Export Tools|Export]]
