@@ -42,7 +42,7 @@ If you want to participate in the beta program for WebTools-NG, then it does inv
 
 ### Signup
 
-To sign up for the beta, please send a message to [dane22](http://forums.plex.tv/messages/add/dane22) on the Plex forums, as well as mention this beta, so that I can send you a Slack Invite.
+To sign up for the beta, please send a message to [dane22](https://forums.plex.tv/u/dane22/summary) on the Plex forums, as well as mention this beta, so that I can send you a Slack Invite.
 Also do note, that due to time-zones, it might take up to 36 hours, before I see your message.
 
 ### Credits
