@@ -2,4 +2,4 @@
 
 ***
 
-[[Back|Home]] | [[Next|Install]]
+[[Back|Home]] | [[Next|Export]]
