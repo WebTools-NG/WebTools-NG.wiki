@@ -4,6 +4,12 @@
 * [[Installing WebTools-NG|Install]]
 * [[Configure WebTools-NG|Configure]]
 
+### Menus
+* File [[File|File]]
+* Edit [[Edit|Edit]]
+* View [[View|View]]
+* Help [[Help|Help]]
+
 ### Tools
 * [[Export Tools|Export]]
 
