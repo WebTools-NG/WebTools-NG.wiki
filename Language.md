@@ -2,7 +2,7 @@
 
 On the language tab, you are able to select your preferred language from the drop down menu located at the top of the panel.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/LanguageMenu.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/LanguageMenuDropDown.png)
 
 If the language you are using are missing some translations, you may click on the Force Download button to force WebTools-NG to re-download your language for you.
 If they are still missing, then we need your help, and if so, please sign up as a translator
