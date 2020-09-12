@@ -52,3 +52,7 @@ If you sign up for the beta, you will be mentioned in the About Us page of WebTo
 We hope everyone enjoys WebTools-NG and we would like to thank all of those people who have contributed to making WebTools a great tool.
 
 Thank You! 👍
+
+***
+
+[[Back|Licenses]]
