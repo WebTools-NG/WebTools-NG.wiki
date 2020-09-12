@@ -5,5 +5,5 @@ If you have any questions regarding WebTools-NG, we have a forum thread on the [
 
 ***
 
-[[Back|Language]] | [[Next|WT-NG Github]]
+[[Back|Language]] | [[Next|Known Issues]]
 
