@@ -9,8 +9,6 @@ The View Menu contains a number of options to control the WebTools-NG window dis
 <td>Reload</td>
 <td>This option will reload the current page displayed in WebTools-NG.
 </td>
-<td>Ctrl + R
-</td>
 </tr>
 <tr>
 <td>Force Reload</td>
