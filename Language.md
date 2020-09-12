@@ -19,7 +19,7 @@ We wish to thank you in advance for helping to make WebTools-NG the best app on 
 
 ***
 
-## Translating WebTools-NG
+### Translating WebTools-NG
 
 We do indeed welcome everybody, that wants to either translate WebTools-NG into a new language, or add missing translations, as well as correcting translation mistakes.
 
