@@ -8,4 +8,4 @@ To configure the Export Tools module, see this page [[Export Tools|Export]].
 
 ***
 
-[[Back|Install]] | [[Next|Export]]
+[[Back|Install]] | [[Next|File Menu]]
