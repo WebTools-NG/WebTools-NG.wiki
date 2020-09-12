@@ -4,6 +4,23 @@ The View Menu contains a number of options to control the WebTools-NG window dis
 
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ViewMenu.png)
 
+<table>
+<tr>
+<td>Reload</td>
+<td>This option will reload the current page displayed in WebTools-NG.
+</td>
+</tr>
+<tr>
+<td>Force Reload</td>
+<td>This option will force the reloading of the current page in WebTools-NG.
+</td>
+</tr>
+<tr>
+<td>Actual Size</td>
+<td>This option will return the WebTools-NG page to the default size and level of zoom.
+</td>
+</tr>
+</table>
 1. This option will reload the current page displayed in WebTools-NG.
 
 2. This option will force the reloading of the current page in WebTools-NG.
