@@ -19,6 +19,8 @@ In the File Menu, you will find two important options.
 </tr>
 </table>
 
+Report any issues you may be having, [here](https://github.com/WebTools-NG/WebTools-NG/issues)
+
 ***
 
 [[Back|Configure]] | [[Next|Edit Menu]]
