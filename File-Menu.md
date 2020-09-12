@@ -8,6 +8,8 @@ This option will open your file browser to the WebTools-NG Log folder. The log f
 
 These logs are particularly useful when reporting any issues you may be having with WebTools-NG at [WebTools-NG Github Issues](https://github.com/WebTools-NG/WebTools-NG/issues)
 
+***
+
 2. Quit
 
 This option should be obvious, it will Quit the program and close the WebTools-NG window.
