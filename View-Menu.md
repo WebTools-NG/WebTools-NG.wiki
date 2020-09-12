@@ -2,14 +2,7 @@
 
 The View Menu contains a number of options to control the WebTools-NG window display size.
 
-1. Reload .......................... (Ctrl + R)
-2. Force Reload .............. (Ctrl + Shift + R)
-3. Actual Size .................. (Ctrl + 0)  - The number zero.
-4. Zoom In ....................... (Ctrl + Shift + =)
-5. Zoom Out ................... (Ctrl + -)
-6. Toggle Full Screen ... (F11)
-
-***
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ViewMenu.png)
 
 1. This option will reload the current page displayed in WebTools-NG.
 2. This option will force the reloading of the current page in WebTools-NG.
