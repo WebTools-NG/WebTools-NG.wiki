@@ -19,4 +19,4 @@ Here we list known issues.
   * This is due to the fact, that the app is not signed. We sadly doesn't have money to an annual fee to Apple just for this
   * To work around it, look [here](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
 
-[[Back|WT-NG-Forum]]| [[Next|FAQ]]
+[[Back|WT-NG-Forum]] | [[Next|FAQ]]
