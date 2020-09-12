@@ -3,7 +3,7 @@
 
 To configure the Export Tools module click on settings (displayed under the Export Tools module menu item when Export Tools is selected). First, make sure you have selected a server to work with.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SelectServer.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
 Then, select which library you wish to output from the Select Media drop down menu.
 
