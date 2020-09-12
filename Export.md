@@ -31,10 +31,11 @@ To see how to create a custom level, go [here](https://github.com/WebTools-NG/We
 
 ***
 
-1. Default "Original Title" to "Title", if empty -- This setting allows Export to use Title if the Original Title is blank.
-2. Default "Sort Title" to "Title", if empty -- This setting allows Export to use Title if the Sort Title is blank.
-3. Autosize column (xlsx only) -- This setting allows the column width to be automatically set in the output file.
-4. Autosize row (xlsx only) -- This setting allows the row height to be automatically set in the output file.
+1. Export to xlsx as well as csv -- This setting allows you to export both, xlsx and csv files.
+2. Default "Original Title" to "Title", if empty -- This setting allows Export to use Title if the Original Title is blank.
+3. Default "Sort Title" to "Title", if empty -- This setting allows Export to use Title if the Sort Title is blank.
+4. Autosize column (xlsx only) -- This setting allows the column width to be automatically set in the output file.
+5. Autosize row (xlsx only) -- This setting allows the row height to be automatically set in the output file.
 
 **Note:** (xlsx only) -- the setting only applies if you are outputting to an .xlsx file.
 
