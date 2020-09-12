@@ -19,7 +19,6 @@
 
 ### Help
 * [[WT-NG Forum|WT-NG-Forum]]
-* [[WT-NG Github|https://github.com/WebTools-NG/WebTools-NG/wiki]]
 * [[Known Issues|Known-Issues]]
 * [[FAQ (Frequently Asked Questions)|FAQ]]
 
