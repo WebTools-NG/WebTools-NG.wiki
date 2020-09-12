@@ -17,9 +17,11 @@ If that is the case, then perhaps you could contribute to making WebTools-NG bet
 
 We wish to thank you in advance for helping to make WebTools-NG the best app on the web, besides Plex Media Server of course ;)
 
+***
+
 ## Translating WebTools-NG
 
-We do indeed welcome everybody, that wants to either translate WebTools-NG into a new language, or add missing translations, as well as correct translation mistakes.
+We do indeed welcome everybody, that wants to either translate WebTools-NG into a new language, or add missing translations, as well as correcting translation mistakes.
 
 But first of all, to answer some questions here:
 
