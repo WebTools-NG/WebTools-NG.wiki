@@ -30,7 +30,7 @@ But first of all, to answer some questions here:
 * Where can I ask questions regarding my translation work?
   * You may signup for our Slack forum [here](https://join.slack.com/t/webtools-ng/shared_invite/zt-h4opzgkh-Ge_AA86xuxqoORnDxD3AwA)
 * What's in it for me?
-  * You help your fellow countrymen to be able to use WebTools-NG more comfortably
+  * You help your fellow countrymen to use WebTools-NG more comfortably
   * Your POEdit signup name will be listed in the about box in WebTools-NG
 * And catches?
   * Yes ;)
