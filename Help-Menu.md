@@ -2,9 +2,7 @@
 
 This menu contains a number of options for reaching out and getting help with WebTools-NG.
 
-1. Forums
-2. Github
-3. Manual
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/HelpMenu.png)
 
 ***
 
