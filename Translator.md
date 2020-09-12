@@ -7,7 +7,7 @@ But first of all, to answer some questions here:
 * Where do I sign up?
   * You may sign up at POEdit translation site [here](https://poeditor.com/join/project?hash=yFjdfkDfup)
 * Where can I ask questions regarding my translation work?
-  * You may sign up for our Slack [here](https://join.slack.com/t/webtools-ng/shared_invite/zt-h4opzgkh-Ge_AA86xuxqoORnDxD3AwA)
+  * You may sign up for our Slack forum [here](https://join.slack.com/t/webtools-ng/shared_invite/zt-h4opzgkh-Ge_AA86xuxqoORnDxD3AwA)
 * What's in it for me?
   * You help your fellow countrymen use WebTools-NG more comfortably
   * Your POEdit sign up name will be listed in the about box in WebTools-NG
