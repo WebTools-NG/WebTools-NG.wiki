@@ -6,4 +6,4 @@ You can read it [here](https://github.com/WebTools-NG/WebTools-NG/blob/master/LI
 
 ***
 
-[[Back|Contact]]
+[[Back|Contact]] | [[Next|Beta Testing]]
