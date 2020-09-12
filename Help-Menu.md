@@ -4,6 +4,12 @@ This menu contains a number of options for reaching out and getting help with We
 
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/HelpMenu.png)
 
+1. This option will take you to the WebTools-NG page on the Plex forums.
+
+2. This option will take you to the WebTools-NG Github page.
+
+3. This option will take you to the WebTools-NG Wiki page.
+
 ***
 
 [[Back|View Menu]] | [[Next|Export]]
