@@ -26,7 +26,7 @@ We do indeed welcome everybody, that wants to either translate WebTools-NG into 
 But first of all, to answer some questions here:
 
 * Where do I sign up?
-  * You may sign up at the POEdit translation site [here](https://poeditor.com/join/project?hash=yFjdfkDfup) **<---------------------**
+  * You may sign up at the POEdit translation site [here](https://poeditor.com/join/project?hash=yFjdfkDfup)
 * Where can I ask questions regarding my translation work?
   * You may signup for our Slack forum [here](https://join.slack.com/t/webtools-ng/shared_invite/zt-h4opzgkh-Ge_AA86xuxqoORnDxD3AwA)
 * What's in it for me?
