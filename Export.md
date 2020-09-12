@@ -37,8 +37,6 @@ To see how to create a custom level, go [here](https://github.com/WebTools-NG/We
 4. Autosize column (xlsx only) -- This setting allows the column width to be automatically set in the output file.
 5. Autosize row (xlsx only) -- This setting allows the row height to be automatically set in the output file.
 
-**Note:** (xlsx only) -- the setting only applies if you are outputting to an .xlsx file.
-
 ***
 
 [[Back|Configure]] | [[Next|Language]]
