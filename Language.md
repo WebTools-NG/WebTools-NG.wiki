@@ -36,8 +36,8 @@ But first of all, to answer some questions here:
   * Yes ;)
     * If you after 14 days after signing up hasn't made any translations, you will be deleted again,so only active translators get's the credits
 * How do I see my translations in action?
-  * The second you on the translation site move from one term you translated to another, it's active
-  * To see it in WebTools-NG, go to the [Language](https://github.com/WebTools-NG/WebTools-NG/wiki/Language) page, and click on `Force download`
+  * The second you make a change on the translation site, it's active
+  * To see it in WebTools-NG, go to the [Language](https://github.com/WebTools-NG/WebTools-NG/wiki/Language) page, and click on `Force Download`
 
 ***
 
