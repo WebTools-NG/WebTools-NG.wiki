@@ -14,4 +14,4 @@ You may click on the menu option as shown above or you may use the keyboard shor
 
 ***
 
-[[Back|Home]] | [[Next|Install]]
+[[Back|File Menu]] | [[Next|View Menu]]
