@@ -1,5 +1,20 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48x48.png) Episodes - Built-in Levels
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48x48.png) Episode - Built-in Levels
+Here are the fields that will be exported for an episode:
 
-***
+### Level 1
+
+* Media ID
+* Series Title
+* Episode Sort Title
+* Episode Title
+* Year
+* Season
+* Episode
+* Content Rating
+* Summary
+* Rating
+* User Rating
+
+
 
 [[Back|Export-Tools-Built-in-levels]]
