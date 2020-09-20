@@ -25,6 +25,7 @@ All of above, as well as
 * Added
 * Updated
 * Poster url
+* Deleted (When an item is deleted, but "Empty Trash" hasn't been completed)
 
 
 
