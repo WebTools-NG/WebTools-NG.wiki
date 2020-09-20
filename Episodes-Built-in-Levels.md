@@ -19,7 +19,12 @@ Here are the fields that will be exported for an episode:
 
 All of above, as well as
 
-* 
+* Originally Aired
+* Writers
+* Duration
+* Added
+* Updated
+* Poster url
 
 
 
