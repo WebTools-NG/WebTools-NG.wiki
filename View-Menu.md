@@ -15,7 +15,7 @@ The View Menu contains a number of options to control the WebTools-NG window dis
 * **Zoom Out**
    * This option will zoom out and make the page and fonts smaller within the WebTools-NG window.
 * **Toggle Full Screen**
-   * This option will expand the window to fill your entire screen. Tap the option key (F11) again to restore the WebTools-NG window to it's previous dimensions.
+   * This option will expand the window to fill your entire screen. Tap the keyboard shortcut key (F11) again to restore the WebTools-NG window to it's previous dimensions.
 
 ***
 
