@@ -55,8 +55,6 @@ To see how to create a custom level, go [here](https://github.com/WebTools-NG/We
 <td>Set the timeout value. This tells WebTools-NG how long it should wait for Plex Media Server to respond.
 </td>
 </tr>
-</table>
-<table>
 <tr>
 <td>Export to xlsx as well as csv
 </td>
