@@ -6,7 +6,7 @@ This menu has a variety of regular options found in most modern programs.
 
 You may click on the menu option as shown above or you may use the keyboard shortcut as displayed. Simply hold the `Ctrl` key and then tap on the letter key to perform the function associated with that shortcut.
 
-It is worthwhile learning these shortcuts as they are universal among all of the popular OS's and many programs also utilise these shortcuts.
+It is worthwhile learning these shortcuts as they are universal among all of the popular OS's and many programs utilise these shortcuts.
 
 ***
 
