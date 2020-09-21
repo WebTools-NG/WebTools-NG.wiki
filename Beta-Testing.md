@@ -16,14 +16,14 @@ If you want to participate in the beta program for WebTools-NG, then it does inv
 
 ### Requirements
 
-* Requirements
+* **Requirements**
   * You must accept, that this is beta software!
   * You must sign up for our Slack [here](https://join.slack.com/t/webtools-ng/shared_invite/zt-h4opzgkh-Ge_AA86xuxqoORnDxD3AwA)
   * You must [create a GitHub account](https://github.com/join?source=header-repo), if you do not already have one
   * You must sign up for our translation site [here](https://poeditor.com/join/project?hash=yFjdfkDfup)
     * Note that this is regardless of whether or not you do any translations or not, since we use this information for our Credits page
   * You must download the current WebTools beta. (Link is available in Slack)
-* Language
+* **Language**
   * You should test WebTools in your native language
   * If a translation is not correct, you should correct it at the translation site
   * If your language is missing, you should create and translate it at the translation site
@@ -32,11 +32,11 @@ If you want to participate in the beta program for WebTools-NG, then it does inv
     * English
     * German
 
-* Testing
+* **Testing**
   * You should test as many functions of WebTools-NG as possible
-* Bug Reporting
+* **Bug Reporting**
   * If you are facing a bug, and it's not listed [here](https://github.com/WebTools-NG/WebTools-NG/issues?q=is%3Aopen+is%3Aissue), then you must create a new Issue
-* Questions
+* **Questions**
   * Start by checking the [Wiki](https://github.com/WebTools-NG/WebTools-NG/wiki) first please
   * If you still have a question during beta testing, it should be asked in our Slack beta-v3 channel
 
