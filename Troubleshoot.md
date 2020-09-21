@@ -1,5 +1,4 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48x48.png) Configure WebTools-NG
-
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48x48.png) Troubleshooting
 If you are creating an issue, or want to trouble shoot some problem with WebTools-NG, logs is the way to go, and mandatory if creating a GitHub Issue
 
 To get decent logs, you need to reconfigure WebTools-NG first, so after launch, do the following:
