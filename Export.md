@@ -34,7 +34,7 @@ To see how to create a custom level, go [here](https://github.com/WebTools-NG/We
 <tr>
 <td>2.
 </td>
-<td>Choose the delimit character you wish to use to separate the information in the same column within the .csv or .xlsx file.
+<td>Choose the delimiter you wish to use to separate the information in the same column within the .csv or .xlsx file.
 </td>
 </tr>
 <tr>
