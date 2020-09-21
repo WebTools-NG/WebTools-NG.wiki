@@ -21,7 +21,6 @@
 * [[WT-NG Forum|WT-NG-Forum]]
 * [[Known Issues|Known-Issues]]
 * [[FAQ (Frequently Asked Questions)|FAQ]]
-* [[Troubleshooting|Troubleshoot]]
 
 ### About Us
 * [[About Us|About Us]]
