@@ -48,8 +48,7 @@ We hope everyone enjoys WebTools-NG and we would like to thank all of those peop
 
 ### Catch!
 
-If you simply sign up, but neither participate in the beta-testing, nor translate, then you will be removed again after 3 weeks+
-Above to ensure, that only people that participate gets credits!
+If you simply sign up, but neither participate in the beta-testing, nor translate, then you will be removed again after 3 weeks+, This is to ensure, that only people that participate get any credit!
 
 Thank You! 👍
 
