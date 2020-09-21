@@ -45,4 +45,4 @@ To see how to create a custom level, go [here](https://github.com/WebTools-NG/We
 
 ***
 
-[[Back|Configure]] | [[Next|Language]]
+[[Back|Help Menu]] | [[Next|Language]]
