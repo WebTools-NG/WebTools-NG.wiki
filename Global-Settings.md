@@ -10,15 +10,15 @@ If you are creating an issue or you want to troubleshoot some problem with WebTo
 
 To get decent logs, you need to reconfigure WebTools-NG, so after launch, do the following:
 
-* Set "What file log level to use (Change only if asked by the devs) to "verbose" as a minimum, you may be asked to set this to "debug" when investigating an issue
-* Set "Size of logfile, before rollover" to at least 4Mb
+* Set **What file log level to use (Change only if asked by the devs)** to **verbose** as a minimum, you may be asked to set this to **debug** when investigating an issue
+* Set **Size of logfile, before rollover** to at least **4Mb**
 * Restart WebTools-NG
-* Reproduce the problem
-* Right after reproducing your issue, go to the top menu for WebTools-NG, select "File > Open Log Directory"
+* Reproduce the issue
+* Right after reproducing your issue, go to the top menu and select **File > Open Log Directory**
   * select all of the log files and add them to a zip archive file 
-  * upload that to the [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues), Forum Thread or wherever you raised the issue.
+  * upload the zip archive to the [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues), Forum Thread or wherever you raised the issue.
 
-**Remember afterwards, switch the log level back to info, since higher levels have an impact on performance.**
+**Note:** Remember to switch the log level back to info, since higher levels may have an impact on performance.
 
 ***
 
