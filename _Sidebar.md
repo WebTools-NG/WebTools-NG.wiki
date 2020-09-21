@@ -11,7 +11,7 @@
 * [[Help Menu|Help Menu]]
 
 ### Tools
-* [[Export Tools|Export]]
+* [[ExportTools|Export]]
 
 ### Options
 * [[Language|Language]]
