@@ -2,7 +2,7 @@
 
 ## BETA
 
-Currently, no Beta is running, but we are looking for testers/translators for our Alpha version, so do read along
+Currently, no Beta is running, but we are looking for testers/translators for our **Alpha** version, so do read along
 
 ***
 
