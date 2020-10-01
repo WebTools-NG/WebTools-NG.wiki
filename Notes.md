@@ -1,3 +1,5 @@
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools Notes
+
 For Windows users who have |Windows 10 version 2004 or later and Microsoft Office installed. If you wish to change the default List Separator for Excel, then follow the directions below.
 
 This may also work for Open Office etc. (not tested).
