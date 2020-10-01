@@ -11,7 +11,7 @@ Change the default separator in a CSV text file:
 4. In the Region dialogue, click on the Additional Settings button at the bottom right of the dialogue.
 5. Type a new separator in the List separator box. **;** Semi Colon, **|** Pipe Character or Tab are the recommended separators. 
 6. Click OK twice and close the Control Panel.
-7. Open WebTools and click on ExportTools > Settings and change the Delimiter between columns in CSV file (Use 9 for TAB) to use the separator character you chose above.
+7. Open WebTools and click on ExportTools > Settings and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
 
 Alternative way to get to the Region settings:
 1. Click on Start Menu button
@@ -24,4 +24,4 @@ Alternative way to get to the Region settings:
 8. Type a new separator in the List separator box. **;** Semi Colon, **|** Pipe Character or Tab are the recommended separators.
 9. Click on OK.
 10. Close all open windows.
-11. Open WebTools and click on ExportTools > Settings and change the Delimiter between columns in CSV file (Use 9 for TAB) to use the separator character you chose above.
+11. Open WebTools and click on ExportTools > Settings and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
