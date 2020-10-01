@@ -1,0 +1,25 @@
+For Windows users who have |Windows 10 version 2004 or later and Microsoft Office installed. If you wish to change the default List Separator for Excel, then follow the directions below.
+
+This may also work for Open Office etc. (not tested).
+
+Change the default separator in a CSV text file:
+1. Search for Control Panel, using search field on the task bar.
+2. Click on Control Panel (top of results list).
+3. Click on Region.
+4. In the Region dialogue, click on the Additional Settings button at the bottom right of the dialogue.
+5. Type a new separator in the List separator box. **;** Semi Colon, **|** Pipe Character or Tab are the recommended separators. 
+6. Click OK twice and close the Control Panel.
+7. Open WebTools and click on ExportTools > Settings and change the Delimiter between columns in CSV file (Use 9 for TAB) to use the separator character you chose above.
+
+Alternative way to get to the Region settings:
+1. Click on Start Menu button
+2. Click on Settings (gear icon bottom left)
+3. Click on Time & Language
+4. Click on Date, Time & regional formatting (top right of window)
+5. Click on Additional date, time & regional settings (top right of window)
+6. Click on Change date, time or number formats (under Region)
+7. Click on Additional settings (bottom right of dialogue)
+8. Type a new separator in the List separator box. **;** Semi Colon, **|** Pipe Character or Tab are the recommended separators.
+9. Click on OK.
+10. Close all open windows.
+11. Open WebTools and click on ExportTools > Settings and change the Delimiter between columns in CSV file (Use 9 for TAB) to use the separator character you chose above.
