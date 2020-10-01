@@ -1,6 +1,6 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools Notes
 
-If you open Microsoft Excel and then click to open a file from within Excel, then you have the option to select which List separator character you wish to use, but if you wish to make that more permanent, read on. 
+If you open Microsoft Excel and then click to open a file from within Excel, then you have the option to select which List Separator character you wish to use, but if you wish to make that more permanent, read on. 
 
 For Windows 10 version 2004 or later and with Microsoft Office installed. If you wish to change the default List Separator for Excel .csv files, then follow the directions below.
 
