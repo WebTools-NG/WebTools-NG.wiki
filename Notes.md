@@ -7,7 +7,7 @@ For Windows 10 version 2004 or later and with Microsoft Office installed. If you
 This may also work for Open Office etc. (not tested).
 
 **Change the default List Separator Character in Windows 10:**
-1. Search for Control Panel, using search field on the task bar.
+1. Search for Control Panel, using the search field on the task bar.
 2. Click on Control Panel (top of results list).
 3. Click on Region.
 4. In the Region dialogue, click on the Additional Settings button at the bottom right of the dialogue.
