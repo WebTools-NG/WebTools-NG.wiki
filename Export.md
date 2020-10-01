@@ -43,6 +43,8 @@ To see how to create a custom level, go [here](https://github.com/WebTools-NG/We
 * **Autosize row (xlsx only)**
    * This setting allows the row height to be automatically set in the output file.
 
+**[[Important Notes|Notes]]**
+
 ***
 
 [[Back|Help Menu]] | [[Next|Language]]
