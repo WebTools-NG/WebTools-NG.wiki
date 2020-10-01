@@ -1,10 +1,10 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools Notes
 
-For Windows users who have |Windows 10 version 2004 or later and Microsoft Office installed. If you wish to change the default List Separator for Excel, then follow the directions below.
+For Windows 10 version 2004 or later and with Microsoft Office installed. If you wish to change the default List Separator for Excel .csv files, then follow the directions below.
 
 This may also work for Open Office etc. (not tested).
 
-Change the default separator in a CSV text file:
+**Change the default List Separator Character in Windows 10:**
 1. Search for Control Panel, using search field on the task bar.
 2. Click on Control Panel (top of results list).
 3. Click on Region.
@@ -13,7 +13,7 @@ Change the default separator in a CSV text file:
 6. Click OK twice and close the Control Panel.
 7. Open WebTools and click on ExportTools > Settings and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
 
-Alternative way to get to the Region settings:
+**Alternative way to get to the Region settings in Windows 10:**
 1. Click on Start Menu button
 2. Click on Settings (gear icon bottom left)
 3. Click on Time & Language
