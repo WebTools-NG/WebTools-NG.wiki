@@ -9,7 +9,7 @@ This may also work for Open Office etc. (not tested).
 2. Click on Control Panel (top of results list).
 3. Click on Region.
 4. In the Region dialogue, click on the Additional Settings button at the bottom right of the dialogue.
-5. Type a new separator in the List separator box. **;** Semi Colon, **|** Pipe Character or Tab are the recommended separators. 
+5. Type a new separator in the List separator box. **; Semi Colon, | Pipe Character or Tab are the recommended separators.**
 6. Click OK twice and close the Control Panel.
 7. Open WebTools and click on ExportTools > Settings and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
 
