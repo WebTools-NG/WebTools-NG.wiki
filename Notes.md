@@ -25,3 +25,7 @@ Alternative way to get to the Region settings:
 9. Click on OK.
 10. Close all open windows.
 11. Open WebTools and click on ExportTools > Settings and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
+
+***
+
+[[Back|Export]]
