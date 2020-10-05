@@ -18,6 +18,9 @@ This is an ongoing list of questions we get all the time
   * We hope/think so, since everything is done using Plex authentication
 * **I can only select my own servers?**
   * This is by design, since WebTools-NG is an admin tool for Plex Media Server Owners
+* **ExportTools**
+  * Why is a CSV file generated, when I selected to export to xlsx?
+    * The CSV file is used to generate the xlsx file, and is as such mandatory
 
 ***
 
