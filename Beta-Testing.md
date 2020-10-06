@@ -29,8 +29,10 @@ If you want to participate in the beta program for WebTools-NG, then it does inv
   * If your language is missing, you should create and translate it at the translation site
   * Languages that have been translated, or are in the process of being translated:
     * Danish
+    * Dutch
     * English
     * German
+    * Polish
 
 * **Testing**
   * You should test as many functions of WebTools-NG as possible
