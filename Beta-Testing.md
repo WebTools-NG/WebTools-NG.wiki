@@ -25,8 +25,8 @@ If you want to participate in the beta program for WebTools-NG, then it does inv
   * You must download the current WebTools beta. (Link is available in Slack)
 * **Language**
   * You should test WebTools in your native language
-  * If a translation is not correct, you should correct it at the translation site
-  * If your language is missing, you should create and translate it at the translation site
+  * If a translation is not correct, you should correct it at the [translation site](https://poeditor.com/join/project?hash=yFjdfkDfup)
+  * If your language is missing, you should create and translate it at the [translation site](https://poeditor.com/join/project?hash=yFjdfkDfup)
   * Languages that have been translated, or are in the process of being translated:
     * Danish
     * Dutch
