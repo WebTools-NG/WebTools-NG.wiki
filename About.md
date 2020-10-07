@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48x48.png) About WebTools-NG
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) About WebTools-NG
 
 **WebTools-NG** is a standalone program for Windows, Linux and Mac, that contains handy modules that will assist you in maintaining a [Plex Media Server](https://www.plex.tv/)
 
