@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48x48.png) WebTools-NG Forum
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) WebTools-NG Forum
 
 
 If you have any questions regarding WebTools-NG, we have a forum thread on the [Plex forums](https://forums.plex.tv/t/598539)
