@@ -8,7 +8,7 @@ You should also visit the [[Global Settings|Global Settings]] page.
 
 On the Global Settings tab, you are able to set various parameters. These parameters should be configured when you need to troubleshoot WebTools-NG.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> Configure ExportTools
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> Configure ExportTools
 
 The ExportTools module has a number of important settings that you should select.
 
