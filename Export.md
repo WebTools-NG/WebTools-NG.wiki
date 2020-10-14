@@ -13,7 +13,7 @@ Then, select which library you wish to output from the Select Media drop down me
 
 Next, select the Export Level you wish to use from the Export Level drop down menu.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/LevelSelect.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/LevelSelect2.png)
 
 To see a list of the Built-in levels, go [here](https://github.com/WebTools-NG/WebTools-NG/wiki/Export-Tools-Built-in-Levels)
 
