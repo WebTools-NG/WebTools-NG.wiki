@@ -20,6 +20,10 @@ To get decent logs, you need to reconfigure WebTools-NG, so after launch, do the
 
 **Note:** Remember to switch the **What file log level to use (Change only if asked by the devs)** level back to **info**, since higher levels may have an impact on performance.
 
+## Beta Testing
+
+If you have the time, please consider signing up for [[Beta Testing|Beta Testing]]
+
 ***
 
 [[Back|Language]] | [[Next|WT-NG Forum]]
