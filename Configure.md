@@ -4,7 +4,7 @@ You should always select the Plex Media Server you wish to work with in the Serv
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
-Then you should visit the [[Global Settings|Global]] page to make any changes needed.
+Then you should visit the [[Global Settings|Global Settings]] page to make any changes needed.
 
 To configure the Export Tools module, see this page [[Export Tools|Export]].
 
