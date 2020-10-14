@@ -16,7 +16,7 @@ The ExportTools module has a number of important settings that you should select
 
 To configure the Export Tools module, see this page [[Export Tools|Export]].
 
-## Beta Testing
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Beta.png" width="32" height="32" /> Beta Testing
 
 If you have the time, please consider signing up for [[Beta Testing|Beta Testing]]
 
