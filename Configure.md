@@ -18,7 +18,7 @@ To configure the Export Tools module, see this page [[Export Tools|Export]].
 
 ## Beta Testing
 
-If you have the time, please consider signing up for the [[Beta Testing|Beta testing]]
+If you have the time, please consider signing up for [[Beta Testing|Beta Testing]]
 
 ***
 
