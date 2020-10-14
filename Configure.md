@@ -4,9 +4,13 @@ You should always select the Plex Media Server you wish to work with in the Serv
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
-Then you should visit the [[Global Settings|Global Settings]] page.
+You should also visit the [[Global Settings|Global Settings]] page.
 
-On the Global Settings tab, you are able to set the various parameters. These parameters should be configured when you need to troubleshoot WebTools-NG.
+On the Global Settings tab, you are able to set various parameters. These parameters should be configured when you need to troubleshoot WebTools-NG.
+
+## Configure ExportTools
+
+The ExportTools module has a number of important settings that you should select.
 
 To configure the Export Tools module, see this page [[Export Tools|Export]].
 
