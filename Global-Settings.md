@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Global Settings
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
 
 On the Global Settings tab, you are able to set the various parameters. The defaults are shown in the image below. These parameters should be configured as described below for troubleshooting issues with WebTools-NG.
 
