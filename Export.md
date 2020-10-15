@@ -67,6 +67,13 @@ To create a custom level of your very own, follow the steps below:
    * Click on the ExportTools button and then, select the library type, select the media library, select your custom level from the drop down menu and click on the Export Media button.
    * You should now have a .csv and a .xlsx file in your selected output directory (configured in Settings), that is filled only with your custom fields.
 
+To edit a Custom Level that you created previously:
+
+* **Custom Level**
+   * Select the Custom Level from the Custom Level drop down menu.
+   * Go to Available fields and drag a field to the Custom fields box to include that field in your Custom Level.
+   * You may also drag a field from the Custom fields box to the Available fields box if you wish to remove a field.
+
 ***
 
 [[Back|Help Menu]] | [[Next|Language]]
