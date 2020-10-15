@@ -34,7 +34,7 @@ To see a list of the Built-in levels, go [here](https://github.com/WebTools-NG/W
 * **Export to xlsx as well as csv**
    * This setting allows you to export both, xlsx and csv files.
 * **Default "Sort Title" to "Title", if empty**
-   * This setting allows Export to use Title if the Sort Title is blank.
+   * This setting allows ExportTools to use Title if the Sort Title is blank.
 * **Autosize column (xlsx only)**
    * This setting allows the column width to be automatically set in the output file.
 * **Autosize row (xlsx only)**
