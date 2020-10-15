@@ -1,6 +1,6 @@
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Configure WebTools-NG
 
-You should always select the Plex Media Server you wish to work with in the Server selector drop down menu on the toolbar (top centre of window). If you do not select a server to work with, then many settings and tool modules will fail to work.
+You should always select the Plex Media Server you wish to work with in the Server selector drop down menu on the toolbar (top centre of window). If you do not select a server to work with, then many settings and tool modules may fail to work.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
