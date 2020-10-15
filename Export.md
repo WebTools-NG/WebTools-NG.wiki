@@ -55,6 +55,7 @@ To create a custom level of your very own, follow the steps below:
    * ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SaveCustomLevel.png)
    * It is a good idea to include the library type in the name of your custom level, so you don't forget what the custom level is for.
    * Click on Save when you are done.
+   * Make sure you select your Custom Level from the drop down menu. You may need to click on Settings, then Custom Levels before being able to select your new Custom Level.
 * **Available fields**
    * Scroll down to Available fields and select a field you wish to include in your custom level from the list of fields.
    * Click and hold the left mouse button on your selected field and drag it to the Custom fields box on the right.
