@@ -32,6 +32,7 @@ If you want to participate in the beta program for WebTools-NG, then it does inv
     * English
     * German
     * Polish
+    * Spanish
 
 * **Testing**
   * You should test as many functions of WebTools-NG as possible
