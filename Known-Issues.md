@@ -15,7 +15,7 @@ Here we list known issues.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Apple-logo-grey-625x625.png" width="48" height="48" /> Mac OS 
 
-* There's an warning, when running the dmg file on a Mac, stating it's untrusted
+* There's a warning, when running the dmg file on a Mac, stating it's untrusted
   * This is due to the fact, that the app is not signed. We sadly, don't the have money to pay an annual fee to Apple just for this
   * To work around it, look [here](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
 
