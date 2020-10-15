@@ -47,4 +47,28 @@ To see how to create a custom level, go [here](https://github.com/WebTools-NG/We
 
 ***
 
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/CustomLevels3.png)
+
+To create a custom level of your very own, follow the steps below:
+
+* **Select Library Type**
+   * Select the type of library your custom level is intended for.
+* **Custom Level**
+   * Click on the custom level drop down menu and select `<Define new level>`.
+   * ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SaveCustomLevel.png)
+   * It is a good idea to include the library type in the name of your custom level, so you don't forget what the custom level is for.
+   * Click on Save when you are done.
+* **Available fields**
+   * Scroll down to Available fields and select a field you wish to include in your custom level from the list of fields.
+   * Click and hold the left mouse button on your selected field and drag it to the Custom fields box on the right.
+   * Repeat for all of the fields that you wish to include in your custom level.
+   * You may click on a field in the Custom fields box and drag it back to the Available fields box to remove an unwanted field.
+* **Save Level**
+   * When you are done selecting the custom fields, click on the Save Level button.
+* **ExportTools**
+   * Click on the ExportTools button and then, select the library type, select the media library, select your custom level from the drop down menu and click on the Export Media button.
+   * You should now have a .csv and a .xlsx file in your selected output directory, that is filled only with your custom fields.
+
+***
+
 [[Back|Help Menu]] | [[Next|Language]]
