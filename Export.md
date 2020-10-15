@@ -29,7 +29,7 @@ To see a list of the Built-in levels, go [here](https://github.com/WebTools-NG/W
    * You may use any characters to fill in for a blank field.
 * **Delimiter between columns in CSV file (Use 9 for TAB)**
    * Choose the character to use to separate the columns in the .csv or .xlsx output file.
-* **Timeout when requesting info from PMS in sec (Globalsetting)**
+* **Timeout when requesting info from PMS in sec (Global setting)**
    * Set the timeout value. This tells WebTools-NG how long it should wait for Plex Media Server to respond.
 * **Export to xlsx as well as csv**
    * This setting allows you to export both, xlsx and csv files.
