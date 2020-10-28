@@ -5,7 +5,7 @@ To configure the ExportTools module click on settings (displayed under the Expor
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
-Select the type of library you wish to work with.
+Then, Select the type of library you wish to work with.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/627a0277e60a4b2f969e07163f0bd0ed6ec3d429/wiki/modules/exporttools/SelectLibraryType.png)
 
