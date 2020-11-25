@@ -11,7 +11,7 @@ This menu contains a number of options for reaching out and getting help with We
 * **Manual**
    * This option will take you to the WebTools-NG Wiki page.
 * **About WebTools**
-   * This option will display the current WebTools version number along with the platform type and it's architecture.
+   * This option will display the current WebTools version number along with the platform type and it's architecture. It will also allow you to copy those details to the clipboard so that you may paste the details into other applications, text files, posts etc...
 
 ***
 
