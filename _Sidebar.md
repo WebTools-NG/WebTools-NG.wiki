@@ -11,7 +11,7 @@
 * [[Help Menu|Help Menu]]
 
 ### Tools
-* [[PlexSettings|PlexSettings]]
+* [[Plex Settings|PlexSettings]]
 * [[ExportTools|Export]]
 
 ### Options
