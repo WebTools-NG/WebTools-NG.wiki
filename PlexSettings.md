@@ -27,3 +27,7 @@ Then scroll through the list of settings and click on the setting name to edit t
 When you click on the name of a setting, it will open that setting's edit dialogue where you may enter a new value for the setting.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings04.png)
+
+***
+
+[[Back|View Menu]] | [[Next|PlexSettings]]
