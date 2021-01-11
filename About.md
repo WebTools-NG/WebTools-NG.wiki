@@ -4,6 +4,12 @@
 
 Tool Modules currently available in WebTools-NG include:
 
+## Plex Settings
+Plex Settings, allows you to modify the hidden, advanced server settings of your Plex server.
+You are advised to be cautious when changing these settings as you can easily render your server unpredictable or unusable.
+
+***
+
 ## ExportTools
 ExportTools allows you to output a .csv or .xlsx file that contains a full list of your selected Plex library contents.
 
