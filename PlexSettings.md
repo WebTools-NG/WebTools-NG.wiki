@@ -1,8 +1,8 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="48" height="48" /> Plex Settings module
 
-#### Warning, use of these settings is advised for advanced users only!
+#### Warning, use of this module is advised for advanced users only!
 
-If you are unsure what these settings do, then please leave them alone.
+If you are unsure what these settings do, then please leave them alone. For more information regarding these settings, please visit the [Advanced/Hidden server settings](https://support.plex.tv/articles/201105343-advanced-hidden-server-settings/) or ask on the [Plex Forums](https://forums.plex.tv/) if you wish to know more about these hidden/advanced settings.
 
 ***
 
@@ -23,3 +23,7 @@ Then select which group of settings you wish to work with from the Group Setting
 Then scroll through the list of settings and click on the setting name to edit that setting.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings03.png)
+
+When you click on the name of a setting, it will open that setting's edit dialogue where you may enter a new value for the setting.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings04.png)
