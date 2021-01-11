@@ -82,4 +82,4 @@ To edit a Custom Level that you created previously:
 
 ***
 
-[[Back|Help Menu]] | [[Next|Language]]
+[[Back|PlexSettings]] | [[Next|Language]]
