@@ -22,7 +22,7 @@ Then select which group of settings you wish to work with from the Group Setting
 
 Then scroll through the list of settings and click on the setting name to edit that setting.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings03.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings03a.png)
 
 When you click on the name of a setting, it will open that setting's edit dialogue where you may enter a new value for the setting.
 
