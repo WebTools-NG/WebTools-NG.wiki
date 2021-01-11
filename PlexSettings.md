@@ -4,12 +4,22 @@
 
 If you are unsure what these settings do, then please leave them alone.
 
+***
+
 Before doing anything else, select which server you wish to work with from the server selector drop down menu.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
+Next, select which type of settings, hidden or advanced, you wish to work with.
+
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings01.png)
 
+**Note:** Select only one of the above options at a time. If you select both of the above options together, the settings group selector may not function.
+
+Then select which group of settings you wish to work with from the Group Settings selector drop down menu. 
+
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings02.png)
+
+Then scroll through the list of settings and click on the setting name to edit that setting.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings03.png)
