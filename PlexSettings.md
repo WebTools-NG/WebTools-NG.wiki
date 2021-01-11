@@ -2,3 +2,9 @@
 
 #### Warning, use of these settings is advised for advanced users only!
 
+If you are unsure what these settings do, then please leave them alone.
+
+Before doing anything else, select which server you wish to work with from the server selector drop down menu.
+
+
+
