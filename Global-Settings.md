@@ -4,7 +4,7 @@ On the Global Settings tab, you are able to set the various parameters. The defa
 
 # ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSetting2.png)
 
-Selecting Subscribe to beta updates will alert you to any updates to WebTools-NG.
+Selecting Subscribe to Beta updates will alert you to any updates to WebTools-NG.
 
 ## Troubleshooting
 
