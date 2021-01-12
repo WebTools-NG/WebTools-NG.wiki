@@ -9,17 +9,17 @@ On the Plex Media Server > Settings tab, you may configure your server using the
 
 Visit the [[Plex Media Server Settings|PlexSettings]] page for more details
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
-
-On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially when you need to troubleshoot WebTools-NG.
-
-Visit the [[Global Settings|Global Settings]] page for more details.
-
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" />
 
 The ExportTools module has a number of important settings that you should select.
 
 To configure the Export Tools module, see this page [[Export Tools|Export]].
+
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
+
+On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially when you need to troubleshoot WebTools-NG.
+
+Visit the [[Global Settings|Global Settings]] page for more details.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Beta.png" width="32" height="32" /> Beta Testing
 
