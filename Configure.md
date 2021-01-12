@@ -4,6 +4,11 @@ You should always select the Plex Media Server you wish to work with in the Serv
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server Settings module
+On the Plex Media Server > Settings tab, you may configure your server using the hidden and advanced server settings.
+
+Visit the [[Plex Media Server Settings|PlexSettings]] page for more details
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
 
 On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially when you need to troubleshoot WebTools-NG.
