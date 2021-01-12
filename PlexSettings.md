@@ -18,7 +18,7 @@ Next, select which type of settings, hidden or advanced, you wish to work with.
 
 **Note:** Select only one of the above options at a time. If you select both of the above options together, the settings group selector may not function.
 
-Then select which group of settings you wish to work with from the Group Settings selector drop down menu. 
+Then select which group of settings you wish to work with from the Settings Group selector drop down menu. 
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings02.png)
 
