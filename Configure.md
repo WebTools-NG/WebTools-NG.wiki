@@ -24,8 +24,11 @@ If you have the time, please consider signing up for [[Beta Testing|Beta Testing
 
 When opening the WebTools-NG program from the commandline, you may append the following: `X-Plex-Token=(Your_Plex_Token_Here)`to the command and that will open WebTools-NG without needing to enter a password.
 
-EG: For Windows, `WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
+**EG:** For Windows, `WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
+**Note:** The token shown above is bogus and will not work.
+
+To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 ***
 
 [[Back|Install]] | [[Next|File Menu]]
