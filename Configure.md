@@ -10,7 +10,7 @@ On the Global Settings tab, you are able to set various parameters. These parame
 
 Visit the [[Global Settings|Global Settings]] page for more details.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> Configure ExportTools
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" />
 
 The ExportTools module has a number of important settings that you should select.
 
@@ -20,9 +20,9 @@ To configure the Export Tools module, see this page [[Export Tools|Export]].
 
 If you have the time, please consider signing up for [[Beta Testing|Beta Testing]]
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png" width="32" height="32" />
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png" width="32" height="32" /> Additional Settings
 
-When opening the WebTools-NG program, you may append `X-Plex-Token=(Your_Plex_Token_Here)`to the command and that will open WebTools-NG without needing to enter a password.
+When opening the WebTools-NG program from the commandline, you may append the following: `X-Plex-Token=(Your_Plex_Token_Here)`to the command and that will open WebTools-NG without needing to enter a password.
 
 EG: For Windows, `WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
