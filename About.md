@@ -4,13 +4,13 @@
 
 Tool Modules currently available in WebTools-NG include:
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server Settings
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server
 Plex Settings, allows you to modify the hidden, advanced server settings of your Plex server.
 You are advised to be cautious when changing these settings as you can easily render your server unpredictable or unusable.
 
 ***
 
-## ExportTools
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools
 ExportTools allows you to output a .csv or .xlsx file that contains a full list of your selected Plex library contents.
 
 This is handy for diagnosing problems with your Plex library or if you simply want to see what information Plex holds about your media.
