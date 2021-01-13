@@ -21,9 +21,9 @@ We wish to thank you in advance for helping to make WebTools-NG the best app on 
 
 ### Translating WebTools-NG
 
-We do indeed welcome everybody, that wants to either translate WebTools-NG into a new language, or add missing translations, as well as correcting translation mistakes.
+We welcome everyone that wants to either translate WebTools-NG into a new language, or add missing translations, as well as correcting translation mistakes.
 
-But first of all, to answer some questions here:
+To answer some of the questions you may have:
 
 * **Where do I sign up?**
   * You may sign up at the POEdit translation site [here](https://poeditor.com/join/project?hash=yFjdfkDfup)
