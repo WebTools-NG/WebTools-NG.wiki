@@ -4,7 +4,7 @@
 
 Tool Modules currently available in WebTools-NG include:
 
-## Plex Settings
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server Settings
 Plex Settings, allows you to modify the hidden, advanced server settings of your Plex server.
 You are advised to be cautious when changing these settings as you can easily render your server unpredictable or unusable.
 
