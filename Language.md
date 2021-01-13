@@ -11,7 +11,7 @@ If there are still some translations missing, then we need your help, please sig
 
 If your language does not appear in the language selection menu, then your language may not be available.
 
-If that is the case, then perhaps you could contribute to making WebTools-NG better and sign up to become a translator by clicking on the Become A Translator button at the bottom of the language panel.
+If that is the case, then perhaps you could contribute to making WebTools-NG better and sign up to become a translator by clicking on the Become a translator button at the bottom of the language panel.
 
 [<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Translator.png">](Translator)
 
