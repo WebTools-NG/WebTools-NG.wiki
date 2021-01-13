@@ -8,19 +8,19 @@ This is an ongoing list of questions we get all the time
   * You need to sign-in so we can gather a list of the servers you own
 * **Why can't I use Google or other authentication to sign-in**
   * Because we are stupid ;)
-    * We made it work with plex.tv authentication, but need help with the rest
+  * We made it work with plex.tv authentication, but need help with the rest
 * **Where are my local settings stored**
   * In the App, you'll find a top menu that allows you to open the log directory.
   * Go one directory up
 * **Do you log anything from me**
-  * Nope, all logs are kept on your workstation, so it's your call to post logs if asked for them
+  * No, all logs are kept on your workstation, so it's your call to post logs if asked for them
 * **Is this safe**
   * We hope/think so, since everything is done using Plex authentication
 * **I can only select my own servers?**
-  * This is by design, since WebTools-NG is an admin tool for Plex Media Server Owner
+  * This is by design, since WebTools-NG is an admin tool for the Plex Media Server Owner
 * **ExportTools**
   * Why is a CSV file generated, when I selected to export to xlsx?
-    * The CSV file is used to generate the xlsx file, and is as such mandatory
+  * The CSV file is used to generate the xlsx file, and as such, it is necessary
 
 ***
 
