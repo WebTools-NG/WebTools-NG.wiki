@@ -46,11 +46,11 @@ If you want to participate in the beta program for WebTools-NG, then it does inv
 
 If you sign up for the beta, you will be mentioned in the About Us page of WebTools, with the name you use for our translation site, unless you opt. out of that.
 
-We hope everyone enjoys WebTools-NG and we would like to thank all of those people who have contributed to making WebTools a great tool.
+We hope everyone enjoys WebTools-NG and we would like to thank all of those people who have contributed to making WebTools-NG a great tool.
 
 ### Catch!
 
-If you simply sign up, but neither participate in the beta-testing, nor translate, then you will be removed again after 3 weeks+, this is to ensure, that only people that participate get any credit!
+If you simply sign up, but neither participate in the beta-testing, nor translate, then you will be removed after 3 weeks+, this is to ensure, that only people that participate get any credit!
 
 Thank You! 👍
 
