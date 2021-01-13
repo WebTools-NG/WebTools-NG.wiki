@@ -80,6 +80,8 @@ To edit a Custom Level that you created previously:
    * Select the Custom Level from the Custom Level drop down menu.
    * Go to Available fields and drag a field to the Custom fields box to include that field in your Custom Level.
    * You may also drag a field from the Custom fields box to the Available fields box if you wish to remove a field.
+   * Click on the Save level button to save your custom level.
+   * Click on the Delete level button if you wish to delete your custom level.
 
 ***
 
