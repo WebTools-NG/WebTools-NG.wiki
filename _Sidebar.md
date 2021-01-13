@@ -19,7 +19,7 @@
 * [[Global Settings|Global Settings]]
 
 ### Help
-* [[WT-NG Forum|WT-NG-Forum]]
+* [[WebTools-NG Forum|WT-NG-Forum]]
 * [[Known Issues|Known-Issues]]
 * [[FAQ (Frequently Asked Questions)|FAQ]]
 
