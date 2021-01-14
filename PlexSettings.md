@@ -34,4 +34,4 @@ When you click on the name of a setting, it will open that setting's edit dialog
 
 ***
 
-[[Back|Help Menu]] | [[Next|Export]]
+[[Back|Plex.tv]] | [[Next|Export]]
