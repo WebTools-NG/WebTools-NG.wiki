@@ -1,1 +1,1 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="48" height="48" /> Plex.tv module
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex-tv/Plex-tv.png" width="48" height="48" /> Plex.tv module
