@@ -11,6 +11,7 @@
 * [[Help Menu|Help Menu]]
 
 ### Tools
+* [[Plex.tv|Plex.tv]]
 * [[Plex Media Server Settings|PlexSettings]]
 * [[ExportTools|Export]]
 
