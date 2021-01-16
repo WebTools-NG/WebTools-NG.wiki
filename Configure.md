@@ -8,7 +8,7 @@ You should always select the Plex Media Server you wish to work with in the Serv
 
 This module only requires that you choose a server before using the module.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server Settings
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server Settings module
 
 On the Plex Media Server > Settings tab, you may configure your server using the hidden and advanced server settings.
 
