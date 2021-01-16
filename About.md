@@ -8,7 +8,7 @@ Tool Modules currently available in WebTools-NG include:
 
 The Plex.tv module allows you to discover some details about the people you share your server with.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server Settings module
 Plex Settings, allows you to modify the hidden, advanced server settings of your Plex server.
 You are advised to be cautious when changing these settings as you can easily render your server unpredictable or unusable.
 
