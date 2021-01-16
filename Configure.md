@@ -28,10 +28,6 @@ On the Global Settings tab, you are able to set various parameters. These parame
 
 Visit the [[Global Settings|Global Settings]] page for more details.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Beta.png" width="32" height="32" /> Beta Testing
-
-If you have the time, please consider signing up for [[Beta Testing|Beta Testing]]
-
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png" width="32" height="32" /> Additional Settings
 
 When opening the WebTools-NG program from the commandline, you may append the following:
@@ -45,6 +41,10 @@ For Windows: **EG:** `WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 **Note:** The token shown above is bogus and will not work, you must use your own Plex token.
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
+
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Beta.png" width="32" height="32" /> Beta Testing
+
+If you have the time, please consider signing up for [[Beta Testing|Beta Testing]]
 
 ***
 
