@@ -35,7 +35,9 @@ Click on the name of a setting, it will open that setting's edit dialogue where 
 
 ***
 
-The edit dialogue allows you to edit and save new settings. Please exercise caution here. If you do not know what the setting will do, then leave it alone and consult the [Plex Advanced/Hidden server settings](https://support.plex.tv/articles/201105343-advanced-hidden-server-settings/) page or ask on the [Plex Forums](https://forums.plex.tv/), what this setting will do.
+The edit dialogue allows you to edit and save new settings.
+
+Please exercise caution here. If you do not know what the setting will do, then leave it alone and consult the [Plex Advanced/Hidden server settings](https://support.plex.tv/articles/201105343-advanced-hidden-server-settings/) page or ask on the [Plex Forums](https://forums.plex.tv/), what this setting will do.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings04c.png)
 
