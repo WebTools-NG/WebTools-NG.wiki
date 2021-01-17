@@ -29,7 +29,7 @@ Then click on the Select Settings Group drop down menu and scroll through the li
 Click on a settings group to select that group of settings.
 
 ***
-Click on the name of a setting, it will open that setting's edit dialogue where you may enter a new value for the setting.
+Now a list of settings should be displayed. Click on the name of a setting to open that setting's edit dialogue where you may enter a new value for the setting.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings03a.png)
 
