@@ -14,19 +14,19 @@ Before doing anything else, select which server you wish to work with from the s
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
-Next, select which filter settings you wish to use, hidden or advanced or all settings.
+Next, select which filter settings you wish to use, hidden, advanced or all settings.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings01a.png)
 
-Then scroll through the list of settings and click on a setting name to edit that setting.
+Then click on the Select Settings Group drop down menu and scroll through the list of settings.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings02.png)
 
-
+Click on a settings group to select that group of settings.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings03a.png)
 
-When you click on the name of a setting, it will open that setting's edit dialogue where you may enter a new value for the setting.
+Click on the name of a setting, it will open that setting's edit dialogue where you may enter a new value for the setting.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings04c.png)
 
