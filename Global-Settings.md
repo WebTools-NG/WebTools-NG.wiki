@@ -4,8 +4,6 @@ On the Global Settings tab, you are able to set the various parameters. The defa
 
 # ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSetting3.png)
 
-Selecting Subscribe to Beta updates will alert you to any updates to WebTools-NG.
-
 ## Troubleshooting
 
 If you are creating a [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues) report or you want to troubleshoot some problem with WebTools-NG, logs are the way to go and they are mandatory if you are creating a [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues) report.
