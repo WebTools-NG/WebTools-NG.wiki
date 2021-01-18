@@ -20,4 +20,4 @@ If you have the time, please consider signing up for [[Beta Testing|Beta Testing
 
 ***
 
-[[Back|Language]] | [[Next|WT-NG Forum]]
+[[Back|Global-Settings]] | [[Next|WT-NG Forum]]
