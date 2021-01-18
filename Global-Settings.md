@@ -4,6 +4,19 @@ On the Global Settings tab, you are able to set the various parameters. The defa
 
 # ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSetting3.png)
 
+* **Timeout when requesting info from PMS in sec**
+   * This option will increase or decrease the timeout when communicating with your server. You may need to set this to a higher value if you have a slow server device, such as a NAS, otherwise the default value should suffice.
+* **What file log level to use (Change only if asked by the devs)
+   * The default setting is info. You should change it to verbose or any other setting only when asked to do so.
+* **Console log level (only used when developing)
+   * The default for this setting is info
+* **Size of logfile, before rollover
+   * You should only increase/decrease this setting if asked to do so, or if trying to track down an elusive issue.
+* **Subscribe to Beta updates
+   * Use this setting only if you wish to install Beta updates
+* **Subscribe to updates (if false, beta updates will also be disabled)
+   * This will enable all regular updates, but if you disable it, it will also disable Beta updates.
+
 ***
 
 [[Back|Language]] | [[Next|Troubleshooting]]
