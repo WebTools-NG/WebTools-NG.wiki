@@ -13,7 +13,7 @@ On the Global Settings tab, you are able to set the various parameters. The defa
 * **Size of logfile, before rollover**
    * You should only increase/decrease this setting if asked to do so, or if trying to track down an elusive issue.
 * **Subscribe to Beta updates**
-   * Use this setting only if you wish to install Beta updates.
+   * Enable this setting only if you wish to install Beta updates.
 * **Subscribe to updates (if false, beta updates will also be disabled)**
    * This will enable all regular updates, but if you disable it, it will also disable Beta updates.
 
