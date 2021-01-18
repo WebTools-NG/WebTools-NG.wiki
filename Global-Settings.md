@@ -6,4 +6,4 @@ On the Global Settings tab, you are able to set the various parameters. The defa
 
 ***
 
-[[Back|Language]] | [[Next|TroubleShooting]]
+[[Back|Language]] | [[Next|Troubleshooting]]
