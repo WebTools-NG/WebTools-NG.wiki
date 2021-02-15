@@ -46,7 +46,7 @@ To see a list of the Built-in levels, go [here](https://github.com/WebTools-NG/W
 * **Autosize row (xlsx only)**
    * This setting allows the row height to be automatically set in the output file.
 
-**[[Important Notes|Notes]]**
+**[[Important Notes For Windows Users|Notes]]**
 
 ***
 
