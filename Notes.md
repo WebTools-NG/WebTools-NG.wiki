@@ -11,7 +11,7 @@ This may also work for Open Office etc. (not tested).
 2. Click on Control Panel (top of results list).
 3. Click on Region.
 4. In the Region dialogue, click on the Additional Settings button (bottom right of the dialogue).
-5. Type a new separator in the List separator box. **; Semi Colon, | Pipe Character or Tab are the recommended separators.**
+5. Type a new separator in the List separator box. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
 6. Click OK twice and close the Control Panel.
 7. Open WebTools and click on ExportTools > Settings and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
 
@@ -23,7 +23,7 @@ This may also work for Open Office etc. (not tested).
 5. Click on Additional date, time & regional settings (top right of window)
 6. Click on Change date, time or number formats (under Region)
 7. Click on Additional settings (bottom right of dialogue)
-8. Type a new separator in the List separator box. **; Semi Colon, | Pipe Character or Tab are the recommended separators.**
+8. Type a new separator in the List separator box. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
 9. Click on OK.
 10. Close all open windows.
 11. Open WebTools and click on ExportTools > Settings and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
