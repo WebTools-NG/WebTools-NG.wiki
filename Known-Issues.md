@@ -7,6 +7,9 @@ Here we list known issues.
 * Switch Language
   * When switching language, the top menu is not updated to the new language until after a restart of the app [#32](https://github.com/WebTools-NG/WebTools-NG/issues/32)
 
+* Column Separator
+  * If any character is used as a column separator and that character is contained within the Plex description for a Movie or TV Show, it may cause the ExportTools output file to become scrambled. We recommend that you only use the **|** Pipe character as the separator.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Tux-314x314.png" width="48" height="48" /> Linux OS
 
 
