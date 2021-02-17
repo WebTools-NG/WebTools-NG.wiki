@@ -27,75 +27,7 @@ All of above, as well as
     Audience Rating
     User Rating
 
-### Level 3
-
-All of above, as well as
-
-    IMDB      (Only with new movie agent)
-    TMDB      (Only with new movie agent)
-    Labels
-    Locked Fields
-    Extras
-    Extras-behindthescenes
-    Extras-deleted
-    Extras-featurette
-    Extras-interview
-    Extras-scene
-    Extras-short
-    Extras-trailer
-    Collections
-    Original Title
-    Added
-    Updated
-    Audio Languages
-    Audio Title
-    Subtitle Languages
-    Subtitle Title
-    Subtitle Codec
-    Subtitle Forced
-    Accessible
-    Exists
-    MetaDB Link (Supports IMDB, TheMovieDB, Data18) (Note: Legacy after PMS V1.20.1.3213 if new Plex Agent is used)
-    MetaData Language (Supports IMDB, TheMovieDB, Data18) (Note: Legacy after PMS V1.20.1.3213 if new Plex Agent is used)
-    Poster url
-    Art url
-    Chapter Source (Can be either N/A, agent, media, mixed depending on where the info was fetched from)
-    Chapter Title
-    Chapter Count
-
-### Level 4
-
-All of above, as well as
-
-    Video Resolution
-    Bitrate
-    Width
-    Height
-    Aspect Ratio
-    Audio Channels
-    Audio Codec
-    Video Codec
-    Container
-    Video FrameRate
-
-### Level 5
-**Note**: With the word Part we mean the actual media files
-
-All of above, as well as
-
-    Part File Combined
-    Part File
-    Part File Path
-    Part Size
-    Part Size as Bytes
-    Part Indexed (Has a bif file been generated)
-    Part Duration
-    Part Container
-    Part Optimized for Streaming
-    Part Deep Analysis Version
-    Required Bandwidths
-
-### Level 6
+### All
 
 All of above, as well as
 
