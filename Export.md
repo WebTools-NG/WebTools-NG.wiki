@@ -46,9 +46,9 @@ For Custom Levels, see Custom Levels below.
 * **Default "Sort Title" to "Title", if empty**
    * This setting allows ExportTools to use the Title if the Sort Title is blank.
 * **Autosize column (xlsx only)**
-   * This setting allows the column width to be automatically set in the output file.
+   * This setting allows the column width to be automatically set in the output file. ( Currently not working )
 * **Autosize row (xlsx only)**
-   * This setting allows the row height to be automatically set in the output file.
+   * This setting allows the row height to be automatically set in the output file. ( Currently not working )
 
 **[[Important Notes For Windows Users|Notes]]**
 
