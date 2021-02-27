@@ -38,7 +38,7 @@ For Custom Levels, see Custom Levels below.
    * You may use any characters to fill in for a blank field.
 ( Default is `N/A`)
 * **Delimiter between columns in CSV file (Use 9 for TAB)**
-   * Choose the character to use to separate the columns in the .csv or .xlsx output file. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled. (Default is `|`
+   * Choose the character to use to separate the columns in the .csv or .xlsx output file. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled. (Default is `|`)
 * **Timeout when requesting info from PMS in sec (Global setting)**
    * Set the timeout value. This tells WebTools-NG how long it should wait for Plex Media Server to respond.
 * **Export to xlsx as well as csv**
