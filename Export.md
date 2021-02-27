@@ -31,6 +31,7 @@ For Custom Levels, see Custom Levels below.
 
 * **Delimiter for multiple info in same field**
    * Choose the delimiter you wish to use to separate the information in the same column within the .csv or .xlsx file. This should be different from the column delimiter, otherwise some strange sorting may occur in MS Excel etc.
+(Default is `*`)
 * **Qualifier to use with a text based field for CSV (Use space for none)**
    * You may use any characters to qualify the text. A quote or double quote is recommended.
 * **What to use if a field cannot be found**
