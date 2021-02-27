@@ -33,42 +33,60 @@ All of above, as well as
 * Added
 * Audio Stream Audio Channel Layout
 * Audio Stream Bit Depth
-* Audio Stream Bitrate
 * Audio Stream Bitrate Mode
+* Audio Stream Bitrate
 * Audio Stream Channels
-* Audio Stream Codec
 * Audio Stream Codec ID
+* Audio Stream Codec
 * Audio Stream Default
+* Audio Stream Display Title
 * Audio Stream Duration
+* Audio Stream Extended Display Title
 * Audio Stream Index
-* Audio Stream Language
 * Audio Stream Language Code
+* Audio Stream Language
 * Audio Stream Profile
 * Audio Stream Required Bandwidths
 * Audio Stream Sampling Rate
 * Audio Stream Selected
-* Content Rating
+* Audio Stream Title
 * Content Rating
 * Deleted
 * Duration
-* Episode
 * Episode Title
+* Episode
 * Exists
+* Extras
 * IMDB ID
 * IMDB Link
+* Intro Start
+* Intro Stop
+* Media Aspect Ratio
+* Media Audio Channels
+* Media Audio Codec
+* Media Container
 * Media ID
+* Media Title
+* Media Video Bitrate
+* Media Video Codec
+* Media Video Duration
+* Media Video FrameRate
+* Media Video Height
+* Media Video Profile
+* Media Video Resolution
+* Media Video Width
 * MetaData Language
 * Originally Aired
 * Part Container
 * Part Deep Analysis Version
 * Part Duration
-* Part File
 * Part File Combined
 * Part File Path
+* Part File
 * Part Indexed
 * Part Optimized for Streaming
-* Part Size
 * Part Size as Bytes
+* Part Size
 * Part Video Profile
 * Poster url
 * Rating
@@ -77,13 +95,13 @@ All of above, as well as
 * Series Title
 * Sort title
 * Subtitle Header Compression
-* Subtitle Stream Codec
 * Subtitle Stream Codec ID
+* Subtitle Stream Codec
 * Subtitle Stream Forced
 * Subtitle Stream Format
 * Subtitle Stream Index
-* Subtitle Stream Language
 * Subtitle Stream Language Code
+* Subtitle Stream Language
 * Subtitle Stream Required Bandwidths
 * Subtitle Stream Selected
 * Subtitle Stream Title
@@ -96,21 +114,21 @@ All of above, as well as
 * Video Stream Bitrate
 * Video Stream Cabac
 * Video Stream Chroma Sub Sampling
-* Video Stream Codec
 * Video Stream Codec ID
+* Video Stream Codec
 * Video Stream Color Primaries
 * Video Stream Color Range
 * Video Stream Color Space
 * Video Stream Color Trc
 * Video Stream Default
 * Video Stream Duration
-* Video Stream Frame Rate
 * Video Stream Frame Rate Mode
+* Video Stream Frame Rate
 * Video Stream Has Scaling Matrix
 * Video Stream Height
 * Video Stream Index
-* Video Stream Language
 * Video Stream Language Code
+* Video Stream Language
 * Video Stream Level
 * Video Stream Pixel Format
 * Video Stream Profile
