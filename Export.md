@@ -36,6 +36,7 @@ For Custom Levels, see Custom Levels below.
    * You may use any characters to qualify the text. A quote or double quote is recommended.
 * **What to use if a field cannot be found**
    * You may use any characters to fill in for a blank field.
+( Default is `N/A`)
 * **Delimiter between columns in CSV file (Use 9 for TAB)**
    * Choose the character to use to separate the columns in the .csv or .xlsx output file. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
 * **Timeout when requesting info from PMS in sec (Global setting)**
