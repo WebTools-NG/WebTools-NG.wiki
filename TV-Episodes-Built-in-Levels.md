@@ -52,6 +52,7 @@ All of above, as well as
 * Audio Stream Title
 * Content Rating
 * Deleted
+* Directors
 * Duration
 * Episode Title
 * Episode
