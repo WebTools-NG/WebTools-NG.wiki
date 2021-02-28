@@ -62,6 +62,7 @@ All of above, as well as
 * IMDB Link
 * Intro Start
 * Intro Stop
+* Locked Fields
 * Media Aspect Ratio
 * Media Audio Channels
 * Media Audio Codec
