@@ -10,7 +10,7 @@
 * [[View Menu|View Menu]]
 * [[Help Menu|Help Menu]]
 
-### Tools
+### Modules
 * [[Plex.tv|Plex.tv]]
 * [[Plex Media Server Settings|PlexSettings]]
 * [[ExportTools|Export]]
