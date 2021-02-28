@@ -19,7 +19,7 @@ Here are the fields that will be exported for an episode:
 
 All of above, as well as
 
-* Originally Aired
+* Release Date
 * Writers
 * Duration
 * Added
@@ -76,7 +76,6 @@ All of above, as well as
 * Media Video Resolution
 * Media Video Width
 * MetaData Language
-* Originally Aired
 * Part Container
 * Part Deep Analysis Version
 * Part Duration
@@ -90,6 +89,7 @@ All of above, as well as
 * Part Video Profile
 * Poster url
 * Rating
+* Release Date
 * Required Bandwidths
 * Season
 * Series Title
