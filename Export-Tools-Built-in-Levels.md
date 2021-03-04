@@ -7,6 +7,9 @@ Export Tools comes with some default levels, that you can export
 * [TV Episodes](TV-Episodes-Built-in-Levels)
 
 ***
+[Compare fields](https://github.com/WebTools-NG/WebTools-NG/blob/master/docs/modules/ExportTools/Fields.md)
+
+***
 
 [[Back|Export]] | [[Next|Movies-Built-in-Levels]]
 
