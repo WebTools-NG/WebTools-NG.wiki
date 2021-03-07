@@ -2,14 +2,10 @@
 Here are the fields that will be exported for Audio Artists:
 ### Level 1
 
-    Media ID
-    Title
-    Sort title
-    Studio
-    Content Rating
-    Year
-    Rating
-    Summary
+ * Media ID
+ * Title
+ * Sort title
+ * Summary
 
 ### Level 2
 
