@@ -41,7 +41,7 @@ Please exercise caution here. If you do not know what the setting will do, then 
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings04c.png)
 
-You may also click on the _Export selected group settings to CSV_ button to export the selected group settings to a .csv file or click on the _Export all settings to CSV_ button to save all settings to a .csv file.
+You may also click on the **_Export selected group settings to CSV_** button to export the selected group settings to a .csv file or click on the **_Export all settings to CSV_** button to save all settings to a .csv file.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings04d.png)
 
