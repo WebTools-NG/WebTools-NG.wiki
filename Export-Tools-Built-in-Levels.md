@@ -5,6 +5,7 @@ Export Tools comes with some default levels, that you can export
 * [Movies](Movies-Built-in-levels)
 * [TV Shows](TV-Shows-Built-in-Levels)
 * [TV Episodes](TV-Episodes-Built-in-Levels)
+* [Audio Artists](Audio-Artists-Built-in-Levels)
 
 ***
 [Compare fields](https://github.com/WebTools-NG/WebTools-NG/blob/master/docs/modules/ExportTools/Fields.md)
