@@ -19,6 +19,10 @@ On the Global Settings tab, you are able to set various parameters. The defaults
 * **Subscribe to updates (if false, beta updates will also be disabled)**
    * This will enable all regular updates, but if you disable it, it will also disable Beta updates.
 
+You may also reset WebTools-NG back to the programs default settings, simply click on the Factory Reset button.
+
+# ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSetting5.png)
+
 ***
 
 [[Back|Language]] | [[Next|Troubleshooting]]
