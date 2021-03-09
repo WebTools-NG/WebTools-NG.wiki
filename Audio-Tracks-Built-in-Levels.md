@@ -4,19 +4,20 @@ Here are the fields that will be exported for Audio Tracks:
 
 * Media ID
 * Title
-* Sort title
 * Summary
+* Duration
+* Added
 
 ### Level 2
 
 * Media ID
 * Title
-* Sort title
 * Summary
-* Poster url
+* Duration
 * Added
-* Updated
-* Genre
+* Part File
+* Part File Combined
+* Part File Path
 
 ### All
 
