@@ -40,4 +40,4 @@
 * [[Beta Testing|Beta-Testing]]
 
 ### Changelog
-* [[Changelog|https://github.com/WebTools-NG/WebTools-NG/blob/%2394-Export-Episodes-as-well/CHANGELOG.md]]
+* [[Changelog|https://github.com/WebTools-NG/WebTools-NG/blob/master/CHANGELOG.md]]
