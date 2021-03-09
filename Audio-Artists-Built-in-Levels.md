@@ -20,16 +20,7 @@ Here are the fields that will be exported for Audio Artists:
 
 ### All
 
-* Added
-* Country
-* Genre
-* Last Viewed at
-* Media ID
-* Poster url
-* Sort title
-* Summary
-* Title
-* Updated
+To see all fields avail for a custom level, look [here](https://github.com/WebTools-NG/WebTools-NG/blob/master/docs/modules/ExportTools/Fields.md)
 
 ***
 
