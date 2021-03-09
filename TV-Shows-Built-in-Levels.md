@@ -18,22 +18,8 @@ Here are the fields that will be exported for TV Shows:
 
 ### All
 
-* Added
-* Art url
-* Audience Rating
-* Content Rating
-* Duration
-* Genre
-* Media ID
-* Poster url
-* Release Date
-* Roles
-* Studio
-* Summary
-* Tagline
-* Title
-* Updated
-* Year
+To see all fields avail for a custom level, look [here](https://github.com/WebTools-NG/WebTools-NG/blob/master/docs/modules/ExportTools/Fields.md)
+
 
 ***
 
