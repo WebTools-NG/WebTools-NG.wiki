@@ -12,6 +12,8 @@ The Plex.tv module allows you to discover some details about the people you shar
 Plex Settings, allows you to modify the hidden, advanced server settings of your Plex server.
 You are advised to be cautious when changing these settings as you can easily render your server unpredictable or unusable.
 
+Also note, that we currently **ONLY** support auth towards plex.tv, and **NOT** against like Google, Facebook etc.
+
 ***
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools
