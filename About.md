@@ -12,8 +12,6 @@ The Plex.tv module allows you to discover some details about the people you shar
 Plex Settings, allows you to modify the hidden, advanced server settings of your Plex server.
 You are advised to be cautious when changing these settings as you can easily render your server unpredictable or unusable.
 
-Also note, that we currently **ONLY** support auth towards plex.tv, and **NOT** against like Google, Facebook etc.
-
 ***
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools
@@ -26,6 +24,8 @@ It may show missing files, mis-identified files or any number of other things th
 ***
 
 **Note:** Before you can use WebTools-NG you need to sign in. A Sign in with plex.tv dialogue will open and you can enter your Plex username and password. For security reasons, the password will NOT be saved.
+
+Also note, that we currently **ONLY** support auth towards plex.tv, and **NOT** against like Google, Facebook etc.
 
 The username will be saved if you enable the Save Username checkbox, but you will need to enter the password each time you open WebTools-NG.
 
