@@ -8,6 +8,9 @@ Export Tools comes with some default levels, that you can export
 * [Movies](Movies-Built-in-levels)
 * [TV Shows](TV-Shows-Built-in-Levels)
 * [TV Episodes](TV-Episodes-Built-in-Levels)
+* [Playlists-Audio](Playlists-Audio-Built-in-Levels)
+* [Playlists-Photo](Playlists-Photo-Built-in-Levels)
+* [Playlists-Video](Playlists-Video-Built-in-Levels)
 
 
 ***
