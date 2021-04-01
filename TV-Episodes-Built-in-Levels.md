@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> Episode - Built-in Levels
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> TV Episode - Built-in Levels
 Here are the fields that will be exported for an episode:
 
 ### Level 1
@@ -32,5 +32,4 @@ All of above, as well as
 To see all fields avail for a custom level, look [here](https://github.com/WebTools-NG/WebTools-NG/blob/master/docs/modules/ExportTools/Fields.md)
 
 
-
-[[Back|Export-Tools-Built-in-levels]]
+[[Back|Export-Tools-Built-in-levels]] | [[Next|TV-Episodes-Built-in-Levels]]
