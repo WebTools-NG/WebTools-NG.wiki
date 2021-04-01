@@ -4,7 +4,7 @@ To install WebTools-NG, simply download the package required for your OS and ins
 
 You can find the installer for PC/Mac/Linux [here](https://github.com/WebTools-NG/WebTools-NG/releases/latest).
 
-After installing WebTools-NG on your PC/Mac/Linux machine, you may open the program from the commandline and you may append the following:
+If you simply run the executable, you'll be prompted for credentials, but as an alternative, you may open the program from the commandline and append the following:
 
 `X-Plex-Token=(Your_Plex_Token_Here)`
 
