@@ -7,7 +7,7 @@ First, make sure you have selected a server to work with.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
-Next, Select the type of library or playlist you wish to work with.
+Next, Select the type of export, library or playlist, you wish to work with.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-SelectLibraryType%2001.png)
 
