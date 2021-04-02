@@ -26,4 +26,4 @@ Here are the fields that will be exported for Library Info:
 **Note:** This export can not be customized
 
 
-[[Back|Export-Tools-Built-in-levels]] | [[Next|Playlists-Video-Built-in-Levels]]
+[[Back|Export-Tools-Built-in-levels]]
