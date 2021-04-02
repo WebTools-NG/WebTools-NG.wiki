@@ -11,6 +11,8 @@ Export Tools comes with some default levels, that you can export
 * [Playlists-Audio](Playlists-Audio-Built-in-Levels)
 * [Playlists-Photo](Playlists-Photo-Built-in-Levels)
 * [Playlists-Video](Playlists-Video-Built-in-Levels)
+* [Playlists Info](Playlists-Info-Built-in-Levels)
+* [Library Info](Library-Info-Built-in-Levels)
 
 
 ***
