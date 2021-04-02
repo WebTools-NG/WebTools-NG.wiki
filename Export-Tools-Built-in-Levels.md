@@ -16,7 +16,7 @@ Export Tools comes with some default levels, that you can export
 
 
 ***
-[Compare fields for libraries](https://github.com/WebTools-NG/WebTools-NG/blob/master/docs/modules/ExportTools/Fields.md)
+[Compare fields for libraries](https://github.com/WebTools-NG/WebTools-NG/blob/master/docs/modules/ExportTools/Fields.md) | 
 [Compare fields for playlists](https://github.com/WebTools-NG/WebTools-NG/blob/master/docs/modules/ExportTools/Playlists.md)
 
 ***
