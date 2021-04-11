@@ -19,7 +19,7 @@ Here are the fields that will be exported for Audio Albums:
 
 ### All
 
-To see all fields avail for a custom level, look [here](Fields))
+To see all fields avail for a custom level, look [here](Fields)
 
 ***
 
