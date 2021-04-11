@@ -1,4 +1,4 @@
-# These are the fields that the ExportTools module handles
+# These are the fields that the ExportTools module handles for Audio, Shows, Episodes and Movies
 
 When a field contains a `?`, it means we are unsure if it's supported for the type of export
 
