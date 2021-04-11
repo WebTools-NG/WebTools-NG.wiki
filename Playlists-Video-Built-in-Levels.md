@@ -27,7 +27,7 @@ Here are the fields that will be exported for an audio playlist:
 
 ### All
 
-To see all fields avail for a custom level, look [here](https://github.com/WebTools-NG/WebTools-NG/blob/master/docs/modules/ExportTools/Playlists.md)
+To see all fields avail for a custom level, look [here](Playlists)
 
 
 
