@@ -37,7 +37,7 @@ All of above, as well as
 
 ### All
 
-To see all fields avail for a custom level, look [here](https://github.com/WebTools-NG/WebTools-NG/blob/master/docs/modules/ExportTools/Fields.md)
+To see all fields avail for a custom level, look [here](Fields)
 
 ***
 
