@@ -29,6 +29,9 @@
 * [[Known Issues|Known-Issues]]
 * [[FAQ (Frequently Asked Questions)|FAQ]]
 
+### Translate
+* [[Translate|Translator]]
+
 ### About Us
 * [[About Us|About Us]]
 
