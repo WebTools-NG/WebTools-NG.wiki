@@ -17,7 +17,7 @@
   * Levels
     * [[Built-in Levels|Export-Tools-Built-in-Levels]]
     * Custom levels
-      * [[Movies, Shows, Episodes, Audio & Photos|Fields]]
+      * [[Movies, TV Shows, TV Episodes, Audio & Photos|Fields]]
       * [[Playlists|Playlists]]
 
 
