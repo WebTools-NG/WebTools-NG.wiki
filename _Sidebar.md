@@ -14,11 +14,11 @@
 * [[Plex.tv|Plex.tv]]
 * [[Plex Media Server Settings|PlexSettings]]
 * [[ExportTools|Export]]
- * Levels
-  * [[Built-in Levels|Export-Tools-Built-in-Levels]]
-  * Custom levels
-   * [[Movies, TV Shows, TV Episodes, Audio & Photos|Fields]]
-   * [[Playlists|Playlists]]
+  * Levels
+    * [[Built-in Levels|Export-Tools-Built-in-Levels]]
+    * Custom levels
+      * [[Movies, TV Shows, TV Episodes, Audio & Photos|Fields]]
+      * [[Playlists|Playlists]]
 
 
 ### Options
