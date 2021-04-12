@@ -46,6 +46,10 @@ For Custom Levels, see Custom Levels below.
    * Choose the character to use to separate the columns in the .csv or .xlsx output file. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled. (Default is `|`)
 * **Timeout when requesting info from PMS in sec (Global setting)**
    * Set the timeout value. This tells WebTools-NG how long it should wait for Plex Media Server to respond.
+* **Poster height * width**
+   * Set the height and width (in pixels) for any posters being exported.
+* **Art height * width**
+   * Set the height and width (in pixels) for any artwork being exported. 
 * **Export to xlsx as well as csv**
    * This setting allows you to export both, xlsx and csv files.
 * **Default "Sort Title" to "Title", if empty**
@@ -91,6 +95,8 @@ To edit a Custom Level that you created previously:
    * You may also drag a field from the Custom fields box to the Available fields box if you wish to remove a field.
    * Click on the Save level button to save your custom level.
    * Click on the Delete level button if you wish to delete your custom level.
+
+**Note:** When selecting the Export Posters or Export Art options, please make sure you have configured the poster or art dimensions on the ExportTools settings tab. See Settings above.  
 
 ***
 
