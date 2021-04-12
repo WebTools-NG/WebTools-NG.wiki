@@ -32,7 +32,7 @@ For Custom Levels, see Custom Levels below.
 
 ***
 
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ExportSettings.png)
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ExportSettings4.png)
 
 * **Delimiter for multiple info in same field**
    * Choose the delimiter you wish to use to separate the information in the same column within the .csv or .xlsx file. This should be different from the column delimiter, otherwise some strange sorting may occur in MS Excel etc.
