@@ -22,4 +22,12 @@ Here we list known issues.
   * This is due to the fact, that the app is not signed. We sadly, don't the have money to pay an annual fee to Apple just for this
   * To work around it, please view this [page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
 
+## ExportTools
+
+* When exporting to XLSX, an the Library is huge, there's sadly a chance, that this might never finish
+  * This is due to the way we currently handle XLSX, where everything is held in memory
+    * See: https://github.com/WebTools-NG/WebTools-NG/issues/331
+    * Note that CSV Export is fine, so if exporting huge libraries, use only CSV for now
+
+
 [[Back|WT-NG-Forum]] | [[Next|FAQ]]
