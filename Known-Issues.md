@@ -24,7 +24,7 @@ Here we list known issues.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools
 
-* When exporting to XLSX, an the Library is huge, there's sadly a chance, that this might never finish
+* When exporting to XLSX, and the Library is huge, there's sadly a chance, that this might never finish
   * This is due to the way we currently handle XLSX, where everything is held in memory
     * See: https://github.com/WebTools-NG/WebTools-NG/issues/331
     * Note that CSV Export is fine, so if exporting huge libraries, use only CSV for now
