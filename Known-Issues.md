@@ -21,6 +21,7 @@ Here we list known issues.
 * There's a warning, when running the dmg file on a Mac, stating it's untrusted
   * This is due to the fact, that the app is not signed. We sadly, don't the have money to pay an annual fee to Apple just for this
   * To work around it, please view this [page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
+  * To avoid, Hit the donate button below, so we can gather enough money for an Apple Dev Membership
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools
 
