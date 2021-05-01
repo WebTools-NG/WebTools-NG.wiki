@@ -1,6 +1,6 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools module
 
-The ExportTools module allows you to export all of the information you ever wanted about your media into a CSV and XLSX file!
+The ExportTools module allows you to export all of the information you ever wanted about your media into a XLSX and/or CSV file!
 
 To configure the ExportTools module click on Settings (displayed under the ExportTools module menu item when ExportTools is selected). The Settings are explained a little further down the page.
 
@@ -30,7 +30,7 @@ To see a list of the Built-in levels, go [here](https://github.com/WebTools-NG/W
 
 For Custom Levels, see Custom Levels below.
 
-After you have made all of the necessary selections, then you may click on the Export Media button to output your selections to a .csv and/or .xlsx file.
+After you have made all of the necessary selections, then you may click on the Export Media button to output your selections to a .xlsx and/or .csv file.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-ExportMedia.png)
 
@@ -41,7 +41,7 @@ The Status: box will display the progress of the output.
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ExportSettings4.png)
 
 * **Delimiter for multiple info in same field**
-   * Choose the delimiter you wish to use to separate the information in the same column within the .csv or .xlsx file. This should be different from the column delimiter, otherwise some strange sorting may occur in MS Excel etc.
+   * Choose the delimiter you wish to use to separate the information in the same column within the .xlsx or .csv file. This should be different from the column delimiter, otherwise some strange sorting may occur in MS Excel etc.
 (Default is `*`)
 * **Qualifier to use with a text based field for CSV (Use space for none)**
    * You may use any characters to qualify the text. A quote or double quote is recommended.
@@ -92,7 +92,7 @@ To create a custom level of your very own, follow the steps below:
    * When you are done selecting the custom fields and you have your Custom Level selected in the Custom Level drop down menu, click on the Save Level button.
 * **ExportTools**
    * Click on the ExportTools button and then, select the library type, select the media library, select your custom level from the drop down menu and click on the Export Media button.
-   * You should now have a .csv and a .xlsx file in your selected output directory (configured in Settings), that is filled only with your custom fields.
+   * You should now have an .xlsx and/or .csv file in your selected output directory (configured in Settings), that is filled only with your custom fields.
 
 To edit a Custom Level that you created previously:
 
