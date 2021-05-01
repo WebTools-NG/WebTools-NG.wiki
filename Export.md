@@ -12,7 +12,7 @@ Before you do anything else, make sure you have selected a server to work with. 
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
-Now select the type of export, library or playlist, then select the sub type which may be audio, video, etc., that you wish to work with.
+Now select the type of library or playlist you wish to export and then select the sub type, which may be audio, video, etc. 
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-SelectLibraryType-02.png)
 
