@@ -10,7 +10,7 @@ Custom Levels are described in more detail at the bottom of the page.
 
 ***
 
-Before you do anything else, make sure you have selected a server to work with. All operations depend on having selected a server to work with and most operations will fail if you have not selected a server.
+Before you do anything else, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
