@@ -4,7 +4,7 @@ The ExportTools module allows you to export all of the information about your me
 
 To configure the ExportTools module click on Settings (displayed under the ExportTools module menu item when ExportTools is selected). The Settings are explained a little further down the page.
 
-Also, click on Custom Levels (displayed under the ExportTools Settings menu) and create any custom levels you may wish to use to export your library lists with.
+Also, click on Custom Levels (displayed under the ExportTools Settings menu) and create any custom levels you may wish to use to export your media  with.
 
 Custom Levels are described in more detail at the bottom of the page.
 
