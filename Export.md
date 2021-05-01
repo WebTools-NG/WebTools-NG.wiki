@@ -69,7 +69,7 @@ The Status: box will display the progress of the output.
 
 ***
 
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/CustomLevels3.png)
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/CustomLevels4.png)
 
 To create a custom level of your very own, follow the steps below:
 
