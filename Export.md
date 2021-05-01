@@ -28,6 +28,12 @@ To see a list of the Built-in levels, go [here](https://github.com/WebTools-NG/W
 
 For Custom Levels, see Custom Levels below.
 
+After you have made all of the necessary selections, then you may click on the Export Media button to output your selections to a .csv and/or .xlsx file.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-ExportMedia.png)
+
+The Status: box will display the progress of the output.
+
 ***
 
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ExportSettings4.png)
