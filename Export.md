@@ -8,6 +8,8 @@ Also, click on Custom Levels (displayed under the ExportTools Settings menu) and
 
 Custom Levels are described in more detail at the bottom of the page.
 
+***
+
 Before you do anything else, make sure you have selected a server to work with. All operations depend on you having selected a server to work with and most operations will fail if you have not selected a server.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
