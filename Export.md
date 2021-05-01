@@ -73,7 +73,7 @@ The Status: box will display the progress of the output.
 
 To create a custom level of your very own, follow the steps below:
 
-* **Select Library Type**
+* **Select type to customize**
    * Select the type of library your custom level is intended for.
 * **Custom Level**
    * Click on the custom level drop down menu and select `<Define new level>`.
