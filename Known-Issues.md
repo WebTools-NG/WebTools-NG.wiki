@@ -29,9 +29,7 @@ Here we list known issues.
   * This is due to the way we currently handle XLSX, where everything is held in memory
     * See: https://github.com/WebTools-NG/WebTools-NG/issues/331
     * Note that CSV Export is fine, so if exporting huge libraries, use only CSV for now
-* If you don't have at least one playlist, ET Module will not show the list of libraries
-  * **WorkAround**: Create a dummy playlist with at least one item of the type you want to export
-  * Fix slated for next release
+
 
 
 [[Back|WT-NG-Forum]] | [[Next|FAQ]]
