@@ -20,7 +20,7 @@ Now select the type of library or playlist you wish to export and then select th
 
 **Note:** _If you choose Select Export Type to be Playlists and the Sub Type to be Audio, the Select Media Library drop down menu will contain a list of your existing playlists. Select a playlist and the contents of that playlist will be output to the .xlsx and/or .csv file. The same applies if you select the Sub Type to be Video._
 
-_If you select the Sub Type to be Playlists, then you are not able to select anything in the Select Media Library and the output will be a complete list of all of the playlists you have. If you select Sub Type to be Photo, then you cannot output anything, as this does not apply._
+_If you select the Sub Type to be Playlists, then you are not able to select anything in the Select Media Library and the output will be a complete list of all of your existing playlists. If you select Sub Type to be Photo, then you cannot output anything, as this does not apply._
 
 Now select which library you wish to output from the Select Media Library drop down menu.
 
