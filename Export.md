@@ -2,27 +2,25 @@
 
 The ExportTools module allows you to export every info you ever wanted about your medias into a CSV or XLSX file!
 
-To configure the ExportTools module click on settings (displayed under the ExportTools module menu item when ExportTools is selected).
+To configure the ExportTools module click on Settings (displayed under the ExportTools module menu item when ExportTools is selected). The Settings are explained a little further down the page.
 
-First, make sure you have selected a server to work with.
+Also, click on Custom Levels (displayed under the ExportTools Settings menu) and create any custom levels you may wish to use to export your library lists with.
+
+Custom Levels are described in more detail at the bottom of the page.
+
+Before you do anything else, make sure you have selected a server to work with. All operations depend on you having selected a server to work with and most operations will fail if you have not selected a server.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
-Next, Select the type of export, library or playlist, you wish to work with.
+Now select the type of export, library or playlist, then select the sub type which may be audio, video, etc., that you wish to work with.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-SelectLibraryType%2001.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-SelectLibraryType-02.png)
 
-Next, select which library you wish to output from the Select Media Library drop down menu.
+Now select which library you wish to output from the Select Media Library drop down menu.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LibrarySelect.png)
 
-Or, select the playlist type from the drop down menu if you wish to export your playlists.
-
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-PlaylistSelect.png)
-
-### Export Levels
-
-Next, select the Export Level you wish to use from the Export Level drop down menu.
+Now select the Export Level you wish to use from the Export Level drop down menu.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LevelSelect2.png)
 
