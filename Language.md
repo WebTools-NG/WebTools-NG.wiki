@@ -41,5 +41,5 @@ To answer some of the questions you may have:
 
 ***
 
-[[Back|Export]] | [[Next|Global Settings]]
+[[Back|CustomLevels]] | [[Next|Global Settings]]
 
