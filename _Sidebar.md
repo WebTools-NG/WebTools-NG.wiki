@@ -18,7 +18,7 @@
     * [[Custom Levels|CustomLevels]]
     * [[Built-in Levels|Export-Tools-Built-in-Levels]]
     * [[Available Fields for Levels|Fields]]
-    * [[Playlists|Playlists]]
+    * [[Available Fields for Playlists|Playlists]]
 
 
 ### Options
