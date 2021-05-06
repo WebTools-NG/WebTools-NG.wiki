@@ -36,4 +36,8 @@ To edit a Custom Level that you created previously:
 
 **Note:** When selecting the Export Posters or Export Art options, please make sure you have configured the poster or art dimensions on the ExportTools settings tab. See Settings above.
 
-**Note:** If you choose to output the `Sort Title` field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools. 
+**Note:** If you choose to output the `Sort Title` field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools.
+
+***
+
+[[Back|ETSettings]] | [[Next|Language]] 
