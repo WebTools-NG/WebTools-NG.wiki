@@ -52,7 +52,7 @@ The Status: box will display the progress of the output.
 
 * [[Available Fields for Levels|Fields]]
 
-* [[Playlists|Playlists]]
+* [[Available Fields for Playlists|Playlists]]
 
 
 ***
