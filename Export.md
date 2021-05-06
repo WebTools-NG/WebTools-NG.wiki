@@ -32,10 +32,6 @@ Now select the Export Level you wish to use from the Export Level drop down menu
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LevelSelect2.png)
 
-To see a list of the Built-in levels, go [here](https://github.com/WebTools-NG/WebTools-NG/wiki/Export-Tools-Built-in-Levels)
-
-For Custom Levels, see Custom Levels below.
-
 After you have made all of the necessary selections, then you may click on the Export Media button to output your selections to a .xlsx and/or .csv file.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-ExportMedia.png)
