@@ -113,4 +113,4 @@ To edit a Custom Level that you created previously:
 
 ***
 
-[[Back|PlexSettings]] | [[Next|Language]]
+[[Back|PlexSettings]] | [[Next|ETSettings]]
