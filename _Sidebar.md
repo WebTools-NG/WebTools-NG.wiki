@@ -17,9 +17,8 @@
     * [[Settings|ETSettings]]
     * [[Custom Levels|CustomLevels]]
     * [[Built-in Levels|Export-Tools-Built-in-Levels]]
-    * Custom levels
-      * [[Movies, TV Shows, TV Episodes, Audio & Photos|Fields]]
-      * [[Playlists|Playlists]]
+    * [[Available Fields for Custom Levels|Fields]]
+    * [[Playlists|Playlists]]
 
 
 ### Options
