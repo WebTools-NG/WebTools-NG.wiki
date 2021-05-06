@@ -42,9 +42,9 @@ _If you select the Sub Type to be Playlists, then you are not able to select any
 
 ***
 
-[[ExportTools Settings|ETSettings]]
+* [[ExportTools Settings|ETSettings]]
 
-[[ExportTools Custom Levels|CustomLevels]]
+* [[ExportTools Custom Levels|CustomLevels]]
 
 ***
 
