@@ -48,6 +48,13 @@ The Status: box will display the progress of the output.
 
 [[ExportTools Custom Levels|CustomLevels]]
 
+* [[Built-in Levels|Export-Tools-Built-in-Levels]]
+
+* [[Available Fields for Custom Levels|Fields]]
+
+* [[Playlists|Playlists]]
+
+
 ***
 
 [[Back|PlexSettings]] | [[Next|ETSettings]]
