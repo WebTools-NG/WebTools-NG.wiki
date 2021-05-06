@@ -30,7 +30,7 @@ Here we list known issues.
     * See: https://github.com/WebTools-NG/WebTools-NG/issues/331
     * Note that CSV Export is fine, so if exporting huge libraries, use only CSV for now
 
-* If you choose to output the Sort Title field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools.  
+* If you choose to output the `Sort Title` field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools.  
 
 
 
