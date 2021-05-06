@@ -40,7 +40,7 @@ The Status: box will display the progress of the output.
 
 _If you select the Sub Type to be Playlists, then you are not able to select anything in the Select Media Library drop down menu and the output will be a complete list of all of your existing playlists. If you select Sub Type to be Photo, then you cannot output anything, as this does not apply to Playlists._
 
-**Note:** If you choose to output the `Sort Title` field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools.  
+**Note:** _If you choose to output the `Sort Title` field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools._
 
 
 ***
