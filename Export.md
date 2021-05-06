@@ -50,7 +50,7 @@ The Status: box will display the progress of the output.
 
 * [[Built-in Levels|Export-Tools-Built-in-Levels]]
 
-* [[Available Fields for Custom Levels|Fields]]
+* [[Available Fields for Levels|Fields]]
 
 * [[Playlists|Playlists]]
 
