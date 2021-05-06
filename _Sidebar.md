@@ -14,6 +14,8 @@
 * [[Plex.tv|Plex.tv]]
 * [[Plex Media Server Settings|PlexSettings]]
 * [[ExportTools|Export]]
+    * [[Settings|ETSettings]]
+    * [[Custom Levels|CustomLevels]]
     * [[Built-in Levels|Export-Tools-Built-in-Levels]]
     * Custom levels
       * [[Movies, TV Shows, TV Episodes, Audio & Photos|Fields]]
