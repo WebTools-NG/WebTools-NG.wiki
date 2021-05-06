@@ -40,4 +40,12 @@ To edit a Custom Level that you created previously:
 
 ***
 
+* [[Built-in Levels|Export-Tools-Built-in-Levels]]
+
+* [[Available Fields for Levels|Fields]]
+
+* [[Available Fields for Playlists|Playlists]]
+
+***
+
 [[Back|ETSettings]] | [[Next|Language]] 
