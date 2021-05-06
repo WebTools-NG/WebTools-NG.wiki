@@ -4,6 +4,10 @@ You should always select the Plex Media Server you wish to work with in the Serv
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/SidebarMenuSM.png)
+
+You may expand or collapse the sidebar menu by clicking on the double arrow icon on the bottom left of the window.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex-tv/Plex-tv.png" width="32" height="32" /> Plex.tv module
 
 This module will show some details about those who share your server and only requires that you choose a server before using the module.
