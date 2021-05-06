@@ -1,0 +1,37 @@
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/CustomLevels4.png)
+
+To create a custom level of your very own, follow the steps below:
+
+* **Select type to customize**
+   * Select the type of library your custom level is intended for.
+* **Custom Level**
+   * Click on the custom level drop down menu and select `<Define new level>`.
+   * The following dialogue will appear.
+   * ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SaveCustomLevel.png)
+   * It is a good idea to include the library type in the name of your custom level, so you don't forget which library type your Custom Level is intended to be used with.
+   * Click on Save when you are done.
+   * Make sure you select your Custom Level from the drop down menu. In some instances, you may need to click on Settings, then Custom Levels before being able to select your new Custom Level.
+* **Available fields**
+   * Scroll down to Available fields and select a field you wish to include in your custom level from the list of fields.
+   * Click and hold the left mouse button on your selected field and drag it to the Custom fields box on the right.
+   * Repeat for all of the fields that you wish to include in your custom level.
+   * You may click on a field in the Custom fields box and drag it back to the Available fields box to remove an unwanted field.
+   * When selecting the Export Posters or Export Art options, please make sure you have configured the poster or art dimensions on the ExportTools settings tab.
+* **Save Level**
+   * When you are done selecting the custom fields and you have your Custom Level selected in the Custom Level drop down menu, click on the Save Level button.
+* **ExportTools**
+   * Click on the ExportTools button and then, select the library type, select the media library, select your custom level from the drop down menu and click on the Export Media button.
+   * You should now have an .xlsx and/or .csv file in your selected output directory (configured in Settings), that is filled only with your custom fields.
+
+To edit a Custom Level that you created previously:
+
+* **Custom Level**
+   * Select the Custom Level from the Custom Level drop down menu.
+   * Go to Available fields and drag a field to the Custom fields box to include that field in your Custom Level.
+   * You may also drag a field from the Custom fields box to the Available fields box if you wish to remove a field.
+   * Click on the Save level button to save your custom level.
+   * Click on the Delete level button if you wish to delete your custom level.
+
+**Note:** When selecting the Export Posters or Export Art options, please make sure you have configured the poster or art dimensions on the ExportTools settings tab. See Settings above.
+
+**Note:** If you choose to output the `Sort Title` field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools. 
