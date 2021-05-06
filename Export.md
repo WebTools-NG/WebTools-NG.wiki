@@ -20,10 +20,6 @@ Now select the type of library or playlist you wish to export and then select th
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-SelectLibraryType-02.png)
 
-**Note:** _If you choose Select Export Type to be Playlists and the Sub Type to be Audio, the Select Media Library drop down menu will contain a list of your existing Audio playlists. Select a playlist and the contents of that playlist will be output to the .xlsx and/or .csv file. The same applies if you select the Sub Type to be Video._
-
-_If you select the Sub Type to be Playlists, then you are not able to select anything in the Select Media Library drop down menu and the output will be a complete list of all of your existing playlists. If you select Sub Type to be Photo, then you cannot output anything, as this does not apply to Playlists._
-
 Now select which library you wish to output from the Select Media Library drop down menu.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LibrarySelect.png)
@@ -37,6 +33,12 @@ After you have made all of the necessary selections, then you may click on the E
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-ExportMedia.png)
 
 The Status: box will display the progress of the output.
+
+***
+
+**Note:** _If you choose Select Export Type to be Playlists and the Sub Type to be Audio, the Select Media Library drop down menu will contain a list of your existing Audio playlists. Select a playlist and the contents of that playlist will be output to the .xlsx and/or .csv file. The same applies if you select the Sub Type to be Video._
+
+_If you select the Sub Type to be Playlists, then you are not able to select anything in the Select Media Library drop down menu and the output will be a complete list of all of your existing playlists. If you select Sub Type to be Photo, then you cannot output anything, as this does not apply to Playlists._
 
 ***
 
