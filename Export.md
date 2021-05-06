@@ -4,11 +4,11 @@ The ExportTools module allows you to export all of the information about your me
 
 To configure the ExportTools module click on Settings (displayed under the ExportTools module menu item when ExportTools is selected).
 
-See the [[ExportTools Settings Page|ETSettings]] for more details about the settings and their application.
+See the [[ExportTools Settings|ETSettings]] page for more details about the settings and their application.
 
 Also, click on Custom Levels (displayed under the ExportTools Settings menu) and create any custom levels you may wish to use to export your media  with.
 
-See the [[ExportTools Custom Levels Page|CustomLevels]] for more details regarding Custom Levels.
+See the [[ExportTools Custom Levels|CustomLevels]] page for more details regarding Custom Levels.
 
 ***
 
@@ -41,6 +41,12 @@ After you have made all of the necessary selections, then you may click on the E
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-ExportMedia.png)
 
 The Status: box will display the progress of the output.
+
+***
+
+[[ExportTools Settings|ETSettings]]
+
+[[ExportTools Custom Levels|CustomLevels]]
 
 ***
 
