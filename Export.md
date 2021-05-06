@@ -8,7 +8,7 @@ See the [[ExportTools Settings Page|ETSettings]] for more details about the sett
 
 Also, click on Custom Levels (displayed under the ExportTools Settings menu) and create any custom levels you may wish to use to export your media  with.
 
-See the [[ExportTools Custom Levels Page|PlexSettings]] for more details regarding Custom Levels.
+See the [[ExportTools Custom Levels Page|CustomLevels]] for more details regarding Custom Levels.
 
 ***
 
