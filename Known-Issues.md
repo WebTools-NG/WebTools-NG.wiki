@@ -5,7 +5,7 @@ Here we list known issues.
 ## General
 
 * Internet Connection
-  * An active Internet Connection is required in order for WebTools-NG to communicate with your Plex Media Server/s via plex.tv. Your Plex Media Server does NOT need to be configured for Remote Access at all, but an active Internet connection is required and your Plex Media Server needs to be properly authenticated with plex.tv.
+  * An active Internet Connection is required in order for WebTools-NG to communicate with your Plex Media Server/s via plex.tv. Your Plex Media Server does NOT need to be configured for Remote Access at all, but an active Internet connection is required and your Plex Media Server needs to be online and properly authenticated with plex.tv.
 
 * Switch Language
   * When switching language, the top menu is not updated to the new language until after a restart of the app [#32](https://github.com/WebTools-NG/WebTools-NG/issues/32)
