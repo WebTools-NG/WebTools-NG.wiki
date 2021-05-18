@@ -25,7 +25,7 @@ This is an ongoing list of questions we get all the time
     * if so, then please create a [Github Incident](https://github.com/WebTools-NG/WebTools-NG/issues/new?labels=enhancement&template=feature_request.md), and upload [Media Info XML file](https://support.plex.tv/articles/201998867-investigate-media-information-and-formats/) to that
 * **Commandline execution (Automation)**
   * Currently, this is not supported
-    * See [Automation](https://github.com/WebTools-NG/WebTools-NG/issues/370)
+    * See [Automation](https://github.com/WebTools-NG/WebTools-NG/issues/370) for progress on this
 
 
 ***
