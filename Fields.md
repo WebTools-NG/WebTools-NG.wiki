@@ -188,7 +188,7 @@ Video Stream Scan Type|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Stream Identifier|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Title|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Width|X|N/A|X|N/A|N/A|N/A|N/A
-View Count|X|?|?|?|?|?|?
+View Count|X|N/A|X|?|?|?|?
 Viewed Tracks|N/A|?|?|?|?|?|?
 Writers|X|?|X|N/A|?|?|?
 Year|X|X|X|N/A|X|?|X
