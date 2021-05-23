@@ -4,11 +4,9 @@ The ExportTools module allows you to export all of the information about your me
 
 To configure the ExportTools module click on Settings (displayed under the ExportTools module menu item when ExportTools is selected).
 
-See the [[ExportTools Settings|ETSettings]] page for more details about the settings and their application.
+See the ExportTools [[Settings|ETSettings]] page for more details about the settings and their application.
 
-Also, click on Custom Levels (displayed under the ExportTools Settings menu) to create any custom levels you may wish to use to export your media  with.
-
-See the [[ExportTools Custom Levels|CustomLevels]] page for more details regarding Custom Levels.
+Also, click on ExportTools [[Custom Levels|CustomLevels]] (displayed under the Settings menu) to create any custom levels you may wish to use to export your media with.
 
 ***
 
