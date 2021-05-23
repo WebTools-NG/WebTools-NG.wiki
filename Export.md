@@ -2,7 +2,7 @@
 
 The ExportTools module allows you to export all of the information about your media into a XLSX and/or CSV file!
 
-To configure the ExportTools module click on ExportTools [[Settings|ETSettings]] (displayed under the ExportTools module menu item when ExportTools is selected).
+To configure the ExportTools module click on ExportTools [[Settings|ETSettings]] (displayed under the ExportTools menu item).
 
 Also, click on ExportTools [[Custom Levels|CustomLevels]] (displayed under the Settings menu) to create any custom levels you may wish to use to export your media with.
 
