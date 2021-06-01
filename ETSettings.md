@@ -1,6 +1,6 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools - Settings
 
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ExportSettings4.png)
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ExportSettings5.png)
 
 * **Delimiter for multiple info in same field**
    * Choose the delimiter you wish to use to separate the information in the same column within the .xlsx or .csv file. This should be different from the column delimiter, otherwise some strange sorting may occur in MS Excel etc.
@@ -22,10 +22,6 @@
    * This setting allows you to export both, xlsx and csv files.
 * **Default "Sort Title" to "Title", if empty**
    * This setting allows ExportTools to use the Title if the Sort Title is blank.
-* **Autosize column (xlsx only)**
-   * This setting allows the column width to be automatically set in the output file. ( Currently not working )
-* **Autosize row (xlsx only)**
-   * This setting allows the row height to be automatically set in the output file. ( Currently not working )
 
 **[[Important Notes For Windows Users|Notes]]**
 
