@@ -4,6 +4,8 @@ On the Global Settings tab, you are able to set various parameters. The defaults
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSetting4.png)
 
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSetting5a.png)
+
 * **Select Export Directory**
    * This option will allow you to select a folder for any output files to be stored in. A WebTools-NG folder will be created in your desired location and inside of the WebTools-NG folder, a module folder will be created, EG: ExportTools. 
 * **Timeout when requesting info from PMS in sec**
@@ -18,6 +20,26 @@ On the Global Settings tab, you are able to set various parameters. The defaults
    * Enable this setting only if you wish to install Beta updates.
 * **Subscribe to updates (if false, beta updates will also be disabled)**
    * This will enable all regular updates, but if you disable it, it will also disable Beta updates.
+* **Amount of movies (Default: 30)**
+   * This defines the number of Movies to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of shows (Default: 30)**
+   * This defines the number of TV Shows to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of episodes (Default: 30)**
+   * This defines the number of Episodes to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of artists (Default: 30)**
+   * This defines the number of Artists to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of albums (Default: 30)**
+   * This defines the number of Albums to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of tracks (Default: 30)**
+   * This defines the number of Tracks to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of photos (Default: 30)**
+   * This defines the number of Photos to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of playlists (Default: 30)**
+   * This defines the number of Playlists to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of libraries (Default: 30)**
+   * This defines the number of Libraries to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of playlists (Default: 30)**
+   * This defines the number of Playlists to grab each time WebTools-NG makes a call to the server for the list of files to process.
 
 You may also reset WebTools-NG back to the programs default settings, simply click on the Factory Reset button.
 
