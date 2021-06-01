@@ -39,6 +39,8 @@ On the Global Settings tab, you are able to set various parameters. The defaults
 * **Amount of playlists (Default: 30)**
    * This defines the number of Playlists to grab each time WebTools-NG makes a call to the server for the list of files to process.
 
+**Note:** Setting the Amount of files to grab, to too high or too low a setting may result in WebTools-NG being unable to complete the requests, which may cause WebTools-NG to fail. If you run into difficulties at all, please return these settings to their defaults, before trying again.
+
 You may also reset WebTools-NG back to the programs default settings, simply click on the Factory Reset button.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSetting5.png)
