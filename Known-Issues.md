@@ -40,4 +40,6 @@ Here we list known issues.
   * There will be no selections available in the Select Media Library or Export Level menus.
   * The Library selection will output the definitions of your Libraries and NOT their contents.
 
+***
+
 [[Back|WT-NG-Forum]] | [[Next|FAQ]]
