@@ -38,6 +38,7 @@ _If you select the Sub Type to be Playlists, then you are not able to select any
 
 **Note:** _If you choose to output the `Sort Title` field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools._
 
+**Note:** _If you select Library in the Select Export Type menu and then select Libraries in the Select Sub Type menu, there will be no selections available in the Select Media Library or Export Level menus, as the Library selection will output the definitions of your Libraries and NOT their contents.
 
 ***
 
