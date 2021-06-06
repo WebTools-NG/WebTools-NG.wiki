@@ -40,6 +40,8 @@ Here we list known issues.
   * There will be no selections available in the Select Media Library or Export Level menus.
   * The Library selection will output the definitions of your Libraries and NOT their contents.
 
+* If you choose to output posters and/or make sure you select at least the Title field to export as well.
+
 ***
 
 [[Back|WT-NG-Forum]] | [[Next|FAQ]]
