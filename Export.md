@@ -40,6 +40,8 @@ _If you select the Sub Type to be Playlists, then you are not able to select any
 
 **Note:** _If you select Library in the Select Export Type menu and then select Libraries in the Select Sub Type menu, there will be no selections available in the Select Media Library or Export Level menus, as the Library selection will output the definitions of your Libraries and NOT their contents._
 
+**Note:** _If you are outputting Posters and/or Art then please make sure you set the dimensions in ExportTools settings and also make sure your custom level includes at least the Title as well as Posters and/or Art.
+
 ***
 
 * [[ExportTools Settings|ETSettings]]
