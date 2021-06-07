@@ -12,10 +12,10 @@
 ( Default is `N/A`)
 * **Delimiter between columns in CSV file (Use 9 for TAB)**
    * Choose the character to use to separate the columns in the .csv or .xlsx output file. **The | Pipe Character is the recommended separator.** If any other character is used and is contained within the description field, it may cause the output file to be scrambled. (Default is `|`)
-* **Poster height * width**
-   * Set the height and width (in pixels) for any posters being exported.
-* **Art height * width**
-   * Set the height and width (in pixels) for any artwork being exported. 
+* **Poster width * height**
+   * Set the width and height (in pixels) for any posters being exported. Please make sure you use an asterix `*` when entering the width and height.
+* **Art width * height**
+   * Set the width and height (in pixels) for any artwork being exported. Please make sure you use an asterix `*` when entering the width and height.
 * **Export to xlsx as well as csv**
    * This setting allows you to export both, xlsx and csv files.
 * **Default "Sort Title" to "Title", if empty**
