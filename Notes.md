@@ -30,4 +30,4 @@ This may also work for Open Office etc. (not tested).
 
 ***
 
-[[Back|Export]]
+[[Back|ETSettings]]
