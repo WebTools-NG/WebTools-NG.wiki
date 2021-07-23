@@ -26,7 +26,7 @@ This may also work for Open Office etc. (not tested).
 8. Type a new separator in the List separator box. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
 9. Click on OK.
 10. Close all open windows.
-11. Open WebTools and click on ExportTools > Settings and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
+11. Open WebTools-NG and click on ExportTools > Settings and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
 
 ***
 
