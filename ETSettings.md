@@ -32,7 +32,7 @@ To open the .csv file in Microsoft Excel:
 * Open a new Excel document, or open a new worksheet in your existing Excel workbook.
 * Navigate to the “Data” tab.
 * Click on the “From Text” button.
-* Navigate to the folder holding the file
+* Navigate to the folder containing the file
 * Click “Import”
 * The Text Import Wizard will open
 * Click “Next”
