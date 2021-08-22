@@ -4,7 +4,7 @@ To install WebTools-NG, simply download the package required for your OS and dou
 
 You can find the installer for PC/Mac/Linux [here](https://github.com/WebTools-NG/WebTools-NG/releases/latest).
 
-#### To install the .appimage package for Linux (ubuntu)
+#### To run the .appimage package for Linux (ubuntu)
 
 Download the package from github using Firefox or any other browser.
 
