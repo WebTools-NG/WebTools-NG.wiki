@@ -16,12 +16,13 @@ Then simply double click the package to open WebTools-NG.
 
 ***
 
-#### Running the program
+#### Running the program from the commandline/terminal
 
-If you simply run the executable, you'll be prompted for plex.tv credentials, but as an alternative, you may open the program from the commandline/terminal and append the following to the command and this will open WebTools-NG without needing to enter a password.
-
+If you simply run the executable by double clicking on it, you'll be prompted for your plex.tv credentials, but as an alternative, you may open the program from the commandline/terminal and append the following to the command. This will open WebTools-NG without needing to enter a password.
 
 `X-Plex-Token=(Your_Plex_Token_Here)`
+
+The command may be added to a batch or script file to save entering the Plex token each time.
 
 ***
 
