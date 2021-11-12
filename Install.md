@@ -19,14 +19,19 @@ If you simply run the executable, you'll be prompted for plex.tv credentials, bu
 
 `X-Plex-Token=(Your_Plex_Token_Here)`
 
+***
 
 #### For Windows:
+
+**cd** to the files location on your PC, then enter the following:
 
 **EG:** `WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
 **Note:** The token shown above is bogus and will not work, you must use your own Plex token.
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
+
+***
 
 #### For Mac:
 
@@ -41,6 +46,8 @@ Alternatively, You may do the following on the Mac:
 3. Locate the executable file. (Contents > MacOS > WebTools-NG)
 4. Drag that file onto your blank Terminal command line and add X-Plex-Token=(your token)
 5. Leave your Terminal window open while you use the application.
+
+To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 
 ***
 
