@@ -14,17 +14,33 @@ Then simply double click the package to open WebTools-NG.
 
 #### Running the program
 
-If you simply run the executable, you'll be prompted for plex.tv credentials, but as an alternative, you may open the program from the commandline and append the following:
+If you simply run the executable, you'll be prompted for plex.tv credentials, but as an alternative, you may open the program from the commandline/terminal and append the following:
 
 `X-Plex-Token=(Your_Plex_Token_Here)`
 
 to the command and this will open WebTools-NG without needing to enter a password.
 
-For Windows: **EG:** `WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
+#### For Windows:
+
+**EG:** `WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
 **Note:** The token shown above is bogus and will not work, you must use your own Plex token.
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
+
+#### For Mac:
+
+**EG:** `/Applications/WebTools-NG.app/Contents/MacOS/WebTools-NG X-Plex-Token==gfhjguhyt7466753wjhgdf`
+
+**Note:** The token shown above is bogus and will not work, you must use your own Plex token.
+
+Alternatively, You may do the following:
+
+1. Locate the application in Finder.
+2. Right-click the application and select "Show Package Contents."
+3. Locate the executable file. (Contents > MacOS > WebTools-NG)
+4. Drag that file onto your blank Terminal command line and add X-Plex-Token=(your token)
+5. Leave your Terminal window open while you use the application.
 
 ***
 
