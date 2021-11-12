@@ -4,6 +4,8 @@ To install WebTools-NG, simply download the package required for your OS and dou
 
 You can find the installer for PC/Mac/Linux [here](https://github.com/WebTools-NG/WebTools-NG/releases/latest).
 
+***
+
 #### To run the .appimage package for Linux (ubuntu)
 
 Download the package from github using Firefox or any other browser.
@@ -11,6 +13,8 @@ Download the package from github using Firefox or any other browser.
 Then, navigate to the downloads folder, right click on the package and select Properties. On the Permissions tab, enable `Allow executing file as program`.
 
 Then simply double click the package to open WebTools-NG.
+
+***
 
 #### Running the program
 
@@ -23,7 +27,7 @@ If you simply run the executable, you'll be prompted for plex.tv credentials, bu
 
 #### For Windows:
 
-**cd** to the files location on your PC, then enter the following:
+**cd** to the location of WebTools-NG.exe on your PC, then enter the following:
 
 **EG:** `WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
