@@ -191,6 +191,6 @@ Video Stream Width|X|N/A|X|N/A|N/A|N/A|N/A
 View Count|X|N/A|X|?|?|?|?
 Viewed Tracks|N/A|?|?|?|?|?|?
 Writers|X|?|X|N/A|?|?|?
-Year|X|X|X|N/A|X|?|X
+Year|X|N/A|X|N/A|X|?|X
 
 [Back](CustomLevels)
