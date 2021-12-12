@@ -33,7 +33,7 @@ The username will be saved if you enable the Save Username checkbox, but you wil
 
 We apologise for this minor inconvenience, but in this day and age we found it necessary to implement things this way to keep you and your Plex Media Server safe.
 
-You may use a workaround to log you in automatically. Details can be found on the [Install](https://github.com/WebTools-NG/WebTools-NG/wiki/Install) page.
+You may use a workaround to log you in automatically without entering your password each time, but you should use this with caution. Details can be found on the [Install](https://github.com/WebTools-NG/WebTools-NG/wiki/Install) page.
 
 ***
 
