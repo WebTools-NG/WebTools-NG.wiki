@@ -28,7 +28,7 @@ The command may be added to a batch or script file to save entering the Plex tok
 
 #### For Windows:
 
-**cd** to the location of WebTools-NG.exe on your PC, then enter the following:
+Open a Command Prompt or Windows Terminal window and **cd** to the location of WebTools-NG.exe on your PC, then enter the following:
 
 **EG:** `WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
@@ -39,6 +39,8 @@ To find your Plex Token, see this page: [Finding a Plex authentication token](ht
 ***
 
 #### For Mac:
+
+**Note:** WebTools-NG must be installed in the Applications folder. Open a Terminal Window and enter the following:
 
 **EG:** `/Applications/WebTools-NG.app/Contents/MacOS/WebTools-NG X-Plex-Token==gfhjguhyt7466753wjhgdf`
 
