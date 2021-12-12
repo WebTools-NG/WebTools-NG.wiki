@@ -27,7 +27,7 @@ It may show missing files, mis-identified files or any number of other things th
 
 **Note:** Before you can use WebTools-NG you need to sign in. A Sign in with plex.tv dialogue will open and you can enter your Plex username and password. For security reasons, the password will NOT be saved.
 
-Also note, that we currently **ONLY** support auth towards plex.tv, and **NOT** against like Google, Facebook etc.
+Also note, that we currently **ONLY** support auth using your plex.tv credentials, and **NOT** using a Google or Facebook login.
 
 The username will be saved if you enable the Save Username checkbox, but you will need to enter the password each time you open WebTools-NG.
 
