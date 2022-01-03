@@ -30,6 +30,10 @@ After you have made all of the necessary selections, then you may click on the E
 
 The Status: box will display the progress of the output.
 
+After clicking on the Export Media button, you may be presented with the following dialogue. This dialogue allows you to select the range of items you would like to export.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-ExportMedia%2002.png)
+
 ***
 
 **Note:** _If you choose Select Export Type to be Playlists and the Sub Type to be Audio, the Select Media Library drop down menu will contain a list of your existing Audio playlists. Select a playlist and the contents of that playlist will be output to the .xlsx and/or .csv file. The same applies if you select the Sub Type to be Video._
