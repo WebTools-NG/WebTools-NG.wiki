@@ -24,8 +24,11 @@
    * This setting allows you to export to csv files.
 * **Export to xlsx**
    * This setting allows you to export to xlsx files. **Note:** This setting is currently disabled.
+* **Default "Original Title" to "Title", if empty**
+   * This setting allows ExportTools to use the Original Title if the Title is blank.
 * **Default "Sort Title" to "Title", if empty**
-   * This setting allows ExportTools to use the Title if the Sort Title is blank.
+   * This setting allows ExportTools to use the Sort Title if the Title is blank.
+
 
 **[[Important Notes For Windows Users|Notes]]**
 
