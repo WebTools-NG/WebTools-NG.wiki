@@ -1,6 +1,6 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools - Settings
 
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ExportSettings7.png)
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ExportSettings9.png)
 
 * **Delimiter for multiple info in same field**
    * Choose the delimiter you wish to use to separate the information in the same column within the .xlsx or .csv file. This should be different from the column delimiter, otherwise some strange sorting may occur in MS Excel etc.
@@ -16,8 +16,14 @@
    * Set the width and height (in pixels) for any posters being exported. Please make sure you use an asterix `*` when entering the width and height.
 * **Art width * height**
    * Set the width and height (in pixels) for any artwork being exported. Please make sure you use an asterix `*` when entering the width and height.
-* **Export to xlsx as well as csv**
-   * This setting allows you to export both, xlsx and csv files.
+* **Replace Return character with**
+   * This setting allows you to customise the output by replacing the hidden return character, with the character/s you specify. 
+* **Replace Newline character with**
+   * This setting allows you to customise the output by replacing the hidden newline character, with the character/s you specify. 
+* **Export to csv**
+   * This setting allows you to export to csv files.
+* **Export to xlsx**
+   * This setting allows you to export to xlsx files. **Note:** This setting is currently disabled.
 * **Default "Sort Title" to "Title", if empty**
    * This setting allows ExportTools to use the Title if the Sort Title is blank.
 
