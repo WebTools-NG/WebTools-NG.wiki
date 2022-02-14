@@ -14,6 +14,8 @@ Then, navigate to the downloads folder, right click on the package and select Pr
 
 Then simply double click the package to open WebTools-NG.
 
+**Please Note:** this package is intended for use on desktop PC's and is NOT intended to be used on a NAS of any description.
+
 ***
 
 #### Running the program from the commandline/terminal
