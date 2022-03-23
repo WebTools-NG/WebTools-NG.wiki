@@ -34,7 +34,7 @@
    * This setting allows using the original title name as the basis for the file or folder name.
 ***
 * **Default Id for suggested folder and filename for movies**
-   * This setting allows you to choose which database the file/folder names should be scraped from. You may select IMDB (Internet Movie Database) or TMDB (The Movie Database).
+   * This setting allows you to choose which database the file/folder names should be scraped from. You may select **IMDB** (Internet Movie Database) or **TMDB** (The Movie Database).
 
 
 **[[Important Notes For Windows Users|Notes]]**
