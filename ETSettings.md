@@ -32,7 +32,7 @@
    * This setting allows extraneous characters to be removed from the suggested filename.
 * **When suggesting file or foldername, use original title**
    * This setting allows using the original title name as the basis for the file or folder name.
-
+***
 * **Default Id for suggested folder and filename for movies**
    * This setting allows you to choose which database the file/folder names should be scraped from. You may select IMDB or TMDB
 
