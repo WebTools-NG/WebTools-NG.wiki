@@ -28,6 +28,13 @@
    * This setting allows ExportTools to use the Original Title if the Title is blank.
 * **Default "Sort Title" to "Title", if empty**
    * This setting allows ExportTools to use the Sort Title if the Title is blank.
+* **For suggested filename strip extra info from filename so only essential info is kept**
+   * This setting allows extraneous characters to be removed from the suggested filename.
+* **When suggesting file or foldername, use original title**
+   * This setting allows using the original title name as the basis for the file or folder name.
+
+* **Default Id for suggested folder and filename for movies**
+   * This setting allows you to choose which database the file/folder names should be scraped from. You may select IMDB or TMDB
 
 
 **[[Important Notes For Windows Users|Notes]]**
