@@ -35,7 +35,7 @@ All of above, as well as
 * Audience Rating
 * User Rating
 
-### Level 2
+### Suggested Naming
 
 Special level, that will output a list of suggested naming of your movies, that follows Plex naming std
 
