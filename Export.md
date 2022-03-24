@@ -20,7 +20,7 @@ Now select which library you wish to output from the Select Media Library drop d
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LibrarySelect.png)
 
-Now select the Export Level you wish to use from the Export Level drop down menu. If you select 'Suggest Naming' (as shown below), this will scrape the database you selected in settings for the filenames instead of the actual filenames.
+Now select the Export Level you wish to use from the Export Level drop down menu. If you select 'Suggest Naming' (as shown below), this will scrape the database you selected in [settings](https://github.com/WebTools-NG/WebTools-NG/wiki/ETSettings) for the filenames instead of the actual filenames.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LevelSelect3.png)
 
