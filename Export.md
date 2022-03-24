@@ -22,7 +22,7 @@ Now select which library you wish to output from the Select Media Library drop d
 
 Now select the Export Level you wish to use from the Export Level drop down menu.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LevelSelect2.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LevelSelect3.png)
 
 After you have made all of the necessary selections, then you may click on the Export Media button to output your selections to an .xlsx and/or .csv file.
 
