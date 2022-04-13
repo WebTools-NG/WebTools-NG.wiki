@@ -1,4 +1,6 @@
-# These are the fields that the ExportTools module handles for Audio, Movies, Photo and TV
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools - Available Fields
+
+## These are the fields that the ExportTools module handles for Audio, Movies, Photo and TV
 
 When a field contains a `?`, it means we are unsure if it's supported for the type of export
 
