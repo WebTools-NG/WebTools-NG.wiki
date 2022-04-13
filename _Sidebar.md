@@ -12,7 +12,7 @@
 
 ### Modules
 * [[Plex.tv|Plex.tv]]
-* [[Plex Media Server Settings|PlexSettings]]
+* [[Plex Media Server - Settings|PlexSettings]]
     * [[Butler Scheduled Tasks|ButlerTasks]]    
 * [[ExportTools|Export]]
     * [[Settings|ETSettings]]
