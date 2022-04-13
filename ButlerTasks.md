@@ -8,5 +8,5 @@ Simply select the task you wish to run from the drop down menu and then click on
 
 ***
 
-[[Back|Plex.tv]] | [[Next|Export]]
+[[Back|PlexSettings]] | [[Next|Export]]
 
