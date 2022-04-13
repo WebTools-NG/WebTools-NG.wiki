@@ -195,4 +195,6 @@ Viewed Tracks|N/A|?|?|?|?|?|?
 Writers|X|?|X|N/A|?|?|?
 Year|X|N/A|X|N/A|X|?|X
 
-[Back](CustomLevels)
+***
+
+[[Back|Export-Tools-Built-in-Levels]] | [[Next|Language]]
