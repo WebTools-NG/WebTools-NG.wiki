@@ -23,4 +23,9 @@ Export Tools comes with some default levels, that you can export
 
 [[Back|CustomLevels]] | [[Next|Audio-Albums-Built-in-Levels]]
 
+***
+
+* [[Available Fields for Levels|Fields]]
+* [[Available Fields for Playlists|Playlists]]
+
 
