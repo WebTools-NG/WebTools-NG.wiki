@@ -6,3 +6,7 @@ The Butler Scheduled Tasks module allows you to run any Butler tasks when you fe
 
 Simply select the task you wish to run from the drop down menu and then click on the `Run selected task` button, the task you selected will then be run immediately.
 
+***
+
+[[Back|Plex.tv]] | [[Next|Export]]
+
