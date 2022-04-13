@@ -14,11 +14,6 @@ Export Tools comes with some default levels, that you can export
 * [Playlists Info](Playlists-Info-Built-in-Levels)
 * [Library Info](Library-Info-Built-in-Levels)
 
-
-***
-[Compare fields for libraries](Fields) | 
-[Compare fields for playlists](Playlists)
-
 ***
 
 [[Back|CustomLevels]] | [[Next|Audio-Albums-Built-in-Levels]]
