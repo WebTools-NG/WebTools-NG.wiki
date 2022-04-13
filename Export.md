@@ -60,7 +60,7 @@ To open the .csv file in Microsoft Excel:
 * Navigate to the “Data” tab.
 * Click on the “From Text” button.
 * Navigate to the folder containing the file
-* Click “Import”
+* Select the file and click on “Import”
 * The Text Import Wizard will open
 * Click “Next”
 * Under “Delimiters”, select “Other” and input the separator `|` (the default character or whatever character you used in ExportTools Settings)
