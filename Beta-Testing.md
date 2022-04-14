@@ -26,13 +26,17 @@ If you want to participate in the beta program for WebTools-NG, then it does inv
   * If your language is missing, you should create and translate it at the [translation site](https://poeditor.com/join/project?hash=yFjdfkDfup)
   * Languages that have been translated, or are in the process of being translated:
     * Arabic
+    * Chinese
     * Danish
     * Dutch
     * English
     * French
     * German
+    * Hungarian
     * Polish
+    * Portuguese (BR)
     * Spanish
+    * Swedish
 
 * **Testing**
   * You should test as many functions of WebTools-NG as possible
