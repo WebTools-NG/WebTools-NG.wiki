@@ -65,8 +65,8 @@ To open the .csv file in Microsoft Excel:
 * Click on Delimited and check 'My data has headers'
 * Click “Next”
 * Under “Delimiters”, deselect Tab and then select “Other” and input the separator `|` (the default character or use the character you used in ExportTools Settings)
-* Click on Next
-* Select 'Text'
+* Click "Next"
+* Select "Text"
 * In the preview window, you should see the data in appropriate columns
 * Click “Finish”
 * Another dialogue will pop up and that will allow you to import the file into the current worksheet or you may select to import into a new worksheet
