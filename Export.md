@@ -57,16 +57,19 @@ _If you select the Sub Type to be Playlists, then you are not able to select any
 To open the .csv file in Microsoft Excel:
 
 * Open a new Excel document, or open a new worksheet in your existing Excel workbook.
-* Navigate to the “Data” tab.
-* Click on the “From Text” button.
+* Navigate to the “Data” tab
+* Click on the “From Text” button
 * Navigate to the folder containing the file
 * Select the file and click on “Import”
 * The Text Import Wizard will open
+* Click on Delimited and check 'My data has headers'
 * Click “Next”
-* Under “Delimiters”, select “Other” and input the separator `|` (the default character or use the character you used in ExportTools Settings)
+* Under “Delimiters”, deselect Tab and then select “Other” and input the separator `|` (the default character or use the character you used in ExportTools Settings)
+* Click on Next
+* Select Text
 * In the preview window, you should see the data in appropriate columns
-* Click “Next”
 * Click “Finish”
+* Another dialogue will pop up and that will allow you to import the file into the current worksheet or you may select to import into a new worksheet
 
 ***
 
