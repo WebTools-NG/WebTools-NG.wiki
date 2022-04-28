@@ -40,7 +40,7 @@ Here we list known issues.
   * There will be no selections available in the Select Media Library or Export Level menus.
   * The Library selection will output the definitions of your Libraries and NOT their contents.
 
-* If you choose to output Posters and/or Art, make sure you select at least the Title field to export as well. Also, in ExportTools settings, make sure you enter the width and height separated by an asterix `*` like so: 400*600.
+* If you choose to output Posters and/or Art, make sure you select at least the Title field to export as well. Also, in ExportTools settings, make sure you enter the width and height separated by an asterix `*` like so: **400*600**.
 
 ***
 
