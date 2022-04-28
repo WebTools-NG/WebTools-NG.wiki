@@ -1,5 +1,13 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools - Settings
 
+***
+To access the module, click on ExportTools, then click on Settings below it.
+
+Before doing anything else, select which server you wish to work with from the server selector drop down menu.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
+***
+
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ExportSettings10.png)
 
 * **Delimiter for multiple info in same field**
