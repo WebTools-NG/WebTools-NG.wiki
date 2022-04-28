@@ -6,7 +6,7 @@ This may also work for Open Office etc. (not tested).
 
 **Note:** This is NOT required for .xlsx files.
 
-**Change the default List Separator Character in Windows 10:**
+**Change the default List Separator Character in Windows 10/11:**
 1. Search for Control Panel, using the search field on the task bar.
 2. Click on Control Panel (top of results list).
 3. Click on Region.
