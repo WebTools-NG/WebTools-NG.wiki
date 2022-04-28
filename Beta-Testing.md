@@ -48,7 +48,7 @@ If you want to participate in the beta program for WebTools-NG, then it does inv
 
 ### Credits
 
-If you sign up for the beta, you will be mentioned in the About Us page of WebTools, with the name you use for our translation site, unless you opt. out of that.
+If you sign up for the beta, you will be mentioned in the About Us page of WebTools, with the name you use for our translation site, unless you opt out of that.
 
 We hope everyone enjoys WebTools-NG and we would like to thank all of those people who have contributed to making WebTools-NG a great tool.
 
