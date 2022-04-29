@@ -28,7 +28,7 @@ On the Plex Media Server > Butler Scheduled Tasks tab, you may run any of the av
 
 Visit the [[Plex Media Server - Butler Scheduled Tasks|ButlerTasks]] page for more details.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools module
 
 The ExportTools module has a number of important settings that you should select.
 
