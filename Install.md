@@ -8,7 +8,7 @@ You can find the latest installer for PC/Mac/Linux [here](https://github.com/Web
 
 #### For Linux:
 
-**To run the .appimage package for Linux on ubuntu**
+_To run the .appimage package for Linux on Ubuntu_
 
 Download the package from github using Firefox or any other browser.
 
