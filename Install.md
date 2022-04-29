@@ -26,7 +26,7 @@ The process will be similar on other distributions of Linux, such as Mint, Debia
 
 Open a Command Prompt or Windows Terminal window and **cd** to the location of WebTools-NG.exe on your PC, then enter the following:
 
-**EG:** `drive:/path/WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
+**EG:** `drive:\path\WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
 **Note:** The token shown above is bogus and will not work, you must use your own Plex token.
 
