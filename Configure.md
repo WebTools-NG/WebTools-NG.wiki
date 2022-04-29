@@ -36,7 +36,7 @@ Visit the [[Plex Media Server - Butler Scheduled Tasks|ButlerTasks]] page for mo
 
 The ExportTools module has a number of important settings that you should select.
 
-To configure the Export Tools module, see this page [[Export Tools|Export]].
+To configure the ExportTools module, see this page [[ExportTools|Export]].
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
 
