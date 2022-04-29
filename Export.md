@@ -54,7 +54,7 @@ _If you select the Sub Type to be Playlists, then you are not able to select any
 
 **To import a .csv file so that the columns are presented correctly:**
 
-To open the .csv file in Microsoft Excel:
+_To open the .csv file in Microsoft Excel:_
 
 * Open a new Excel document, or open a new worksheet in your existing Excel workbook.
 * Navigate to the “Data” tab
