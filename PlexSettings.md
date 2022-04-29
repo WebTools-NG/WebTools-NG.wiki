@@ -22,7 +22,7 @@ Next, select which filter settings you wish to use, hidden, advanced or all sett
 
 ***
 
-Then click on the Select Settings Group drop down menu and scroll through the list of settings.
+Then click on the Select Settings Group drop down menu and scroll through the list of settings groups.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings02.png)
 
