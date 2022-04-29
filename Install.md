@@ -44,7 +44,7 @@ To find your Plex Token, see this page: [Finding a Plex authentication token](ht
 
 **Note:** WebTools-NG must be installed in the Applications folder. Open a Terminal Window and enter the following:
 
-**EG:** `/Applications/WebTools-NG.app/Contents/MacOS/WebTools-NG X-Plex-Token==gfhjguhyt7466753wjhgdf`
+**EG:** `/Applications/WebTools-NG.app/Contents/MacOS/WebTools-NG X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
 **Note:** The token shown above is bogus and will not work, you must use your own Plex token.
 
