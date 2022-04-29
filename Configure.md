@@ -16,6 +16,10 @@ This module will show some details about those who share your server and only re
 
 Visit the [[Plex.tv|Plex.tv]] page for more details.
 
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server module
+
+This module consists of a number of sub modules. You may select the module you wish to use below.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server - Settings
 
 On the Plex Media Server > Settings tab, you may configure your server using the hidden and advanced server settings.
