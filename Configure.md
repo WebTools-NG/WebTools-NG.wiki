@@ -18,7 +18,7 @@ Visit the [[Plex.tv|Plex.tv]] page for more details.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server module
 
-This module consists of a number of sub modules. You may select the module you wish to use below.
+This module consists of a number of sub modules. You may select the sub-module you wish to use below.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server - Settings
 
