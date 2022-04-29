@@ -22,6 +22,10 @@ On the Plex Media Server > Settings tab, you may configure your server using the
 
 Visit the [[Plex Media Server Settings|PlexSettings]] page for more details.
 
+On the Butler Scheduled Tasks tab, you may run any of the available Butler tasks by selecting the task to run and then click on the Run selected task button.
+
+Visit the [[Plex Media Server Settings|PlexSettings]] page for more details.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools Settings
 
 The ExportTools module has a number of important settings that you should select.
