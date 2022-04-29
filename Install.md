@@ -56,7 +56,7 @@ To find your Plex Token, see this page: [Finding a Plex authentication token](ht
 
 #### Running the program from the commandline/terminal
 
-This applies to Windows, Linux or Mac.
+_This applies to Windows, Linux or Mac._
 
 If you simply run the executable by double clicking on it, you'll be prompted for your plex.tv credentials, but as an alternative, you may open the program from the commandline/terminal and append the following to the command. This will open WebTools-NG without needing to enter a password.
 
