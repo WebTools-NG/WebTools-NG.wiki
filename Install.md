@@ -47,7 +47,7 @@ Alternatively, You may do the following on the Mac:
 1. Locate the application in Finder.
 2. Right-click the application and select "Show Package Contents."
 3. Locate the executable file. (Contents > MacOS > WebTools-NG)
-4. Drag that file onto your blank Terminal command line and add `X-Plex-Token=(your token)`
+4. Drag that file onto your blank Terminal command line and add `X-Plex-Token=(your Plex token)`
 5. Leave your Terminal window open while you use the application.
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
