@@ -22,7 +22,7 @@ On the Plex Media Server > Settings tab, you may configure your server using the
 
 Visit the [[Plex Media Server - Settings|PlexSettings]] page for more details.
 
-On the Butler Scheduled Tasks tab, you may run any of the available Butler tasks by selecting the task to run and then click on the Run selected task button.
+On the Plex Media Server > Butler Scheduled Tasks tab, you may run any of the available Butler tasks by selecting the task to run and then click on the Run selected task button.
 
 Visit the [[Plex Media Server - Butler Scheduled Tasks|ButlerTasks]] page for more details.
 
