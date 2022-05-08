@@ -14,7 +14,8 @@
 * [[Plex.tv|Plex.tv]]
 * Plex Media Server
     * [[Settings|PlexSettings]]
-    * [[Butler Scheduled Tasks|ButlerTasks]]    
+    * [[Butler Scheduled Tasks|ButlerTasks]]
+    * [[View State Copy|ViewState]] 
 * [[ExportTools|Export]]
     * [[Settings|ETSettings]]
     * [[Custom Levels|CustomLevels]]
