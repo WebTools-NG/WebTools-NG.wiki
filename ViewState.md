@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="48" height="48" /> Plex Media Server - View State Copy
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="48" height="48" /> Plex Media Server - View State Copy module
 
 To access the module, click on Plex Media Server, then click on `View State Copy` below it.
 
