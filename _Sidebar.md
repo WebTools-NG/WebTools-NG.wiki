@@ -12,7 +12,7 @@
 
 ### Modules
 * [[Plex.tv|Plex.tv]]
-* Plex Media Server
+* [[Plex Media Server|PMS]]
     * [[Settings|PlexSettings]]
     * [[Butler Scheduled Tasks|ButlerTasks]]
     * [[View State Copy|ViewState]] 
