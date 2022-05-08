@@ -6,7 +6,7 @@ This module is the landing page for several sub-modules.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PMS.png)
 
-As detailed above, you may select one of the sub-modules from the menu on the left of the window, which will allow you to use any of the following sub-modules:
+As detailed above, you may select one of the sub-modules from the menu on the left of the window, below the Plex Media Server option, which will allow you to use any of the following sub-modules:
 
 * [[Butler Scheduled Tasks|ButlerTasks]]
 * [[Settings (For Advanced Users Only!)|PlexSettings]]
