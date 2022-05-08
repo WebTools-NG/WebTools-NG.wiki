@@ -15,3 +15,7 @@ After selecting the server to use, select the user to copy from, in the `Select 
 You may elect to enable the `Generate a report` option before clicking on the `Copy` button to initiate the transfer of the view state from one user to another.
 
 It should be noted, that both users must be a part of the same server.
+
+***
+
+[[Back|ButlerTasks]] | [[Next|ETSettings]]
