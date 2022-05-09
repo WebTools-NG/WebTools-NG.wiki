@@ -10,11 +10,14 @@ The Tool modules that are currently available in WebTools-NG include:
 
 The Plex.tv module allows you to discover some details about the people you share your server with.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server Settings module
-Plex Settings, allows you to modify the hidden, advanced server settings of your Plex server.
-You are advised to be cautious when changing these settings as you can easily render your server unpredictable or unusable.
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server module
+The Plex Media Server module is a landing page for several sub-modules including:
 
-***
+* [[Butler Scheduled Tasks|ButlerTasks]]
+* [[Settings (For advanced users only!)|PlexSettings]]
+* [[View State Copy|ViewState]]
+
+You may select the sub-module you wish to use from the menu on the left of the window, below the Plex Media Server module.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools
 ExportTools allows you to output a .csv and/or .xlsx file that contains a full list of your selected Plex library contents.
