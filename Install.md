@@ -10,7 +10,7 @@ You can find the latest installer for PC/Mac/Linux [here](https://github.com/Web
 
 _To run the .appimage package for Linux on Ubuntu_
 
-Download the package from github using Firefox or any other browser.
+Download the .appimage package from the WebTools-NG github page using Firefox or any other browser.
 
 Then, navigate to the downloads folder, right click on the package and select Properties. On the Permissions tab, enable `Allow executing file as program`.
 
@@ -26,7 +26,7 @@ The process will be similar on other distributions of Linux, such as Mint, Debia
 
 Open a Command Prompt or Windows Terminal window and **cd** to the location of WebTools-NG.exe on your PC, then enter the following:
 
-**EG:** `drive:\path\WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
+**E.G.** `drive:\path\WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
 **Note:** The token shown above is bogus and will not work, you must use your own Plex token.
 
