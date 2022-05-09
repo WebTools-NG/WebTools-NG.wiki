@@ -41,5 +41,5 @@ To answer some of the questions you may have:
 
 ***
 
-[[Back|CustomLevels]] | [[Next|Global Settings]]
+[[Back|ETSettings]] | [[Next|Global Settings]]
 
