@@ -18,4 +18,4 @@ It should be noted, that both users must be a part of the same server.
 
 ***
 
-[[Back|ButlerTasks]] | [[Next|Export]]
+[[Back|PlexSettings]] | [[Next|Export]]
