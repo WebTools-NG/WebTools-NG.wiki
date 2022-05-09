@@ -135,6 +135,7 @@ Release Date|X|X|X|X|X|?|X
 Roles|X|X|X|N/A|N/A|?|?
 Season|N/A|?|X|N/A|N/A|N/A|N/A
 Series Title|N/A|?|X|N/A|N/A|N/A|N/A
+Show Title|N/A|N/A|X|N/A|N/A|N/A|N/A
 Similar|X|X|?|X|?|?|?
 Sort title|X|X|X|X|X|X|?
 Studio|X|X|?|N/A|X|?|N/A
