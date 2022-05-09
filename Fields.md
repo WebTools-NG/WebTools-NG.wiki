@@ -79,7 +79,7 @@ IMDB Link|X|X|X|N/A|?|?|N/A
 Intro Start|N/A|N/A|X|N/A|N/A|N/A|N/A
 Intro Stop|N/A|N/A|X|N/A|N/A|N/A|N/A
 Key|X|X|X|X|X|X|X
-Last Viewed at|X|?|?|X|X|X|?
+Last Viewed at|X|X|X|X|X|X|?
 Labels|X|X|?|?|X|?|?
 Location|N/A|X|?|X|?|?|?
 Locked Fields|X|X|X|X|X|X|?
