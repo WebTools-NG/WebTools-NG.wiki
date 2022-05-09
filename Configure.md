@@ -20,17 +20,23 @@ Visit the [[Plex.tv|Plex.tv]] page for more details.
 
 This module consists of a number of sub modules. You may select the sub-module you wish to use below.
 
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server - Butler Scheduled Tasks
+
+On the Plex Media Server > Butler Scheduled Tasks tab, you may run any of the available Butler tasks by selecting the task to run and then click on the Run selected task button.
+
+Visit the [[Plex Media Server - Butler Scheduled Tasks|ButlerTasks]] page for more details.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server - Settings
 
 On the Plex Media Server > Settings tab, you may configure your server using the hidden and advanced server settings.
 
 Visit the [[Plex Media Server - Settings|PlexSettings]] page for more details.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server - Butler Scheduled Tasks
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server - View State Copy
 
-On the Plex Media Server > Butler Scheduled Tasks tab, you may run any of the available Butler tasks by selecting the task to run and then click on the Run selected task button.
+On the Plex Media Server > View State Copy tab, you may copy the View State from one user to another on your server.
 
-Visit the [[Plex Media Server - Butler Scheduled Tasks|ButlerTasks]] page for more details.
+Visit the [[Plex Media Server - View State Copy|ViewState]] page for more details.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools module
 
