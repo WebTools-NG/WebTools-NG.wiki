@@ -45,4 +45,4 @@ To access the module settings, click on ExportTools, then click on Settings belo
 
 ***
 
-[[Back|Export]] | [[Next|CustomLevels]]
+[[Back|CustomLevels]] | [[Next|Language]]
