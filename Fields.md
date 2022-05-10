@@ -129,11 +129,8 @@ Photo Album Poster|N/A|N/A|N/A|N/A|N/A|N/A|X
 Photo Top Album Art|N/A|N/A|N/A|N/A|N/A|N/A|X
 Photo Top Album Name|N/A|N/A|N/A|N/A|N/A|N/A|X
 Photo Top Album Poster|N/A|N/A|N/A|N/A|N/A|N/A|X
-PMS Media Path|X|X|N/A|N/A|N/A|N/A|N/A
+PMS Media Path|X|X|N/A|N/A|N/A|X|N/A
 PMS Metadata Path|X|X|X|X|X|N/A|N/A
-
-| Fields | Movie | TV Episode | TV Show | Audio Album |Audio Artist | Audio Track | Photo |
-
 Poster url|X|X|X|X|X|X|X
 Rating|X|X|X|?|X|?|?
 Release Date|X|X|X|X|X|?|X
