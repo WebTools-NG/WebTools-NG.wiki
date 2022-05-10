@@ -18,4 +18,6 @@ It should be noted, that both users must be a part of the same server.
 
 ***
 
+Also note, that things like Play History will show the time we stamped this into the database, and not the time it was actually watched
+
 [[Back|PlexSettings]] | [[Next|Export]]
