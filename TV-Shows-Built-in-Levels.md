@@ -15,6 +15,7 @@ Here are the fields that will be exported for TV Shows:
 * Audience Rating
 * Content Rating
 * Studio
+* Year
 
 ### All
 
