@@ -47,4 +47,4 @@ You may also reset WebTools-NG back to the programs default settings, simply cli
 
 ***
 
-[[Back|Language]] | [[Next|Troubleshooting]]
+[[Back|Language]] | [[Next|Tips]]
