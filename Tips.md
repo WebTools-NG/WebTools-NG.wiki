@@ -28,7 +28,7 @@ _This tip is intended for new users who may not be familiar with WebTools-NG and
 
 11. Click on the `Save Level` button when you are done.
 12. Click on ExportTools (top left of window) and `Select Export Type`, `Select Sub Type`, `Select Media Library` and `Export Level` you wish to use.
-13. Click on `Export Level` button when you are ready.
+13. Click on the `Export Level` button when you are ready.
 
 See the bottom of the ExportTools module page [[here|Export]] for details on importing a .csv file into Microsoft Excel, so that all data is properly sorted into separate columns for easy viewing.
 
