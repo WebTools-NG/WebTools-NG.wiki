@@ -1,6 +1,6 @@
 ## Hints & Tips
 
-### To help search for missing files from your libraries using the ExportTools module.
+### To help search for missing files from your folders/libraries using the ExportTools module.
 
 _This tip is intended for new users who may not be familiar with WebTools-NG and the ExportTools module._
 
