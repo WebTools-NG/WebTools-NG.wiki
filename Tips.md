@@ -14,7 +14,7 @@ _This tip is intended for new users who may not be familiar with WebTools-NG and
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
 5. Go to Global Settings (lower left of window) and configure the `Select Export Directory` option there.
-6. Next, click on the ExportTools option (top left of Window) and below that, click on Custom Levels.
+6. Click on the ExportTools option (top left of Window) and below that, click on Custom Levels.
 7. In the `Select type to customise` drop down menu, select the type of Plex library you wish to work with.
 8. Click on `Custom Levels` and select `< Define New Level >`.
 9. Give your Custom Level a name and then click on `Save`.
