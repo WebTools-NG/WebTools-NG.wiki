@@ -9,11 +9,11 @@ _This tip is intended for new users who may not be familiar with WebTools-NG and
 1. First, make sure that in Plex Media Server > Settings > Library > `Empty trash automatically after every scan` is **NOT** enabled.
 2. Then install WebTools-NG on your PC/Laptop. See [[Installing WebTools-NG|Install]] for more details.
 3. Open WebTools-NG and sign into your Plex account.
-4. Then, select which server you wish to work with from the server selector drop down menu.
+4. Select which Plex Server you wish to work with from the server selector drop down menu.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
-5. Goto Global Settings (lower left of window) and configure the `Select Export Directory` option there.
+5. Go to Global Settings (lower left of window) and configure the `Select Export Directory` option there.
 6. Next, click on the ExportTools option (top left of Window) and below that, click on Custom Levels.
 7. In the `Select type to customise` drop down menu, select the type of Plex library you wish to work with.
 8. Click on `Custom Levels` and select `< Define New Level >`.
