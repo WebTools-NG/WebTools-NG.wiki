@@ -15,7 +15,7 @@ _This tip is intended for new users who may not be familiar with ExportTools._
 
 5. Goto Global Settings (lower left of window) and configure the `Select Export Directory` option there.
 6. Next, click on the ExportTools option (top left of Window) and below that, click on Custom Levels.
-7. In the `Select type to customise` drop down menu, select the type of library you wish to work with.
+7. In the `Select type to customise` drop down menu, select the type of Plex library you wish to work with.
 8. Click on `Custom Levels` and select `< Define New Level >`.
 9. Give your Custom Level a name and then click on `Save`.
 10. Now, comb through the `Available fields` list and drag each of the following items into the `Custom fields` list:
