@@ -14,7 +14,7 @@ _This tip is intended for new users who may not be familiar with WebTools-NG and
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
 5. Go to [[Global Settings|Global-Settings]] (lower left of window) and configure the `Select Export Directory` option there.
-6. Click on the ExportTools option (top left of Window) and below that, click on Custom Levels.
+6. Click on the [[ExportTools|Export]] option (top left of Window) and below that, click on Custom Levels.
 7. In the `Select type to customise` drop down menu, select the type of Plex library you wish to work with.
 8. Click on `Custom Levels` and select `< Define New Level >`.
 9. Give your Custom Level a name and then click on `Save`.
@@ -27,7 +27,7 @@ _This tip is intended for new users who may not be familiar with WebTools-NG and
 * Part File Path
 
 11. Click on the `Save Level` button when you are done.
-12. Click on ExportTools (top left of window) and `Select Export Type`, `Select Sub Type`, `Select Media Library` and `Export Level` you wish to use.
+12. Click on [[ExportTools|Export]] (top left of window) and `Select Export Type`, `Select Sub Type`, `Select Media Library` and `Export Level` you wish to use.
 13. Click on the `Export Level` button when you are ready.
 
 **Note:** See the bottom of the ExportTools module page [[here|Export]] for details on importing a .csv file into Microsoft Excel, so that all data is properly sorted into separate columns for easy viewing.
