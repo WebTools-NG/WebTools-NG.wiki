@@ -1,4 +1,4 @@
-# Hints & Tips
+## Hints & Tips
 
 ### To help search for missing files from your libraries using the ExportTools module.
 
