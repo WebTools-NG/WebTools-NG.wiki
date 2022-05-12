@@ -1,0 +1,34 @@
+### To help search for missing files from your libraries using the ExportTools module.
+
+_This tip is intended for new users who may not be familiar with ExportTools._
+
+***
+
+1. First, make sure that in Plex Media Server > Settings > Library > `Empty trash automatically after every scan` is **NOT** enabled.
+2. Then install WebTools-NG on your PC/Laptop. See [[Installing WebTools-NG|Install]] for more details.
+3. Open WebTools-NG and sign into your Plex account.
+4. Then, select which server you wish to work with from the server selector drop down menu.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
+
+5. Goto Global Settings (lower left of window) and configure the `Select Export Directory` option there.
+6. Next, click on the ExportTools option (top left of Window) and below that, click on Custom Levels.
+7. In the `Select type to customise` drop down menu, select the type of library you wish to work with.
+8. Click on `Custom Levels` and select `< Define New Level >`.
+9. Give your Custom Level a name and then click on `Save`.
+10. Now, comb through the `Available fields` list and drag each of the following items into the `Custom fields` list:
+
+* Title
+* Part Accessible
+* Part Exists
+* Part File Combined
+* Part File Path
+
+11. Click on the `Save Level` button when you are done.
+12. Click on ExportTools (top left of window) and `Select Export Type`, `Select Sub Type`, `Select Media Library` and `Export Level` you wish to use.
+13. Click on `Export Level` when you are ready.
+
+
+
+***
+
