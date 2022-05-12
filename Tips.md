@@ -2,7 +2,7 @@
 
 ### To help search for missing files from your libraries using the ExportTools module.
 
-_This tip is intended for new users who may not be familiar with ExportTools._
+_This tip is intended for new users who may not be familiar with WebTools-NG and the ExportTools module._
 
 ***
 
