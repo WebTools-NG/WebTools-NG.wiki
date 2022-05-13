@@ -46,6 +46,14 @@ Here we list known issues.
 
 **Note:** The settings select bug has been identified and corrected in the pre-release version found here: https://www.dropbox.com/sh/7o2ywjl02z2dby2/AAAcyezuMrCIAsiZvEKiu_3Wa?dl=0
 
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Docker-logo.png" width="48" height="48" /> Docker
+
+* If you are using a Docker container and you access your Plex Media Server from a different IP Address to that of the container, then you should enter the URL into the `Plex > Settings > Network > Custom server access URLs` box like so:
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Custom%20Server%20Access.png)
+
+This will allow WebTools-NG to access your server from the specified URL instead of the Docker container URL, which usually begins with 172.x.x.x
+
 ***
 
 [[Back|WT-NG-Forum]] | [[Next|FAQ]]
