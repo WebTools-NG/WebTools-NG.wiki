@@ -17,7 +17,7 @@
       * [[Built-in Levels|Export-Tools-Built-in-Levels]]
       * [[Available Fields for Levels|Fields]]
       * [[Available Fields for Playlists|Playlists]]
-* [[Plex.tv|Plex.tv]]
+* [[Plex.TV|Plex.tv]]
 * [[Plex Media Server|PMS]]
     * [[Butler Scheduled Tasks|ButlerTasks]]
     * [[Settings|PlexSettings]]
