@@ -25,7 +25,7 @@ We hope you enjoy using WebTools-NG :)
 
 ***
 
-A huge thanks goes to our friends @ [POEditor](https://poeditor.com), they kindly provided us with a [translation site](Translator) for free, since WebTools-NG is an Open-Source project.
+WebTools-NG may be configured to use many different languages, thanks to the many translators that support this project and a huge thanks goes to our friends @ [POEditor](https://poeditor.com), they kindly provided us with a [translation site](Translator) for free, since WebTools-NG is an Open-Source project.
 
 ***
 
