@@ -53,7 +53,7 @@ Here we list known issues.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Custom%20Server%20Access.png)
 
-This will allow WebTools-NG to access your server from the specified URL instead of the Docker container URL, which usually begins with 172.x.x.x
+  * This will allow WebTools-NG to access your server from the specified URL instead of the Docker container URL, which usually begins with 172.x.x.x
 
 ***
 
