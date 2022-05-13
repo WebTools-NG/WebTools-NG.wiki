@@ -106,6 +106,7 @@ Media Width|X|N/A|X|N/A|N/A|?|X
 MetaData Language|X|X|X|X|X|?|N/A
 MetaDB Link|X|X|?|N/A|N/A|?|N/A
 Mood|N/A|N/A|N/A|X|X|X|?
+Optimized versions|X|X|N/A|N/A|N/A|N/A|N/A
 Original Title|X|X|X|X|N/A|X|?
 Part Accessible|X|N/A|X|N/A|N/A|X|X
 Part Container|X|N/A|X|N/A|N/A|X|X
