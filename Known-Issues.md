@@ -42,9 +42,10 @@ Here we list known issues.
 
 * If you choose to output Posters and/or Art, make sure you select at least the Title field to export as well. Also, in ExportTools settings, make sure you enter the width and height separated by an asterix `*` like so: **400*600**.
 
-* With version v0.3.16 of WebTools-NG there was a bug with the ExportTools > Settings page where upon entering the page you are unable to make changes to the settings. A workaround is to open Help > About WebTools, close the dialogue and then proceed to make changes to the settings. An alternative method is to click outside of the WebTools-NG window, to deselect the window and then click on the window again and continue as normal.
+* With version v0.3.16 of WebTools-NG & ExportTools > Settings
+  * There was a bug with the ExportTools > Settings page where upon entering the page you are unable to make changes to the settings. A workaround is      to open Help > About WebTools, close the dialogue and then proceed to make changes to the settings. An alternative method is to click outside of the WebTools-NG window, to deselect the window and then click on the window again and continue as normal.
 
-**Note:** The settings select bug has been identified and corrected in the pre-release version found here: https://www.dropbox.com/sh/7o2ywjl02z2dby2/AAAcyezuMrCIAsiZvEKiu_3Wa?dl=0
+* **Note:** The settings select bug has been identified and corrected in the pre-release version found here: https://www.dropbox.com/sh/7o2ywjl02z2dby2/AAAcyezuMrCIAsiZvEKiu_3Wa?dl=0
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Docker-logo.png" width="48" height="48" /> Docker
 
