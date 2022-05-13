@@ -41,5 +41,5 @@ To answer some of the questions you may have:
 
 ***
 
-[[Back|ETSettings]] | [[Next|Global Settings]]
+[[Back|ViewState]] | [[Next|Global Settings]]
 
