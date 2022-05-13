@@ -20,4 +20,4 @@ It should be noted, that both users must be a part of the same server.
 
 Also note, that things like Play History will show the time we stamped this into the database, and not the time it was actually watched. Due to this, media in progress might show in "Continue Watching" hub for a short period for the target user
 
-[[Back|PlexSettings]] | [[Next|Export]]
+[[Back|PlexSettings]] | [[Next|Language]]
