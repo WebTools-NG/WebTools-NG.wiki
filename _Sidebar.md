@@ -11,18 +11,17 @@
 * [[Help Menu|Help Menu]]
 
 ### Modules
-* [[Plex.tv|Plex.tv]]
-* [[Plex Media Server|PMS]]
-    * [[Butler Scheduled Tasks|ButlerTasks]]
-    * [[Settings|PlexSettings]]
-    * [[View State Copy|ViewState]] 
 * [[ExportTools|Export]]
     * [[Custom Levels|CustomLevels]]
     * [[Settings|ETSettings]]
       * [[Built-in Levels|Export-Tools-Built-in-Levels]]
       * [[Available Fields for Levels|Fields]]
       * [[Available Fields for Playlists|Playlists]]
-
+* [[Plex.tv|Plex.tv]]
+* [[Plex Media Server|PMS]]
+    * [[Butler Scheduled Tasks|ButlerTasks]]
+    * [[Settings|PlexSettings]]
+    * [[View State Copy|ViewState]] 
 
 ### Options
 * [[Language|Language]]
