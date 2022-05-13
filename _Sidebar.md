@@ -10,7 +10,7 @@
 * [[View Menu|View Menu]]
 * [[Help Menu|Help Menu]]
 
-### Modules
+### Tool Modules
 * [[ExportTools|Export]]
     * [[Custom Levels|CustomLevels]]
     * [[Settings|ETSettings]]
