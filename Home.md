@@ -1,6 +1,6 @@
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Welcome to the WebTools-NG Help Wiki!
 
-![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-820x512-title.png)
+![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-512-NG.png)
 
 [![GitHub issues](https://img.shields.io/github/issues/WebTools-NG/WebTools-NG.svg?style=flat)](https://github.com/WebTools-NG/WebTools-NG/issues)
 [![Release](https://img.shields.io/github/release/WebTools-NG/WebTools-NG.svg?style=flat)](https://github.com/WebTools-NG/WebTools-NG/releases/latest)
