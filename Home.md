@@ -13,13 +13,15 @@
 
 **WebTools-NG** (Next Generation) is a stand-alone program designed to help users of Plex Media Server, organise and maintain their media and server.
 
-Simply install WebTools-NG on your PC/Laptop. Open WebTools-NG and sign into your Plex account in order to use the program.
+Simply install WebTools-NG on your PC/Laptop. Open WebTools-NG and sign into your Plex account in order to use the program to help maintain your Plex Media Server/s.
 
-The program consists of a number of separate modules that allow you to control and maintain your Plex Media Server and keep tabs on your media.
+The menu on the right of this page, will allow you to explore WebTools-NG and all of it's functions and features.
+
+We hope you enjoy using WebTools-NG :)
 
 **Note:** Before using WebTools-NG, you must have a fully installed and working Plex Media Server installation and it must be connected to the Internet in order for WebTools-NG to contact the Plex Media Server. To download and to configure Plex Media Server, see the support pages at [Plex](https://support.plex.tv/hc/en-us).
 
-A huge thanks goes to our friends @ [POEditor](https://poeditor.com), they kindly provided us with a [translation site](Translator) for free, since WebTools-NG is an Open-Source project
+A huge thanks goes to our friends @ [POEditor](https://poeditor.com), they kindly provided us with a [translation site](Translator) for free, since WebTools-NG is an Open-Source project.
 
 ***
 
