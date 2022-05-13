@@ -44,7 +44,7 @@ Here we list known issues.
 
 * With version v0.3.16 of WebTools-NG there was a bug with the ExportTools > Settings page where upon entering the page you are unable to make changes to the settings. A workaround is to open Help > About WebTools, close the dialogue and then proceed to make changes to the settings. An alternative method is to click outside of the WebTools-NG window, to deselect the window and then click on the window again and continue as normal.
 
-This bug has been identified and corrected in the pre-release version found here: https://www.dropbox.com/sh/7o2ywjl02z2dby2/AAAcyezuMrCIAsiZvEKiu_3Wa?dl=0
+**Note:** The settings select bug has been identified and corrected in the pre-release version found here: https://www.dropbox.com/sh/7o2ywjl02z2dby2/AAAcyezuMrCIAsiZvEKiu_3Wa?dl=0
 
 ***
 
