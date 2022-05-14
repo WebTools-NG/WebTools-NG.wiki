@@ -8,7 +8,7 @@ Before doing anything else, select which server you wish to work with from the s
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/ButlerTasks.png)
+<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/ButlerTasks.png" />
 
 The Butler Scheduled Tasks module allows you to run any Butler tasks when you feel they need to be run.
 
