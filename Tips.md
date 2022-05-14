@@ -6,7 +6,7 @@ _This tip is intended for new users who may not be familiar with WebTools-NG and
 
 ***
 
-1. First, make sure that in Plex Media Server > Settings > Library > `Empty trash automatically after every scan` is **NOT** enabled.
+1. First, make sure that `Plex > Settings > Library > Empty trash automatically after every scan` is **NOT** enabled.
 2. Then install WebTools-NG on your PC/Laptop. See [[Installing WebTools-NG|Install]] for more details.
 3. Open WebTools-NG and sign into your Plex account.
 4. Select which Plex Server you wish to work with from the server selector drop down menu.
