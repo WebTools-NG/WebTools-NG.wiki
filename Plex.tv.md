@@ -8,7 +8,7 @@ Simply select the users name from the Select User drop down menu and you will be
 
 You may also click on the **_Export user to CSV_** button to save the users details to a .csv file or click on the **_Export all users to CSV_** button to save all users and their details to a .csv file.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex-tv/Plex-tvSettings-b.png)
+<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex-tv/Plex-tvSettings-b.png" />
 
 ***
 
