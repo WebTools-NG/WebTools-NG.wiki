@@ -19,7 +19,7 @@ Here we list known issues.
 * No Icon for Linux
   * This is sadly an Electron issue, and out of our hands
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Apple-logo-grey-625x625.png" width="48" height="48" /> Mac OS 
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Apple-logo.png" width="48" height="48" /> Mac OS 
 
 * There's a warning, when running the dmg file on a Mac, stating it's untrusted
   * This is due to the fact, that the app is not signed. We sadly, don't the have money to pay an annual fee to Apple just for this
@@ -49,7 +49,7 @@ Here we list known issues.
 
 * **Note:** The settings select bug has been identified and corrected in the pre-release version found here: https://www.dropbox.com/sh/7o2ywjl02z2dby2/AAAcyezuMrCIAsiZvEKiu_3Wa?dl=0
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Docker-logo.png" width="48" height="48" /> Docker
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Docker-logo-01.png" width="48" height="48" /> Docker
 
 * If you are using a Docker container and you access your Plex Media Server from a different IP Address to that of the container, then you should enter the Plex Media Server URL into the `Plex > Settings > Network > Custom server access URLs` box like so:
 
