@@ -19,7 +19,7 @@ The Plex Media Server module is a landing page for several sub-modules including
 
 You may select the sub-module you wish to use from the menu on the left of the window, below the Plex Media Server module.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools module
 ExportTools allows you to output a .csv and/or .xlsx file that contains a full list of your selected Plex library contents.
 
 This is handy for diagnosing problems with your Plex library or if you simply want to see what information Plex holds about your media.
