@@ -1,4 +1,4 @@
-## Troubleshooting
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Troubleshooting
 
 If you are creating a [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues) report or you want to troubleshoot some problem with WebTools-NG, logs are the way to go and they are mandatory if you are creating a [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues) report.
 
