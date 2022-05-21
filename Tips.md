@@ -1,4 +1,4 @@
-## Hints & Tips
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Hints & Tips
 
 ### To help search for missing files from your folders/libraries using the ExportTools module.
 
