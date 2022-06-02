@@ -9,7 +9,7 @@ On the Global Settings tab, you are able to set various parameters. The defaults
 * **Select Date/Time Format**
    * This option allows you to set the Date/Time format according to your preferred region/language settings.
 * **Date Style**
-   * This option allows you to select Full, Long, Medium or Short Dates styles.
+   * This option allows you to select Full, Long, Medium or Short Date styles.
 * **Time Stlye**
    * This option allows you to select Full, Long, Medium or Short Time styles.
 * **Timeout when requesting info from PMS in sec**
