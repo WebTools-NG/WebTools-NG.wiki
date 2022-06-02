@@ -138,6 +138,13 @@ Release Date|X|X|X|X|X|?|X
 Roles|X|X|X|N/A|N/A|?|?
 Season|N/A|?|X|N/A|N/A|N/A|N/A
 Series Title|N/A|?|X|N/A|N/A|N/A|N/A
+Show Prefs Episode sorting|N/A|N/A|X|N/A|N/A|N/A|N/A
+Show Prefs Keep|N/A|N/A|X|N/A|N/A|N/A|N/A
+Show Prefs Delete episodes after playing|N/A|N/A|X|N/A|N/A|N/A|N/A
+Show Prefs Seasons|N/A|N/A|X|N/A|N/A|N/A|N/A
+Show Prefs Episode ordering|N/A|N/A|X|N/A|N/A|N/A|N/A
+Show Prefs Metadata language|N/A|N/A|X|N/A|N/A|N/A|N/A
+Show Prefs Use original title|N/A|N/A|X|N/A|N/A|N/A|N/A
 Show Title|N/A|N/A|X|N/A|N/A|N/A|N/A
 Similar|X|X|?|X|?|?|?
 Sort title|X|X|X|X|X|X|?
