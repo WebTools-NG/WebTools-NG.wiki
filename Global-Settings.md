@@ -7,7 +7,7 @@ On the Global Settings tab, you are able to set various parameters. The defaults
 * **Select Export Directory**
    * This option will allow you to select a folder for any output files to be stored in. A WebTools-NG folder will be created in your desired location and inside of the WebTools-NG folder, a module folder will be created, EG: ExportTools.
 * **Select Date/Time Format**
-   * This option allows you to set the Date/Time format according to your preferred region/language settings.
+   * This option allows you to set the Date/Time format according to your preferred Region/Language settings.
 * **Date Style**
    * This option allows you to select Full, Long, Medium or Short Date styles.
 * **Time Stlye**
