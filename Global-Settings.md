@@ -2,7 +2,7 @@
 
 On the Global Settings tab, you are able to set various parameters. The defaults are shown in the image below. These parameters should be configured as described below for troubleshooting issues with WebTools-NG.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSettings1.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSettings.png)
 
 * **Select Export Directory**
    * This option will allow you to select a folder for any output files to be stored in. A WebTools-NG folder will be created in your desired location and inside of the WebTools-NG folder, a module folder will be created, EG: ExportTools.
