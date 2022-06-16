@@ -4,7 +4,9 @@
 
 All you need is a working Plex Media Server that is connected to the Internet, allowing WebTools-NG to connect to your server via plex.tv.
 
-The Tool modules that are currently available in WebTools-NG include:
+There are several Tool modules which make up WebTools-NG and they are available for use in maintaining your Plex Media Server/s.
+
+The Tool modules that are currently available in WebTools-NG include the following:
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools module
 ExportTools allows you to output a .csv and/or .xlsx file that contains a full list of your selected Plex library contents.
