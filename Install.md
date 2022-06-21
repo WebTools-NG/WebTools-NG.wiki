@@ -1,8 +1,10 @@
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Installing WebTools-NG
 
-To install WebTools-NG, simply download the package required for your OS and double click on it.
+To install WebTools-NG, simply download the package required for your PC/Laptop's OS and double click on it.
 
 You can find the latest installer for PC/Mac/Linux [here](https://github.com/WebTools-NG/WebTools-NG/releases/latest).
+
+After installing WebTools-NG on your PC/Laptop, you may use the following methods to open and log into your Plex account automatically. You should use these methods with caution as they could lead to any person/user or intruder having full access to your Plex Media Server/s.
 
 ***
 
