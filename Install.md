@@ -54,7 +54,7 @@ To find your Plex Token, see this page: [Finding a Plex authentication token](ht
 
 ***
 
-After installing WebTools-NG on your PC/Laptop, you may use the following method to open and log into your Plex account automatically. You should use this method with caution, particularly if you add the commands to a script/batch file, as it may lead to any person/user or intruder having full access to your Plex Media Server/s.
+After installing WebTools-NG on your PC/Laptop, you may use the following method to open and log into your Plex account automatically.
 
 #### Running the program from the commandline/terminal
 
@@ -65,6 +65,8 @@ If you simply run the executable by double clicking on it, you'll be prompted fo
 `X-Plex-Token=(Your_Plex_Token_Here)`
 
 The command may be added to a batch or script file to save entering the Plex token each time. You may then simply 'run' the script file each time you wish to open WebTools-NG.
+
+You should use this method with caution, particularly if you add the commands to a script/batch file, as it may lead to any person/user or intruder having full access to your Plex Media Server/s.
 
 ***
 
