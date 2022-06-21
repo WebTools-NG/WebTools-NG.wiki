@@ -32,6 +32,8 @@ _This tip is intended for new users who may not be familiar with WebTools-NG and
 
 **Note:** See the bottom of the ExportTools module page [[here|Export]] for details on importing a .csv file into Microsoft Excel, so that all data is properly sorted into separate columns for easy viewing.
 
+You may then compare the listed file paths in Excel, against your actual file/directory path/s for any missing files etc.
+
 ***
 
 [[Back|Global-Settings]] | [[Next|Troubleshooting]]
