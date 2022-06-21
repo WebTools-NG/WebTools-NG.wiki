@@ -11,7 +11,7 @@ Also see the [[Global Settings|Global-Settings]] page to set the logging level a
 * **Quit**
    * This option should be obvious, it will Quit the program and close the WebTools-NG window.
 
-Report any issues you may be having, [here](https://github.com/WebTools-NG/WebTools-NG/issues).
+Please report any issues you may be having, [here](https://github.com/WebTools-NG/WebTools-NG/issues), thanks.
 
 ***
 
