@@ -10,6 +10,12 @@ You should always select the Plex Media Server you wish to work with in the Serv
 
 You may expand or collapse the sidebar menu by clicking on the double arrow icon on the bottom left of the window.
 
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools module
+
+The ExportTools module has a number of important settings that you should select.
+
+To configure the ExportTools module, see this page [[ExportTools|Export]].
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex-tv/Plex-tv.png" width="32" height="32" /> Plex.tv module
 
 This module will show some details about those who share your server and only requires that you choose a server before using the module.
@@ -19,12 +25,6 @@ Visit the [[Plex.tv|Plex.tv]] page for more details.
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server module
 
 This module consists of a number of sub modules. You may select the sub-module you wish to use below the Plex Media Server option.
-
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools module
-
-The ExportTools module has a number of important settings that you should select.
-
-To configure the ExportTools module, see this page [[ExportTools|Export]].
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
 
