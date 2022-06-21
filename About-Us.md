@@ -8,7 +8,7 @@ Oh, Us ... hmmm ... not much to say here, move along ... lol
 
 Oh OK ... WebTools-NG was brought to you by:
 
-Him --> Tommy (aka [dane22](https://forums.plex.tv/u/dane22/summary)), a Plex community member ([ukdtom](https://github.com/ukdtom) on GitHub)
+Him --> Tommy (aka [dane22](https://forums.plex.tv/u/dane22/summary)), a Plex community member (now employee) ([ukdtom](https://github.com/ukdtom) on GitHub)
 
 and 
 
