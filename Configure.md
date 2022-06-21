@@ -26,6 +26,8 @@ Visit the [[Plex.tv|Plex.tv]] page for more details.
 
 This module consists of a number of sub modules. You may select the sub-module you wish to use below the Plex Media Server option.
 
+Visit the [[Plex Media Server|PMS]] page for more details.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
 
 On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially when you need to troubleshoot WebTools-NG.
