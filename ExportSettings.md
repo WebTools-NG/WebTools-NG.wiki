@@ -29,6 +29,10 @@ This allows you to configure the ExportTools module settings.
 
 ***
 
+See the [[Hints & Tips|Tips]] page for details on importing a .csv file into Microsoft Excel.
+
+***
+
 [[Back|GeneralSettings]] | [[Next|PMSSettings]]
 
 
