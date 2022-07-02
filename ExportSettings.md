@@ -1,1 +1,32 @@
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> ExportTools Settings
+
+This allows you to configure the ExportTools settings
+
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/02%20-%20ExportTools%20Settings.png)
+
+* **Select Export Directory**
+   * This option will allow you to select a folder for any output files to be stored in. A WebTools-NG folder will be created in your desired location and inside of the WebTools-NG folder, a module folder will be created, EG: ExportTools.
+* **Select Date/Time Format**
+   * This option allows you to set the Date/Time format according to your preferred Region/Language settings.
+* **Date Style**
+   * This option allows you to select Full, Long, Medium or Short Date styles.
+* **Time Style**
+   * This option allows you to select Full, Long, Medium or Short Time styles.
+* **Delimiter for multiple info in same field**
+   * This option allows you to set the separator used when the field contains multiple pieces of information.
+* **Qualifier to use with a text based field for CSV (Use space for none)**
+   * This option allows you to set the.
+* **What to use if a field can't be found**
+   * This option allows you to set the character/s you wish to use when a field is blank, or cannot be found.
+* **Delimiter between columns in CSV file (Use 9 for TAB)**
+   * This option allows you to set the column separator so that Excel/Open Office etc. is able to distinguish the columns within the .csv file.
+* **Replace Return character with**
+   * This option allows you to set the word or characters used to replace the hidden Return (Line Feed/Line End) characters within the .csv file.
+* **Replace NewLine character with**
+   * This option allows you to set the word or characters used to replace the hidden NewLine (Line Feed/Line End) characters within the .csv file.
+
+
+
+
+
+
