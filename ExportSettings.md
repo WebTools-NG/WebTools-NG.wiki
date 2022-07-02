@@ -24,8 +24,8 @@ This allows you to configure the ExportTools settings
    * This option allows you to set the word or characters used to replace the hidden Return (Line Feed/Line End) characters within the .csv file.
 * **Replace NewLine character with**
    * This option allows you to set the word or characters used to replace the hidden NewLine (Line Feed/Line End) characters within the .csv file.
-
-Click on the `Return to main Settings` button to return you to the Global Settings page.
+* **Return to main Settings**
+   * Click on the `Return to main Settings` button to return you to the Global Settings page.
 
 ***
 
