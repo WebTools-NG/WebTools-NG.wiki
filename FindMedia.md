@@ -22,7 +22,7 @@ Once the library has been selected above, click on the `Run` button to find any 
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-02.png)
 
-You may also click on the settings button in the top right corner of the Find Media page and adjust the various settings there.
+You may also click on the settings button in the top right corner of the Find Media page and adjust the following settings there.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-03.png)
 
