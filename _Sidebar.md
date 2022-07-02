@@ -13,7 +13,6 @@
 ### Tool Modules
 * [[ExportTools|Export]]
     * [[Custom Levels|CustomLevels]]
-    * [[Settings|ETSettings]]
       * [[Built-in Levels|Export-Tools-Built-in-Levels]]
       * [[Available Fields for Levels|Fields]]
       * [[Available Fields for Playlists|Playlists]]
