@@ -32,4 +32,4 @@ From everyone here, thank you for using WebTools-NG. We hope you enjoy it and fi
 
 ***
 
-[[Back|FAQ]] | [[Next|Contact]]
+[[Back|Translator]] | [[Next|Contact]]
