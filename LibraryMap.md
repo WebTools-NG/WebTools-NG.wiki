@@ -10,7 +10,7 @@ Click on the `Select Media Library` drop down menu and select the library you wi
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/05%20-%20Library%20Mapping%20dialogue.png)
 
-To change the folder/directory path, click on the address shown under Workstation in order to change it.
+To change the folder/directory path, click on the address shown under `PMS` or `Workstation` in order to change it.
 
 This may require you to enter the UNC (\\\Device Name\path\path) address for your NAS or other device into the file/folder dialogue.
 
