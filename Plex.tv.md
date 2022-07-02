@@ -10,4 +10,8 @@ You may also click on the **_Export user to CSV_** button to save the users deta
 
 ***
 
+See the [[Hints & Tips|Tips]] page for details on importing a .csv file into Microsoft Excel.
+
+***
+
 [[Back|CustomLevels]] | [[Next|PMS]]
