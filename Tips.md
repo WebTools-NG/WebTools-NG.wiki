@@ -25,7 +25,7 @@ _To open the .csv file in Microsoft Excel:_
 
 ***
 
-### Set Default Column Separator for Microsoft Excel.
+### Set Default Column Separator for Microsoft Excel, Windows 10 or later.
 
 For Windows 10 version 2004 or later and with Microsoft Office installed locally, If you wish to change the default Column Separator for Excel .csv files, then follow the directions below.
 
