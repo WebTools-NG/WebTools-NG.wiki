@@ -4,6 +4,14 @@ Library Mapping allows you to select the library you wish to work with when usin
 
 The file/directory path will then be compared to the Plex Media Server database in order to locate any missing files that may exist between the folder/directory and the PMS database.
 
+***
+
+Before you do anything else, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
+
+***
+
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/04%20-%20Library%20Mapping.png)
 
 Click on the `Select Media Library` drop down menu and select the library you wish to work with. The following information will appear showing the configured `PMS` database location and the current location on your `Workstation` or Server device.
