@@ -18,4 +18,4 @@ This may also depend on your PC/Laptop OS.
 
 ***
 
-[[Back|Language]] | [[Next|Tips]]
+[[Back|PMSSettings]] | [[Next|Tips]]
