@@ -2,9 +2,7 @@
 
 The ExportTools module allows you to export all of the information about your media into an XLSX and/or CSV file!
 
-To configure the ExportTools module click on ExportTools, then [[Settings|ETSettings]] (displayed under the ExportTools menu item).
-
-Also, click on ExportTools, then [[Custom Levels|CustomLevels]] (displayed under the Settings menu) to create any custom levels you may wish to use to export your media with.
+Also, click on ExportTools, then [[Custom Levels|CustomLevels]] (displayed under the ExportTools menu) to create any custom levels you may wish to use to export your media with.
 
 ***
 
@@ -14,7 +12,7 @@ Before you do anything else, make sure you have selected a server to work with. 
 
 Now select the type of library or playlist you wish to export and then select the sub type, which may be audio, video, etc. 
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-SelectLibraryType-02.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-01.png)
 
 Now select which library you wish to output from the Select Media Library drop down menu.
 
@@ -46,7 +44,36 @@ _If you select the Sub Type to be Playlists, then you are not able to select any
 
 ***
 
-* [[ExportTools Settings|ETSettings]]
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-02.png)
+
+Click on the Settings button in the top right corner of the ExportTools page in order to set the following settings:
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-03.png)
+
+* **Poster width * height**
+   * This sets the width and height for your posters. The posters will be scaled to this resolution during the export. Make sure you use and `*` and NOT an `X` when defining the dimensions.
+* **Art width * height**
+   * This sets the width and height for your posters. The posters will be scaled to this resolution during the export. Make sure you use and `*` and NOT an `X` when defining the dimensions.
+* **Export to csv**
+   * This option allows you to export to a .csv file ready to import into Microsoft Excel, Open Office, etc.
+* **Export to xlsx**
+   * This option allows you to export to a .xlsx file ready to import into Microsoft Excel, Open Office, etc. This option is currently disabled.
+* **Default "Original Title" to "Title", if empty**
+   * This option allows you to replace the `Original Title` field with the `Title` field if the `Original Title` field is empty.
+* **Default "Sort Title" to "Title", if empty**
+   * This option allows you to replace the `Sort Title` field with the `Title` field if the `Sort Title` field is empty.
+* **For Suggested filename strip extra info from filename so only essential info is kept**
+   * This option allows you to remove unnecessary information from the suggested filename.
+* **When suggesting file or foldername, use original title**
+   * This option allows you to replace the suggested title with the original title.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-04.png)
+
+This drop down menu will allow you to select which online database to use when suggesting file/folder names.
+
+Do NOT forget to configure the Export settings on the Global Settings -> [[Export|ExportSettings]] page.
+
+***
 
 * [[ExportTools Custom Levels|CustomLevels]]
 
