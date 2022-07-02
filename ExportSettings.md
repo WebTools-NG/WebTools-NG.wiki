@@ -21,9 +21,9 @@ This allows you to configure the ExportTools module settings.
 * **Delimiter between columns in CSV file (Use 9 for TAB)**
    * This option allows you to set the column separator so that Excel/Open Office etc. is able to distinguish the columns within the .csv file. It is recommended that you use the pipe character `|` as the separator.
 * **Replace Return character with**
-   * This option allows you to set the word or characters used to replace the hidden Return (Line Feed/Line End) characters within the .csv file. <Return> is the recommended default.
+   * This option allows you to set the word or characters used to replace the hidden Return (Line Feed/Line End) characters within the .csv file. `<Return>` is the recommended default.
 * **Replace NewLine character with**
-   * This option allows you to set the word or characters used to replace the hidden NewLine (Line Feed/Line End) characters within the .csv file. <Newline> is the recommended default.
+   * This option allows you to set the word or characters used to replace the hidden NewLine (Line Feed/Line End) characters within the .csv file. `<Newline>` is the recommended default.
 * **Return to main Settings**
    * Click on the `Return to main Settings` button to return you to the Global Settings page.
 
