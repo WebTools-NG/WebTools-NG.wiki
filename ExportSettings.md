@@ -29,7 +29,7 @@ This allows you to configure the ExportTools module settings.
 
 ***
 
-[[Back|Language]] | [[Next|Tips]]
+[[Back|GeneralSettings]] | [[Next|PMSSettings]]
 
 
 
