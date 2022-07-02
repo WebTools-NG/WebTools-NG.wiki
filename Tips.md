@@ -36,8 +36,7 @@ You may then compare the listed file paths in Excel, against your actual file/di
 
 ***
 
-
-**To import a .csv file so that the columns are presented correctly:**
+### To import a .csv file so that the columns are presented correctly:
 
 _To open the .csv file in Microsoft Excel:_
 
