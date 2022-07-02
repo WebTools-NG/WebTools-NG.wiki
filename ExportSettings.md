@@ -19,7 +19,7 @@ This allows you to configure the ExportTools module settings.
 * **What to use if a field can't be found**
    * This option allows you to set the character/s you wish to use when a field is blank, or cannot be found.
 * **Delimiter between columns in CSV file (Use 9 for TAB)**
-   * This option allows you to set the column separator so that Excel/Open Office etc. is able to distinguish the columns within the .csv file. It is recommended that you use the pipe character `|` as the separator.
+   * This option allows you to set the column separator so that Excel/Open Office etc. is able to distinguish the columns within the .csv file. It is recommended that you use the pipe character `|` as the separator. See the [[Hints & Tips|Tips]] page to set the default column separator for Microsoft Excel in Windows 10 or later.
 * **Replace Return character with**
    * This option allows you to set the word or characters used to replace the hidden Return (Line Feed/Line End) characters within the .csv file. `<Return>` is the recommended default.
 * **Replace NewLine character with**
