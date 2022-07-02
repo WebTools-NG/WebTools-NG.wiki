@@ -12,9 +12,11 @@ Before you do anything else, make sure you have selected a server to work with. 
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-01.png)
 
-Click on the `Select Media Library` button and select the library you wish to work with. Make sure you have already selected the correct library to work with on the Global Settings - Library Mapping page beforehand.
+Click on the `Select Media Library` button and select the library you wish to work with.
 
-Once the library has been selected, click on the `Run` button to find any missing media.
+**Make sure you have already selected the correct library to work with on the Global Settings - Library Mapping page beforehand.**
+
+Once the library has been selected above, click on the `Run` button to find any missing media.
 
 ***
 
