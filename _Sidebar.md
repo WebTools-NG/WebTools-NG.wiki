@@ -19,6 +19,7 @@
 * [[Plex.TV|Plex.tv]]
 * [[Plex Media Server|PMS]]
     * [[Butler Scheduled Tasks|ButlerTasks]]
+    * [[Find Media|FindMedia]]
     * [[Settings|PlexSettings]]
     * [[View State Copy|ViewState]] 
 
