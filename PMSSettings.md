@@ -31,4 +31,4 @@ This allows you to set the various parameters used by the Plex Media Server modu
 
 ***
 
-[[Back|Language]] | [[Next|Tips]]
+[[Back|ExportSettings]] | [[Next|LibraryMap]]
