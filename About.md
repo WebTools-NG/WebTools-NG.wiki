@@ -24,7 +24,7 @@ The Plex Media Server module is a landing page for several sub-modules including
 
 * [[Butler Scheduled Tasks|ButlerTasks]]
 * [[Find Media|FindMedia]]
-* [[Settings (For advanced users only!)|PlexSettings]]
+* [[Settings|PlexSettings]] (For advanced users only!)
 * [[View State Copy|ViewState]]
 
 You may select the sub-module you wish to use from the menu on the left of the window, below the Plex Media Server module.
