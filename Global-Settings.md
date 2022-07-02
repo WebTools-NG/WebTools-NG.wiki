@@ -4,16 +4,16 @@ On the Global Settings tab, you are able to select from a number of settings gro
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSettings2.png)
 
-* **General Settings**
+* **[[General Settings|GeneralSettings]]**
    * This area allows you to set the global settings for the WebTools-NG program.
 
-* **Export Settings**
+* **[[ExportTools Settings|ExportSettings]]**
    * This area allows you to set the settings for the ExportTools module.
 
-* **PMS Settings**
+* **[[PMS Settings|PMSSettings]]**
    * This area allows you to set the settings for the Plex Media Server module.
 
-* **Library Mapping**
+* **[[Library Mapping|LibraryMap]]**
    * This area allows you to set the local directory/folder list for your Libraries.
 
 ***
