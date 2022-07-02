@@ -18,4 +18,4 @@ The various settings are explained below.
 
 ***
 
-[[Back|Language]] | [[Next|Tips]]
+[[Back|Global-Settings]] | [[Next|ExportSettings]]
