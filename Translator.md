@@ -17,3 +17,7 @@ But first of all, to answer some questions here:
 * How do I see my translations in action?
   * The second you make a change on the translation site, it's active
   * To see it in WebTools-NG, go to the [Language](https://github.com/WebTools-NG/WebTools-NG/wiki/Language) page, and click on `Force download`
+
+***
+
+[[Back|FAQ]] | [[Next|About-Us]]
