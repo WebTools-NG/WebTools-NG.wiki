@@ -2,9 +2,13 @@
 
 The Find Media module allows you to scan your local folders and compare the list to the files held in your Plex Media Server database in order to locate files that may exist locally, but have not been found or included in your Plex Media Server library.
 
+***
+
 Before you do anything else, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
+
+***
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-01.png)
 
