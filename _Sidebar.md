@@ -26,6 +26,10 @@
 ### Options
 * [[Language|Language]]
 * [[Global Settings|Global Settings]]
+    * [[General Settings|GeneralSettings]]
+    * [[ExportTools Settings|ExportSettings]]
+    * [[PMS Settings|PMSSettings]]
+    * [[Library Mapping|LibraryMap]]
 
 ### Help
 * [[Hints & Tips|Tips]]
