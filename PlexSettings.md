@@ -47,4 +47,8 @@ You may also click on the **_Export selected group settings to CSV_** button to 
 
 ***
 
+See the [[Hints & Tips|Tips]] page for details on importing a .csv file into Microsoft Excel.
+
+***
+
 [[Back|FindMedia]] | [[Next|ViewState]]
