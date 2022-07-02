@@ -27,7 +27,7 @@
 * [[Language|Language]]
 * [[Global Settings|Global Settings]]
     * [[General Settings|GeneralSettings]]
-    * [[ExportTools Settings|ExportSettings]]
+    * [[Export Settings|ExportSettings]]
     * [[PMS Settings|PMSSettings]]
     * [[Library Mapping|LibraryMap]]
 
