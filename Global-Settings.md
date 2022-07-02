@@ -22,4 +22,4 @@ You may also click on the Factory Reset button to reset WebTools-NG to the defau
 
 ***
 
-[[Back|Language]] | [[Next|Tips]]
+[[Back|Language]] | [[Next|GeneralSettings]]
