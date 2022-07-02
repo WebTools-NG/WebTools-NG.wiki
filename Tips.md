@@ -4,7 +4,7 @@
 
 ***
 
-### To import a .csv file so that the columns are presented correctly:
+### To import a .csv file so that the columns are presented correctly in Microsoft Excel:
 
 _To open the .csv file in Microsoft Excel:_
 
