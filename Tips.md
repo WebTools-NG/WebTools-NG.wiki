@@ -2,6 +2,8 @@
 
 ### To find missing files from your Plex Media Server libraries, use the [[Find Media|FindMedia]] module.
 
+***
+
 ### To import a .csv file so that the columns are presented correctly:
 
 _To open the .csv file in Microsoft Excel:_
