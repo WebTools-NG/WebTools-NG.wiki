@@ -39,4 +39,4 @@ You may also click on the settings button in the top right corner of the Find Me
 
 ***
 
-[[Back|ButlerTasks]] | [[Next|FindMedia]] 
+[[Back|ButlerTasks]] | [[Next|PlexSettings]] 
