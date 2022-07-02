@@ -23,6 +23,7 @@ The Plex.tv module allows you to discover some details about the people you shar
 The Plex Media Server module is a landing page for several sub-modules including:
 
 * [[Butler Scheduled Tasks|ButlerTasks]]
+* [[Find Media|FindMedia]]
 * [[Settings (For advanced users only!)|PlexSettings]]
 * [[View State Copy|ViewState]]
 
