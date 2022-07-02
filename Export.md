@@ -66,10 +66,8 @@ Click on the Settings button in the top right corner of the ExportTools page in 
    * This option allows you to remove unnecessary information from the suggested filename.
 * **When suggesting file or foldername, use original title**
    * This option allows you to replace the suggested title with the original title.
-
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-04.png)
-
-This drop down menu will allow you to select which online database to use when suggesting file/folder names.
+* **Default Id for suggested folder and filename for movies**
+   * This drop down menu will allow you to select which online database to use when suggesting file/folder names for your movies.
 
 Do NOT forget to configure the Export settings on the Global Settings -> [[Export|ExportSettings]] page.
 
