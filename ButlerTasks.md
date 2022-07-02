@@ -18,5 +18,5 @@ You may simply select any task you wish to run from the drop down menu and then 
 
 ***
 
-[[Back|PMS]] | [[Next|PlexSettings]]
+[[Back|PMS]] | [[Next|FindMedia]]
 
