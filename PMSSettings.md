@@ -1,1 +1,44 @@
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> PMS Settings
+
+This allows you to set the various parameters used by the Plex Media Server module when accessing your Plex Media Server.
+
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/03%20-%20PMS%20Settings.png)
+
+* **Timeout when requesting info from PMS in sec**
+   * This option will increase or decrease the timeout when communicating with your server. You may need to set this to a higher value if you have a slow server device, such as a NAS, otherwise the default value should suffice.
+* **What file log level to use (Change only if asked by the devs)**
+   * The default setting is info. You should change it to verbose or any other setting only when asked to do so.
+* **Console log level (only used when developing)**
+   * The default for this setting is info.
+* **Size of logfile, before rollover**
+   * You should only increase/decrease this setting if asked to do so, or if trying to track down an elusive issue.
+* **Subscribe to Beta updates**
+   * Enable this setting only if you wish to install Beta updates.
+* **Subscribe to updates (if false, beta updates will also be disabled)**
+   * This will enable all regular updates, but if you disable it, it will also disable Beta updates.
+* **Amount of movies (Default: 30)**
+   * This defines the number of Movies to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of shows (Default: 30)**
+   * This defines the number of TV Shows to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of episodes (Default: 30)**
+   * This defines the number of Episodes to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of artists (Default: 30)**
+   * This defines the number of Artists to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of albums (Default: 30)**
+   * This defines the number of Albums to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of tracks (Default: 30)**
+   * This defines the number of Tracks to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of photos (Default: 30)**
+   * This defines the number of Photos to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of playlists (Default: 30)**
+   * This defines the number of Playlists to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of libraries (Default: 30)**
+   * This defines the number of Libraries to grab each time WebTools-NG makes a call to the server for the list of files to process.
+* **Amount of playlists (Default: 30)**
+   * This defines the number of Playlists to grab each time WebTools-NG makes a call to the server for the list of files to process.
+
+**Note:** Using a setting that is too high for the Amount of X files to grab, may result in WebTools-NG being unable to complete it's tasks and therefore failing. Please return the setting to it's default value before trying again, thanks.
+
+***
+
+[[Back|Language]] | [[Next|Tips]]
