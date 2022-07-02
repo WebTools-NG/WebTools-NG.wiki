@@ -30,5 +30,5 @@ This is an ongoing list of questions we get all the time
 
 ***
 
-[[Back|Known Issues]] | [[Next|About Us]]
+[[Back|Known Issues]] | [[Next|Translator]]
 
