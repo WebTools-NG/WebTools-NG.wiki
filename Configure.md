@@ -12,9 +12,9 @@ You may expand or collapse the sidebar menu by clicking on the double arrow icon
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools module
 
-The ExportTools module has a number of important settings that you should select.
+The ExportTools module has a number of important settings that you should select. Click on the Settings icon in the top right corner of the page.
 
-To configure the ExportTools module, see this page [[ExportTools|Export]].
+Also, be sure to check the [[Global Settings|Global-Settings]] > [[Export|Export]] page, for further settings.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex-tv/Plex-tv.png" width="32" height="32" /> Plex.tv module
 
