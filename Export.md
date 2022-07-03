@@ -2,7 +2,7 @@
 
 The ExportTools module allows you to export all of the information about your media into an XLSX and/or CSV file!
 
-To customise the data output by ExportTools, click on ExportTools, then [[Custom Levels|CustomLevels]] (displayed under the ExportTools menu item) to create any custom levels you may wish to use to export your media with.
+To customise the data output by ExportTools, click on ExportTools, then [[Custom Levels|CustomLevels]] (displayed under the ExportTools menu item), to create any custom levels you may wish to use to export your media with.
 
 ***
 
