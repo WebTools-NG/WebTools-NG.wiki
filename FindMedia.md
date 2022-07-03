@@ -10,7 +10,7 @@ Before you do anything else, make sure you have selected a server to work with. 
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-01a.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-01.png)
 
 Click on the `Select Media Library` drop down menu and select the library you wish to work with.
 
@@ -24,8 +24,10 @@ Once the library has been selected above, click on the `Run` button to find any 
 
 You may also click on the settings button in the top right corner of the Find Media page and adjust the following settings there.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-03.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-03a.png)
 
+* **Note: Click here for general settings regarding export**
+   * This link will take you to the [[Global Settings|Global-Settings]] > [[Export|ExportSettings]] page so you may change the global settings 
 * **Comma separated file extensions to look for**
    * This option allows you to set the specific file extensions to look for when comparing your local folder/directory with your Plex Media Server database.
 * **Comma separated list of directories to skip**
