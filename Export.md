@@ -70,6 +70,8 @@ Click on the Settings button in the top right corner of the ExportTools page in 
    * This option allows you to replace the suggested title with the original title.
 * **Default Id for suggested folder and filename for movies**
    * This drop down menu will allow you to select which online database to use when suggesting file/folder names for your movies.
+* **Don't add a timestamp to export file name**
+   * This option allows you to remove the timestamp from the output file's name.
 
 Do NOT forget to configure the Export settings on the Global Settings -> [[Export|ExportSettings]] page.
 
