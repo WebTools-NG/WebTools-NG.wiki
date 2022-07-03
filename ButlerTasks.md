@@ -2,7 +2,7 @@
 
 To access the module, click on Plex Media Server, then click on `Butler scheduled tasks` below it.
 
-Before doing anything else, select which server you wish to work with from the server selector drop down menu.
+Before you proceed, select which server you wish to work with from the server selector drop down menu. Most operations will fail if you have not selected a server first.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
