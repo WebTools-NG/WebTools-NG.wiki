@@ -14,7 +14,7 @@ You may expand or collapse the sidebar menu by clicking on the double arrow icon
 
 The ExportTools module has a number of important settings that you should select. Click on the Settings icon in the top right corner of the page.
 
-Also, be sure to check the [[Global Settings|Global-Settings]] > [[Export|Export]] page, for further settings.
+Also, be sure to check the [[Global Settings|Global-Settings]] > [[Export Settings|Export]] page, for further settings.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex-tv/Plex-tv.png" width="32" height="32" /> Plex.tv module
 
