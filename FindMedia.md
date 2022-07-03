@@ -19,10 +19,9 @@ Click on the `Select Media Library` drop down menu and select the library you wi
 Once the library has been selected above, click on the `Run` button to find any missing media.
 
 ***
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-02.png" width="48" height="48" /> Plex Media Server - Find Media module Settings
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-02.png)
-
-You may also click on the settings button in the top right corner of the Find Media page and adjust the following settings there.
+You may click on the settings button in the top right corner of the Find Media page and adjust the following settings there.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-03a.png)
 
