@@ -48,7 +48,7 @@ _If you select the Sub Type to be Playlists, then you are not able to select any
 
 Click on the Settings button in the top right corner of the ExportTools page in order to set the following settings:
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-03.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-03a.png)
 
 * **Note: Click here for general settings regarding export**
    * This link will take you to the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the ExportTools Settings page.
