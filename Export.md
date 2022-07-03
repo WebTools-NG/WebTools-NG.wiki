@@ -2,11 +2,11 @@
 
 The ExportTools module allows you to export all of the information about your media into an XLSX and/or CSV file!
 
-Also, click on ExportTools, then [[Custom Levels|CustomLevels]] (displayed under the ExportTools menu) to create any custom levels you may wish to use to export your media with.
+To customise the data output by ExportTools, click on ExportTools, then [[Custom Levels|CustomLevels]] (displayed under the ExportTools menu item) to create any custom levels you may wish to use to export your media with.
 
 ***
 
-Before you do anything else, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
+Before you proceed any further, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
