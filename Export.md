@@ -10,6 +10,8 @@ Before you proceed any further, make sure you have selected a server to work wit
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
+***
+
 From the `Select Export Type` drop down menu, select the type of library or playlist you wish to export. Then, from the `Select Sub Type` drop down menu, select the library sub type to use.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-01.png)
