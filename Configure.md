@@ -26,6 +26,13 @@ Visit the [[Plex.tv|Plex.tv]] page for more details.
 
 This module consists of a number of sub modules. You may select the sub-module you wish to use below the Plex Media Server option.
 
+The currently available modules include:
+
+* [[Butler Scheduled Tasks|ButlerTasks]]
+* [[Find Media|FindMedia]]
+* [[Settings|PlexSettings]] (For advanced users only!)
+* [[View State Copy|ViewState]]
+
 Visit the [[Plex Media Server|PMS]] page for more details.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
