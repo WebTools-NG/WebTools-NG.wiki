@@ -1,7 +1,5 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Export Settings
 
-This allows you to configure the ExportTools module settings.
-
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/02%20-%20ExportTools%20Settings.png)
 
 * **Select Export Directory**
