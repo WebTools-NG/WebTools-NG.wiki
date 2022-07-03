@@ -4,7 +4,7 @@ The Find Media module allows you to scan your local folders and compare the list
 
 ***
 
-Before you do anything else, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
+Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
