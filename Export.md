@@ -10,19 +10,19 @@ Before you proceed any further, make sure you have selected a server to work wit
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
-Now select the type of library or playlist you wish to export and then select the sub type, which may be audio, video, etc. 
+Now, from the `Select Export Type` drop down menu, select the type of library or playlist you wish to export. Then, from the `Select Sub Type` drop down menu, select the library sub type to use.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-01.png)
 
-Now select which library you wish to output from the Select Media Library drop down menu.
+Now,  from the `Select Media Library` drop down menu, select which library you wish to output.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LibrarySelect.png)
 
-Now select the Export Level you wish to use from the Export Level drop down menu. If you select 'Suggest Naming' (as shown below), this will scrape the database you selected under **Default Id for suggested folder and filename for movies** in ExportTools Settings (icon, top right of page), for the filenames instead of the actual filenames.
+Now, from the `Export Level` drop down menu, select the Export Level you wish to use. If you select 'Suggest Naming' (as shown below), this will scrape the database you selected under **Default Id for suggested folder and filename for movies** in ExportTools Settings (icon, top right of page), for the filenames instead of the actual filenames you have used for your files.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LevelSelect3.png)
 
-After you have made all of the necessary selections, then you may click on the Export Media button to output your selections to an .xlsx and/or .csv file.
+After you have made all of the necessary selections, then you may click on the `Export Media` button to output your selections to an .xlsx and/or .csv file.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-ExportMedia.png)
 
@@ -46,7 +46,7 @@ _If you select the Sub Type to be Playlists, then you are not able to select any
 
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-02.png" width="48" height="48" /> ExportTools module Settings
 
-Click on the Settings button in the top right corner of the ExportTools page in order to set the following settings:
+Click on the Settings button in the top right corner of the ExportTools page in order to adjust the following settings:
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-03a.png)
 
