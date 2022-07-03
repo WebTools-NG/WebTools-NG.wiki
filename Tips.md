@@ -44,17 +44,17 @@ This may also work for Open Office etc. (not tested).
 8. Open WebTools-NG and click on [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
 
 **Alternative way to get to the Region settings in Windows 10:**
-1. Click on Start Menu button
-2. Click on Settings (gear icon bottom left)
-3. Click on Time & Language
-4. Click on Date, Time & regional formatting (top right of window)
-5. Click on Additional date, time & regional settings (top right of window)
-6. Click on Change date, time or number formats (under Region)
-7. Click on Additional settings (bottom right of dialogue)
-8. Type a new separator in the List separator box. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
+1. Click on `Start Menu` button
+2. Click on `Settings` (gear icon bottom left)
+3. Click on `Time & Language`
+4. Click on `Date, Time & regional formatting` (top right of window)
+5. Click on `Additional date, time & regional settings` (top right of window)
+6. Click on `Change date, time or number formats` (under Region)
+7. Click on `Additional settings` (bottom right of dialogue)
+8. Type a new separator in the `List separator:` box. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
 9. Click on OK.
 10. Close all open windows.
-11. Open WebTools-NG and click on ExportTools > Settings and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
+11. Open WebTools-NG and click on [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
 
 ***
 
