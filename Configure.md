@@ -16,6 +16,8 @@ The ExportTools module has a number of important settings that you should select
 
 Also, be sure to check the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page, for further settings.
 
+Visit the [[ExportTools|Export]] page for more details.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex-tv/Plex-tv.png" width="32" height="32" /> Plex.tv module
 
 This module will show some details about those who share your server and only requires that you choose a server before using the module.
