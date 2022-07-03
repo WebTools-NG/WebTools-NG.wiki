@@ -51,7 +51,7 @@ Click on the Settings button in the top right corner of the ExportTools page in 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-03.png)
 
 * **Note: Click here for general settings regarding export**
-   * This link will take you to the [[Global Settings|Global-Settings]] > [[Export|ExportSettings]] page so you may change the global settings there. 
+   * This link will take you to the [[Global Settings|Global-Settings]] > [[Export|ExportSettings]] page so you may change the global settings there. The `Return` button on the Export page will return you to the ExportTools Settings page.
 * **Poster width * height**
    * This sets the width and height for your posters. The posters will be scaled to this resolution during the export. Make sure you use an asterix `*` and NOT an `X` when defining the dimensions.
 * **Art width * height**
