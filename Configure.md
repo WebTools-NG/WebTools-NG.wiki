@@ -53,7 +53,7 @@ to the command and that will open WebTools-NG without needing to enter a passwor
 
 For Windows: **EG:** `WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
-**Note:** The token shown above is bogus and will not work, you must use your own Plex token.
+**Note:** _The token shown above is bogus and will not work, you must use your own Plex token._
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 
