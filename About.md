@@ -31,15 +31,15 @@ You may select the sub-module you wish to use from the menu on the left of the w
 
 ***
 
-**Note:** Before you can use WebTools-NG you need to sign in. A Sign in with plex.tv dialogue will open and you can enter your Plex username and password. For security reasons, the password will NOT be saved.
+**Note:** _Before you can use WebTools-NG you need to sign in. A Sign in with plex.tv dialogue will open and you can enter your Plex username and password. For security reasons, the password will NOT be saved._
 
-Also note, that we currently **ONLY** support auth using your plex.tv credentials, and **NOT** using a Google or Facebook login.
+_Also note, that we currently **ONLY** support auth using your plex.tv credentials, and **NOT** using a Google or Facebook login._
 
-The username will be saved if you enable the Save Username checkbox, but you will need to enter the password each time you open WebTools-NG.
+_The username will be saved if you enable the Save Username checkbox, but you will need to enter the password each time you open WebTools-NG._
 
-We apologise for this minor inconvenience, but in this day and age we found it necessary to implement things this way to keep you and your Plex Media Server safe.
+_We apologise for this minor inconvenience, but in this day and age we found it necessary to implement things this way to keep you and your Plex Media Server safe._
 
-You may use a workaround to log you in automatically without entering your password each time, but you should use this with caution. Details can be found on the [Install](https://github.com/WebTools-NG/WebTools-NG/wiki/Install) page.
+_You may use a workaround to log you in automatically without entering your password each time, but you should use this with caution. Details can be found on the [Install](https://github.com/WebTools-NG/WebTools-NG/wiki/Install) page._
 
 ***
 
