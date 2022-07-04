@@ -18,7 +18,7 @@ Before doing anything else, select which server you wish to work with from the s
 
 Next, select which filter settings you wish to use, hidden, advanced or all settings.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings01a.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings01b.png)
 
 ***
 
