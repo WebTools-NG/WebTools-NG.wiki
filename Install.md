@@ -18,7 +18,7 @@ Then simply double click the package to open WebTools-NG.
 
 The process will be similar on other distributions of Linux, such as Mint, Debian, Fedora, etc...
 
-**Note:** this package is intended for use on desktop PC's and is NOT intended to be used on a NAS of any description.
+**Note:** _this package is intended for use on desktop PC's and is NOT intended to be used on a NAS of any description._
 
 ***
 
@@ -28,7 +28,7 @@ Open a Command Prompt or Windows Terminal window and **cd** to the location of W
 
 **E.G.** `drive:\path\WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
-**Note:** The token shown above is bogus and will not work, you must use your own Plex token.
+**Note:** _The token shown above is bogus and will not work, you must use your own Plex token._
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 
@@ -36,11 +36,11 @@ To find your Plex Token, see this page: [Finding a Plex authentication token](ht
 
 #### For Mac:
 
-**Note:** WebTools-NG must be installed in the Applications folder. Open a Terminal Window and enter the following:
+**Note:** _WebTools-NG must be installed in the Applications folder. Open a Terminal Window and enter the following:_
 
 **E.G.** `/Applications/WebTools-NG.app/Contents/MacOS/WebTools-NG X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
-**Note:** The token shown above is bogus and will not work, you must use your own Plex token.
+**Note:** _The token shown above is bogus and will not work, you must use your own Plex token._
 
 Alternatively, You may do the following on the Mac:
 
