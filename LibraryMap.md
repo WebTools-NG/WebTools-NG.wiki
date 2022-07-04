@@ -16,7 +16,7 @@ Before you do anything else, make sure you have selected a server to work with. 
 
 Click on the `Select Media Library` drop down menu and select the library you wish to work with. The following information will appear showing the configured `PMS` database location and the current location on your `Workstation` or Server device.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/05%20-%20Library%20Mapping%20dialogue.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/05%20-%20Library%20Mapping%20dialogue-a.png)
 
 To change the folder/directory path, click on the address shown under `PMS` or `Workstation` in order to change it.
 
