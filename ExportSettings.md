@@ -1,6 +1,6 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Export Settings
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/02%20-%20ExportTools%20Settings.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/02%20-%20ExportTools%20Settings-a.png)
 
 * **Select Export Directory**
    * This option will allow you to select a folder for any output files to be stored in. A WebTools-NG folder will be created in your desired location and inside of the WebTools-NG folder, a module folder will be created, EG: ExportTools.
