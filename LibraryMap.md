@@ -24,6 +24,8 @@ This may require you to enter the UNC (\\\Device Name\path\path) address for you
 
 This may also depend on your PC/Laptop OS.
 
+The changes made to your library paths should be retained for any subsequent use, but do check that the paths are correct if you have any issues with Find Media.
+
 ***
 
 [[Back|PMSSettings]] | [[Next|Tips]]
