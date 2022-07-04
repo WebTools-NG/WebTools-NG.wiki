@@ -1,7 +1,5 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> PMS Settings
 
-This allows you to set the various parameters used by the Plex Media Server module when accessing your Plex Media Server.
-
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/03%20-%20PMS%20Settings-a.png)
 
 * **Timeout when requesting info from PMS in sec**
