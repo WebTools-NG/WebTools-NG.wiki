@@ -6,9 +6,13 @@ To customise the data output by ExportTools, click on ExportTools, then [[Custom
 
 ***
 
-Before you proceed any further, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
+Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
+
+***
+
+Please check the ExportTools module Settings (further down the page) and the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page and make sure you have them configured correctly before proceeding any further.
 
 ***
 
