@@ -79,10 +79,6 @@ Do NOT forget to configure the Export settings on the Global Settings -> [[Expor
 
 ***
 
-* [[ExportTools Custom Levels|CustomLevels]]
-
-***
-
 See the [[Hints & Tips|Tips]] page for details on importing a .csv file into Microsoft Excel.
 
 ***
