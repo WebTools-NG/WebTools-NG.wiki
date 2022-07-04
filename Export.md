@@ -18,7 +18,7 @@ Please check the ExportTools module Settings (further down the page) and the [[G
 
 From the `Select Export Type` drop down menu, select the type of library or playlist you wish to export. Then, from the `Select Sub Type` drop down menu, select the library sub type to use.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-01a.png)
 
 From the `Select Media Library` drop down menu, select which library you wish to output.
 
