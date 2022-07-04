@@ -32,7 +32,7 @@ The currently available modules include:
 
 * [[Butler Scheduled Tasks|ButlerTasks]]
 * [[Find Media|FindMedia]]
-* [[Settings|PlexSettings]] (For advanced users only!)
+* [[Server Settings|PlexSettings]] (For advanced users only!)
 * [[View State Copy|ViewState]]
 
 Visit the [[Plex Media Server|PMS]] page for more details.
