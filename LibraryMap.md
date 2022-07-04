@@ -12,7 +12,7 @@ Before you do anything else, make sure you have selected a server to work with. 
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/04%20-%20Library%20Mapping.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/04%20-%20Library%20Mapping-a.png)
 
 Click on the `Select Media Library` drop down menu and select the library you wish to work with. The following information will appear showing the configured `PMS` database location and the current location on your `Workstation` or Server device.
 
