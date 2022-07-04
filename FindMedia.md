@@ -10,7 +10,7 @@ Before you proceed, make sure you have selected a server to work with. Most oper
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-01a.png)
 
 Click on the `Select Media Library` drop down menu and select the library you wish to work with.
 
@@ -23,7 +23,7 @@ Once the library has been selected above, click on the `Run` button to find any 
 
 You may click on the settings button in the top right corner of the Find Media page and adjust the following settings there.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-03a.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-03.png)
 
 * **Note: Click here for general settings regarding export**
    * This link will take you to the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the Find Media Settings page.
