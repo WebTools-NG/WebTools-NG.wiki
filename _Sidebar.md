@@ -20,7 +20,7 @@
 * [[Plex Media Server|PMS]]
     * [[Butler Scheduled Tasks|ButlerTasks]]
     * [[Find Media|FindMedia]]
-    * [[Settings|PlexSettings]]
+    * [[Server Settings|PlexSettings]]
     * [[View State Copy|ViewState]] 
 
 ### Options
