@@ -4,7 +4,7 @@ To report any issues with WebTools-NG or this Wiki, please add an issue report [
 
 To contact dane22 please go [here](https://forums.plex.tv/u/dane22/summary)
 
-**Note:** Tommy is a busy man, so if you need to report an issue with WebTools-NG, please use the issue report link above. For any other enquiries, he's all ears, especially if you want to send him a Beer ;) 
+**Note:** _Tommy is a busy man, so if you need to report an issue with WebTools-NG, please use the issue report link above. For any other enquiries, he's all ears, especially if you want to send him a Beer_ ;) 
 
 ***
 
