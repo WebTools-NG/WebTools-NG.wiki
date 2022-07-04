@@ -2,7 +2,7 @@
 
 This allows you to set the various parameters used by the Plex Media Server module when accessing your Plex Media Server.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/03%20-%20PMS%20Settings.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/03%20-%20PMS%20Settings-a.png)
 
 * **Timeout when requesting info from PMS in sec**
    * This option will increase or decrease the timeout when communicating with your server. You may need to set this to a higher value if you have a slow server device, such as a NAS, otherwise the default value should suffice.
