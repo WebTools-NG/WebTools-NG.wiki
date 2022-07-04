@@ -18,7 +18,7 @@ On the Global Settings tab, you are able to select from a number of settings gro
 
 You may also click on the Factory Reset button to reset WebTools-NG to the default settings, so that you may start over, if you have misconfigured WebTools-NG in some way.
 
-*Note:* Resetting WebTools-NG to factory specs. will NOT reset your Plex Media Server settings. You will need to carefully reconfigure your Plex Media Server in the Plex Media Server/Settings module if you wish to reset your Plex Media Server.
+**Note:** _Resetting WebTools-NG to factory specs. will NOT reset your Plex Media Server settings. You will need to carefully reconfigure your Plex Media Server in the Plex Media Server/Settings module if you wish to reset your Plex Media Server._
 
 ***
 
