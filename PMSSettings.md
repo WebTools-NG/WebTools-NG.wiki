@@ -27,7 +27,7 @@ This allows you to set the various parameters used by the Plex Media Server modu
 * **Amount of playlists (Default: 30)**
    * This defines the number of Playlists to grab each time WebTools-NG makes a call to the server for the list of files to process.
 
-**Note:** Using a setting that is too high for the Amount of X files to grab, may result in WebTools-NG being unable to complete it's tasks and therefore failing. Please return the setting to it's default value before trying again, thanks.
+**Note:** _Using a setting that is too high for the Amount of X files to grab, may result in WebTools-NG being unable to complete it's tasks and therefore failing. Please return the setting to it's default value before trying again, thanks._
 
 ***
 
