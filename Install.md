@@ -15,6 +15,8 @@ You can find the latest installer for PC/Mac/Linux [here](https://github.com/Web
 
 **_To run the .appimage package using Ubuntu_**
 
+**Note:** _this package is intended for use on desktop PC's and is NOT intended to be used on a NAS of any description._
+
 Download the .appimage package from the WebTools-NG github page using Firefox or any other browser.
 
 Then, navigate to the downloads folder, right click on the package and select Properties. On the Permissions tab, enable `Allow executing file as program`.
@@ -22,8 +24,6 @@ Then, navigate to the downloads folder, right click on the package and select Pr
 Then simply double click the package to open WebTools-NG.
 
 The process will be similar on other distributions of Linux, such as Mint, Debian, Fedora, etc...
-
-**Note:** _this package is intended for use on desktop PC's and is NOT intended to be used on a NAS of any description._
 
 ***
 
