@@ -1,6 +1,8 @@
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) About WebTools-NG
 
-**WebTools-NG** is a standalone program for Windows, Linux and Mac, that contains handy modules that will assist you in maintaining a [Plex Media Server](https://www.plex.tv/)
+**WebTools-NG** is a standalone program for desktop PC's and Laptops running Windows, Linux or Mac.
+
+WebTools-NG contains handy modules that will assist you in maintaining a [Plex Media Server](https://www.plex.tv/).
 
 All you need is a working Plex Media Server that is connected to the Internet, allowing WebTools-NG to connect to your server via plex.tv.
 
