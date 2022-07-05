@@ -38,7 +38,7 @@ You should use this method with caution, particularly if you add the commands to
 
 ***
 
-#### For Windows:
+### For Windows:
 
 Open a Command Prompt or Windows Terminal window and **cd** to the location of WebTools-NG.exe on your PC, then enter the following:
 
@@ -50,7 +50,7 @@ To find your Plex Token, see this page: [Finding a Plex authentication token](ht
 
 ***
 
-#### For Mac:
+### For Mac:
 
 **Note:** _WebTools-NG must be installed in the Applications folder. Open a Terminal Window and enter the following:_
 
