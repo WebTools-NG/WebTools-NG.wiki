@@ -42,7 +42,8 @@ You should use this method with caution, particularly if you add the commands to
 
 Open a Command Prompt or Windows Terminal window and **cd** to the location of WebTools-NG.exe on your PC, then enter the following:
 
-**E.G.** `C:\Users\**Your User Name**\AppData\Local\Programs\webtools-ng\WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
+**E.G.**  
+`C:\Users\**Your User Name**\AppData\Local\Programs\webtools-ng\WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
 **Note:** _The token shown above is bogus and will not work, you must use your own Plex token._
 
