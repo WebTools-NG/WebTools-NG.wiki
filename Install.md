@@ -36,6 +36,8 @@ The command may be added to a batch or script file to save entering the Plex tok
 
 You should use this method with caution, particularly if you add the commands to a script/batch file, as it may lead to any person/user or intruder having full access to your Plex Media Server/s.
 
+To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
+
 ***
 
 ### For Windows:
