@@ -10,7 +10,7 @@ You can find the latest installer for PC/Mac/Linux [here](https://github.com/Web
 
 ### To install and run the program using Linux
 
-**_To run the .appimage package for Linux on Ubuntu_**
+**_To run the .appimage package for Linux using Ubuntu_**
 
 Download the .appimage package from the WebTools-NG github page using Firefox or any other browser.
 
