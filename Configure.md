@@ -6,6 +6,8 @@ You should always select the Plex Media Server you wish to work with in the Serv
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
+
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/SidebarMenuSM.png" width="32" height="32" /> Sidebar Menu
 
 You may expand or collapse the sidebar menu by clicking on the double arrow icon on the bottom left of the window.
@@ -40,6 +42,12 @@ Visit the [[Plex Media Server|PMS]] page for more details.
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
 
 On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially when you need to troubleshoot WebTools-NG.
+
+Other Settings Found In Global Settings include:  
+* [[General Settings|GeneralSettings]]
+* [[Export Settings|ExportSettings]]
+* [[PMS Settings|PMSSettings]]  
+* [[Library Mapping|LibraryMap]]
 
 Visit the [[Global Settings|Global Settings]] page for more details.
 
