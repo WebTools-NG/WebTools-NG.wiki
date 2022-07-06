@@ -6,6 +6,8 @@ All you need is a working Plex Media Server that is connected to the Internet, a
 
 WebTools-NG contains several handy modules that will assist you in maintaining a [Plex Media Server](https://www.plex.tv/).
 
+***
+
 The Tool modules that are currently available in WebTools-NG include the following:
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools module
