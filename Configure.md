@@ -43,7 +43,7 @@ Visit the [[Plex Media Server|PMS]] page for more details.
 
 On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially when you need to troubleshoot WebTools-NG.
 
-Other Settings Found In Global Settings include:  
+Other Settings found in Global Settings include:  
 * [[General Settings|GeneralSettings]]
 * [[Export Settings|ExportSettings]]
 * [[PMS Settings|PMSSettings]]  
