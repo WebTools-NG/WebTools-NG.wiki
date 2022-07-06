@@ -39,6 +39,8 @@ The currently available modules include:
 
 Visit the [[Plex Media Server|PMS]] page for more details.
 
+**Note:** _Additional Settings are available for the ExportTools and Find Media modules. See their pages for more details._
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
 
 On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially when you need to troubleshoot WebTools-NG.
