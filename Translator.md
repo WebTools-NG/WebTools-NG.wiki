@@ -11,7 +11,7 @@ But first of all, to answer some questions here:
 * What's in it for me?
   * You help your fellow countrymen use WebTools-NG more comfortably
   * Your POEdit sign up name will be listed in the about box in WebTools-NG
-* And catches?
+* Any catches?
   * Yes ;)
     * If you after 14 days after signing up hasn't made any translations, you will be deleted again, so only active translators get the credits
 * How do I see my translations in action?
