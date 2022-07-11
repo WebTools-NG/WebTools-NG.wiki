@@ -13,6 +13,8 @@ As detailed above, you may select one of the sub-modules from the menu on the le
 * [[Settings|PlexSettings]] (For Advanced Users Only!)
 * [[View State Copy|ViewState]]
 
+Please see the above pages for more details regarding each of the sub modules.
+
 ***
 
 [[Back|Plex.tv]] | [[Next|ButlerTasks]]
