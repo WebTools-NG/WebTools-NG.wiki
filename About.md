@@ -10,9 +10,9 @@ WebTools-NG does NOT require a browser or a Docker container to operate, it is f
 
 The WebTools-NG .appimage package should NOT be installed on a Linux based NAS. It is NOT designed for that purpose.
 
-WebTools-NG contains several handy modules that will assist you in maintaining a [Plex Media Server](https://www.plex.tv/).
-
 ***
+
+WebTools-NG contains several handy modules that will assist you in maintaining a [Plex Media Server](https://www.plex.tv/).
 
 The Tool modules that are currently available in WebTools-NG include the following:
 
