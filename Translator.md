@@ -10,7 +10,7 @@ But first of all, to answer some questions here:
   * You may sign up for our Slack forum [here](https://join.slack.com/t/webtools-ng/shared_invite/zt-h4opzgkh-Ge_AA86xuxqoORnDxD3AwA)
 * **What's in it for me?**
   * You help your fellow countrymen use WebTools-NG more comfortably
-  * Your POEdit sign up name will be listed in the about box in WebTools-NG
+  * Your POEdit sign up name will be listed on the `About Us` page in WebTools-NG
 * **Any catches?**
   * Yes ;)
     * If you after 14 days after signing up hasn't made any translations, you will be deleted again, so only active translators get the credits
