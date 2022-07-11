@@ -28,11 +28,12 @@ To create a custom level of your very own, follow the steps below:
 ### To edit a Custom Level that you created previously:
 
 * On The **Custom Levels** Page:
-   * Select the Custom Level from the Custom Level drop down menu.
-   * Go to Available fields and drag a field to the Custom fields box to include that field in your Custom Level.
-   * You may also drag a field from the Custom fields box to the Available fields box if you wish to remove a field.
-   * Click on the Save level button to save your custom level.
-   * Click on the Delete level button if you wish to delete your custom level.
+   * `Select type to customise`
+   * Select the Custom Level from the `Custom Level` drop down menu.
+   * Go to `Available fields` and drag a field to the `Custom fields` box to include that field in your Custom Level.
+   * You may also drag a field from the `Custom fields` box to the `Available fields` box if you wish to remove a field.
+   * Click on the `Save level` button to save your custom level.
+   * Click on the `Delete level` button if you wish to delete your custom level.
 
 **Note:** _When selecting the Export Posters or Export Art options, please make sure you have configured the poster or art dimensions on the ExportTools settings tab. See [[ExportTools Settings|Export]]. Also, make sure your custom level includes at least the Title as well as Export Posters and/or Export Art._
 
