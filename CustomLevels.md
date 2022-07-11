@@ -8,8 +8,8 @@ To create a custom level of your very own, follow the steps below:
    * Select the type of library your custom level is intended for.
 * **Custom Level**
    * Click on the custom level drop down menu and select `<Define new level>`.
-   * The following dialogue will appear.
-   * ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SaveCustomLevel.png)
+   * The following dialogue will appear.  
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SaveCustomLevel.png)
    * It is a good idea to include the library type in the name of your custom level, so you don't forget which library type your Custom Level is intended to be used with.
    * Click on Save when you are done.
    * Make sure you select your Custom Level from the drop down menu. In some instances, you may need to click on Settings, then Custom Levels before being able to select your new Custom Level.
