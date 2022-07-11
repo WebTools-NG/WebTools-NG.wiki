@@ -18,12 +18,18 @@ This is an ongoing list of questions we get all the time
   * We hope/think so, since everything is done using Plex authentication
 * **I can only select my own servers?**
   * This is by design, since WebTools-NG is an admin tool for the Plex Media Server Owner
-* **ExportTools**
-  * Why is a CSV file generated, when I selected to export to xlsx?
+
+***
+
+### **ExportTools**  
+* **Why is a CSV file generated, when I selected to export to xlsx?**
   * The CSV file is used to generate the xlsx file, and as such, it is necessary
-  * ExportTools module is missing a field
-    * if so, then please create a [Github Incident](https://github.com/WebTools-NG/WebTools-NG/issues/new?labels=enhancement&template=feature_request.md), and upload [Media Info XML file](https://support.plex.tv/articles/201998867-investigate-media-information-and-formats/) to that
-* **Commandline execution (Automation)**
+* **ExportTools module is missing a field**
+  * if so, then please create a [Github Incident](https://github.com/WebTools-NG/WebTools-NG/issues/new?labels=enhancement&template=feature_request.md), and upload [Media Info XML file](https://support.plex.tv/articles/201998867-investigate-media-information-and-formats/) to your issue report
+
+***
+
+### **Commandline execution (Automation)**
   * Currently, this is not supported
     * See [Automation](https://github.com/WebTools-NG/WebTools-NG/issues/370) for progress on this
 
