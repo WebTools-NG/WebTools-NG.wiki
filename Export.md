@@ -79,7 +79,7 @@ Click on the Settings button in the top right corner of the ExportTools page in 
 * **Don't add a timestamp to export file name**
    * This option allows you to remove the timestamp from the output file's name.
 
-Do NOT forget to configure the Export settings on the Global Settings -> [[Export|ExportSettings]] page.
+Do NOT forget to configure the Export settings on the [[Global Settings|Global-Settings]] -> [[Export Settings|ExportSettings]] page.
 
 ***
 
