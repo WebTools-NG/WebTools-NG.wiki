@@ -2,19 +2,19 @@
 
 This is an ongoing list of questions we get all the time
 
-* **What is WebTools-NG**
+* **What is WebTools-NG?**
   * See [here](About)
-* **Why do I need to sign-in to plex.tv**
-  * You need to sign-in so we can gather a list of the servers you own
-* **Why can't I use Google or other authentication to sign-in**
+* **Why do I need to sign-in to plex.tv?**
+  * You need to sign-in so we can gather a list of the servers you own from https://plex.tv
+* **Why can't I use Google or other authentication to sign-in?**
   * Because we are stupid ;)
   * We made it work with plex.tv authentication, but [need help](https://github.com/WebTools-NG/WebTools-NG/issues/310) with the rest
-* **Where are my local settings stored**
-  * In the App, you'll find a top menu that allows you to open the log directory.
-  * Go one directory up
-* **Do you log anything from me**
-  * No, all logs are kept on your workstation, so it's your call to post logs if asked for them
-* **Is this safe**
+* **Where are my local settings stored?**
+  * In WebTools-NG, you'll find a top menu that allows you to open the log directory.
+  * Go one directory up from there to find all of the relevant files
+* **Do you log anything from me?**
+  * No, all logs are kept on your PC/Laptop, so it's your call to post logs if asked for them
+* **Is this safe?**
   * We hope/think so, since everything is done using Plex authentication
 * **I can only select my own servers?**
   * This is by design, since WebTools-NG is an admin tool for the Plex Media Server Owner
