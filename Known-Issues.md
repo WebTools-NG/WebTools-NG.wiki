@@ -21,18 +21,18 @@ Here we list known issues.
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Apple-logo.png" width="48" height="48" /> Mac OS 
 
 * There's a warning, when running the dmg file on a Mac, stating it's untrusted
-  * This is due to the fact, that the app is not signed. We sadly, don't the have money to pay an annual fee to Apple just for this
+  * This is due to the fact, that the app is not signed. We sadly, don't the have money to pay an annual fee to Apple just to satisfy MacOS.
   * To work around it, please view this [page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
-  * To avoid, Hit the donate button below, so we can gather enough money for an Apple Dev Membership
+  * To avoid this issue, Hit the donate button below, so we can gather enough money for an Apple Developer Membership
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools
 
 * When exporting to XLSX, and the library is very large, there's a possibility that it may never finish
   * This is due to the way we currently handle XLSX, where everything is held in memory
     * See: https://github.com/WebTools-NG/WebTools-NG/issues/331
-    * Note that exporting to a CSV file is fine, so if exporting very large libraries, use only CSV for now
+    * **Note:** _exporting to a CSV file is fine, so if exporting very large libraries, use only CSV for now_
 
-* **Note:** Exporting as XLSX is currently disabled
+* **Note:** _Exporting as XLSX is currently disabled_
 
 * If you choose to output the `Sort Title` field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools.  
 
