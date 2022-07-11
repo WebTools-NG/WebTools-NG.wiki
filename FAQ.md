@@ -29,7 +29,7 @@ This is an ongoing list of questions we get frequently.
 * **Why is a CSV file generated, when I selected to export to xlsx?**
   * The CSV file is used to generate the xlsx file, and as such, it is necessary
 * **ExportTools module is missing a field**
-  * if so, then please create a [Github Incident](https://github.com/WebTools-NG/WebTools-NG/issues/new?labels=enhancement&template=feature_request.md), and upload [Media Info XML file](https://support.plex.tv/articles/201998867-investigate-media-information-and-formats/) to your issue report
+  * if so, then please create a [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues/new?labels=enhancement&template=feature_request.md), and upload [Media Info XML file](https://support.plex.tv/articles/201998867-investigate-media-information-and-formats/) to your issue report
 
 ***
 
