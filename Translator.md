@@ -13,7 +13,7 @@ But first of all, to answer some questions here:
   * Your POEdit sign up name will be listed on the `About Us` page in WebTools-NG
 * **Any catches?**
   * Yes ;)
-    * If after 14 days, you have not made any translations or otherwise contributed, you will be deleted, so only active translators get credit
+  * If after 14 days, you have not made any translations or otherwise contributed, you will be deleted, so only active translators get credit
 * **How do I see my translations in action?**
   * The second you make a change on the translation site, it's active
   * To see it in WebTools-NG, go to the [Language](https://github.com/WebTools-NG/WebTools-NG/wiki/Language) page, and click on `Force download`
