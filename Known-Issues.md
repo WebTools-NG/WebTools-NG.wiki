@@ -43,8 +43,8 @@ Here we list known issues.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Apple-logo.png" width="48" height="48" /> Mac OS 
 
-* There's a warning, when running the dmg file on a Mac, stating it's untrusted
-  * This is due to the fact, that the app is not signed. We sadly, don't the have money to pay an annual fee to Apple just to satisfy MacOS.
+* There's a warning, when running the .dmg file on a Mac, stating it's untrusted
+  * This is due to the fact, that the WebTools-NG application is not signed. We sadly, do not the have money to pay an annual fee to Apple just to satisfy this requirement in MacOS.
   * To work around it, please view this [page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
   * To avoid this issue, Hit the donate button below, so we can gather enough money for an Apple Developer Membership
 
