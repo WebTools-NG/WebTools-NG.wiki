@@ -8,7 +8,7 @@ Your Plex Media Server may be installed on any suitable device or within a Docke
 
 WebTools-NG does NOT require a browser or a Docker container to operate, it is fully self contained and will run in the operating system of your choice.
 
-WebTools-NG should NOT be installed on a Linux based NAS. It is NOT designed for that purpose.
+The WebTools-NG .appimage package should NOT be installed on a Linux based NAS. It is NOT designed for that purpose.
 
 WebTools-NG contains several handy modules that will assist you in maintaining a [Plex Media Server](https://www.plex.tv/).
 
