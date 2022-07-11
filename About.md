@@ -10,7 +10,7 @@ WebTools-NG will operate from any location in the world, that has an internet co
 
 WebTools-NG does NOT require a browser or a Docker container to operate, it is fully self contained and will run in the operating system of your choice.
 
-The WebTools-NG .appimage package should NOT be installed on a Linux based NAS. It is NOT designed for that purpose.
+The WebTools-NG .appimage package should NOT be installed on a Linux based NAS. The .appimage package is NOT designed for that purpose.
 
 ***
 
