@@ -13,18 +13,6 @@ Here we list known issues.
 * Column Separator
   * ExportTools Settings. If any character is used as a column separator and that character is contained within the Plex description for a Movie or TV Show, it may cause the ExportTools output file to become scrambled. We recommend that you only use the **|** Pipe character as the separator. [#183](https://github.com/WebTools-NG/WebTools-NG/issues/183)
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Tux-314x314.png" width="48" height="48" /> Linux OS
-
-* No Icon for Linux
-  * This is sadly an Electron issue, and out of our hands
-
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Apple-logo.png" width="48" height="48" /> Mac OS 
-
-* There's a warning, when running the dmg file on a Mac, stating it's untrusted
-  * This is due to the fact, that the app is not signed. We sadly, don't the have money to pay an annual fee to Apple just to satisfy MacOS.
-  * To work around it, please view this [page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
-  * To avoid this issue, Hit the donate button below, so we can gather enough money for an Apple Developer Membership
-
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools
 
 * When exporting to XLSX, and the library is very large, there's a possibility that it may never finish
@@ -47,6 +35,18 @@ Here we list known issues.
   * There was a bug with the ExportTools > Settings page where upon entering the page you are unable to make changes to the settings. A workaround is      to open Help > About WebTools, close the dialogue and then proceed to make changes to the settings. An alternative method is to click outside of the WebTools-NG window, to deselect the window and then click on the window again and continue as normal.
 
 * **Note:** _The settings select bug has been identified and corrected in the pre-release version found here: https://github.com/WebTools-NG/WebTools-NG/releases/tag/v0.3.17_
+
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Tux-314x314.png" width="48" height="48" /> Linux OS
+
+* No Icon for Linux
+  * This is sadly an Electron issue, and out of our hands
+
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Apple-logo.png" width="48" height="48" /> Mac OS 
+
+* There's a warning, when running the dmg file on a Mac, stating it's untrusted
+  * This is due to the fact, that the app is not signed. We sadly, don't the have money to pay an annual fee to Apple just to satisfy MacOS.
+  * To work around it, please view this [page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
+  * To avoid this issue, Hit the donate button below, so we can gather enough money for an Apple Developer Membership
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Docker-logo-01.png" width="48" height="48" /> Docker
 
