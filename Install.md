@@ -15,7 +15,7 @@ You can find the latest installer package for PC/Mac/Linux [here](https://github
 
 **_To run the .appimage package using Ubuntu_**
 
-**Note:** _this package is intended for use on desktop PC's and is NOT intended to be used on a NAS of any description._
+**Note:** _this package is intended for use on desktop PC's/Laptops and is NOT intended to be used on a NAS of any description._
 
 Download the .appimage package from the WebTools-NG github page using Firefox or any other browser.
 
