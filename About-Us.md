@@ -18,17 +18,17 @@ Him too --> Casper (aka [CPSO](https://forums.plex.tv/u/CPSO/summary)), a Plex c
 
 The Wiki was tossed together by Andy (aka trumpy81 on GitHub)
 
-Language translations are provided by our friends @ [POEditor](https://poeditor.com)
-
 ***
 
 **Translators and Beta Testers**
 
-Please see the about page in the program itself
+Please see the `About Us` page in the WebTools-NG program itself
+
+Language translations are provided by our friends @ [POEditor](https://poeditor.com)
 
 ***
 
-From everyone here, thank you for using WebTools-NG. We hope you enjoy it and find it useful. :)
+From everyone here, thank you for using WebTools-NG. We hope you enjoy it and find it useful and please recommend the program to your friends, thanks again. :)
 
 ***
 
