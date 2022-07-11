@@ -20,7 +20,7 @@ To create a custom level of your very own, follow the steps below:
    * You may left click on a field in the `Custom fields` box and drag it back to the `Available fields` box to remove an unwanted field.
    * When selecting the `Export Posters` or `Export Art` fields, please make sure you have configured the poster or art dimensions on the [[ExportTools|Export]] settings page.
 * **Save Level**
-   * When you are done selecting the custom fields and you have your Custom Level selected in the `Custom Level` drop down menu, click on the Save Level button.
+   * When you are done selecting the custom fields and you have your Custom Level selected in the `Custom Level` drop down menu, click on the `Save Level` button.
 * **ExportTools**
    * Click on the ExportTools button on the top left of the window and then, `Select Export Type`, `Select Sub Type`, `Select Media Library` and select your custom level from the `Export Level` drop down menu and click on the `Export Media` button.
    * You should now have an .xlsx and/or .csv file in your selected output directory (configured in [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]]), that is filled only with your custom fields.
