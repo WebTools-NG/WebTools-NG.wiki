@@ -27,7 +27,7 @@ To create a custom level of your very own, follow the steps below:
 
 ### To edit a Custom Level that you created previously:
 
-* On The **Custom Levels** Page:
+* **On The Custom Levels Page:**
    * `Select type to customise`
    * Select the Custom Level from the `Custom Level` drop down menu.
    * Go to `Available fields` and drag a field to the `Custom fields` box to include that field in your Custom Level.
