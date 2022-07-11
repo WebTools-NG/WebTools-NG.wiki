@@ -5,16 +5,15 @@ Here we list known issues.
 ## General
 
 * Internet Connection
-  * An active Internet Connection is required in order for WebTools-NG to communicate with your Plex Media Server/s via plex.tv. Your Plex Media Server does NOT need to be configured for Remote Access at all, but an active Internet connection is required and your Plex Media Server needs to be online and properly authenticated with plex.tv.
+  * An active Internet Connection is required in order for WebTools-NG to communicate with your Plex Media Server/s via https://plex.tv. Your Plex Media Server does NOT need to be configured for Remote Access at all, but an active Internet connection is required and your Plex Media Server needs to be online and properly authenticated with plex.tv.
 
 * Switch Language
-  * When switching language, the top menu is not updated to the new language until after a restart of the app [#32](https://github.com/WebTools-NG/WebTools-NG/issues/32)
+  * When switching language, the top menu is not updated to the new language until after a restart of the WebTools-NG application [#32](https://github.com/WebTools-NG/WebTools-NG/issues/32)
 
 * Column Separator
   * ExportTools Settings. If any character is used as a column separator and that character is contained within the Plex description for a Movie or TV Show, it may cause the ExportTools output file to become scrambled. We recommend that you only use the **|** Pipe character as the separator. [#183](https://github.com/WebTools-NG/WebTools-NG/issues/183)
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Tux-314x314.png" width="48" height="48" /> Linux OS
-
 
 * No Icon for Linux
   * This is sadly an Electron issue, and out of our hands
