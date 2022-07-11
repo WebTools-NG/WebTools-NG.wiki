@@ -6,6 +6,8 @@ All you need is a working Plex Media Server that is connected to the Internet, a
 
 Your Plex Media Server may be installed on any suitable device or within a Docker container, but WebTools-NG only requires a desktop PC or Laptop with an internet connection in order to operate and access your Plex Media Server/s.
 
+WebTools-NG will operate from any location in the world, that has an internet connection, so you do NOT need to be local to your Plex Media Server machines at all.
+
 WebTools-NG does NOT require a browser or a Docker container to operate, it is fully self contained and will run in the operating system of your choice.
 
 The WebTools-NG .appimage package should NOT be installed on a Linux based NAS. It is NOT designed for that purpose.
