@@ -28,7 +28,7 @@ Language translations are provided by our friends @ [POEditor](https://poeditor.
 
 ***
 
-From everyone here, thank you for using WebTools-NG. We hope you enjoy it and find it useful and please recommend the program to your friends, thanks again. :)
+From everyone here, thank you for using WebTools-NG. We hope you enjoy it and find it useful and please recommend the program to your friends, and once again, thank you for using WebTools-NG. :)
 
 ***
 
