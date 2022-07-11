@@ -56,6 +56,8 @@ Here we list known issues.
 
   * This will allow WebTools-NG to access your server from the specified URL instead of the Docker container URL which usually begins with 172.x.x.x
 
+Thanks go to [Droppisalt](https://github.com/Droppisalt) for highlighting this issue.
+
 ***
 
 [[Back|WT-NG-Forum]] | [[Next|FAQ]]
