@@ -2,6 +2,8 @@
 
 We do indeed welcome anyone who wishes to translate WebTools-NG into a new language, add missing translations or correct translation mistakes.
 
+Any assistance you provide will be greatly appreciated and acknowledged.
+
 ### First of all, to answer some questions:
 
 * **Where do I sign up?**
