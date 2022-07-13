@@ -2,7 +2,7 @@
 
 We do indeed welcome anyone who wishes to translate WebTools-NG into a new language, add missing translations or correct translation mistakes.
 
-**First of all, to answer some questions:**
+### First of all, to answer some questions:
 
 * **Where do I sign up?**
   * You may sign up at POEdit translation site [here](https://poeditor.com/join/project?hash=yFjdfkDfup)
