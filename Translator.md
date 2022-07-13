@@ -1,6 +1,6 @@
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Translating WebTools-NG
 
-We do indeed welcome anyone who wishes to either translate WebTools-NG into a new language, add missing translations, or correct translation mistakes.
+We do indeed welcome anyone who wishes to either translate WebTools-NG into a new language, add missing translations or correct translation mistakes.
 
 But first of all, to answer some questions:
 
