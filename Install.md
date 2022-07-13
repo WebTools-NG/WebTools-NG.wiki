@@ -1,6 +1,6 @@
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Installing WebTools-NG
 
-To install WebTools-NG, simply download the package required for your PC/Laptop's OS (Windows, Mac, Linux).
+To install WebTools-NG, simply download the package required for your PC/Laptop's OS (Windows/Mac/Linux).
 
 After downloading the WebTools-NG Installer package, install the package as required by your OS.
 
