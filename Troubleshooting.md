@@ -12,7 +12,7 @@ To get decent logs, you need to reconfigure WebTools-NG, so after launch, go to 
   * select all of the log files and add them to a zip archive file 
   * upload the zip archive to your [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues) report, Forum Thread or wherever you raised the issue.
 
-**Note:** Remember to switch the **What file log level to use (Change only if asked by the devs)** level back to **info**, since higher levels may have an impact on performance.
+**Note:** _Remember to switch the **What file log level to use (Change only if asked by the devs)** level back to **info**, since higher levels may have an impact on performance._
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Beta.png" width="32" height="32" /> Beta Testing
 
