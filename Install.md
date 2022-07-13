@@ -8,10 +8,10 @@ After downloading the WebTools-NG Installer package, install the package as requ
 Double click on the WebTools-NG.exe file and follow the on screen prompts to install WebTools-NG. The default installation path is: `C:\Users\**Your User Name**\AppData\Local\Programs\webtools-ng`
 
 **For Mac:**  
-Double click on the .dmg file and drag the WebTools-NG icon to the Applications folder.
+Double click on the WebTools-NG.dmg file and drag the WebTools-NG icon to the Applications folder.
 
 **For Linux:**  
-Set the appropriate executable permissions for the .appimage package.
+Set the appropriate executable permissions for the WebTools-NG.appimage package.
 
 After installation, double click on the icon found on your Desktop, Applications folder or  
 Downloads folder, to open WebTools-NG.
