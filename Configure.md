@@ -6,7 +6,13 @@ You should always select the Plex Media Server you wish to work with in the Serv
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
 
+A friendly reminder may appear in the lower right corner of the window, when selecting the various modules and settings.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerWarning.png)
+
 ***
+
+Some of the various features and settings are outlined below:
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/SidebarMenuSM.png" width="32" height="32" /> Sidebar Menu
 
