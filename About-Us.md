@@ -24,7 +24,7 @@ The Wiki was tossed together by Andy (aka trumpy81 on GitHub)
 
 Please see the `About Us` page in the WebTools-NG program itself
 
-Language translations are provided by our friends @ [POEditor](https://poeditor.com)
+Language translations are provided by our friends @ [POEditor](https://poeditor.com) and the many volunteers that selflessly assist us.
 
 ***
 
