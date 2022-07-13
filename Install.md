@@ -17,7 +17,7 @@ First, set the appropriate executable permissions for the .appimage package.
 After installation, double click on the icon found on your Desktop, Applications folder or  
 Downloads folder, to open WebTools-NG.
 
-You can find the latest installer package for PC/Mac/Linux [here](https://github.com/WebTools-NG/WebTools-NG/releases/latest).
+You can find the latest installer package for Windows/Mac/Linux [here](https://github.com/WebTools-NG/WebTools-NG/releases/latest).
 
 ***
 
