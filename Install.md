@@ -12,7 +12,7 @@ Double click on the WebTools-NG.exe file and follow the on screen prompts to ins
 Double click on the .dmg file and drag the WebTools-NG icon to the Applications folder.
 
 **For Linux:**
-First, set the appropriate executable permissions for the .appimage package.
+Set the appropriate executable permissions for the .appimage package.
 
 After installation, double click on the icon found on your Desktop, Applications folder or  
 Downloads folder, to open WebTools-NG.
