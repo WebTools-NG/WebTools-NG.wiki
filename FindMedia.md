@@ -14,7 +14,7 @@ Before you proceed, make sure you have selected a server to work with. Most oper
 
 Click on the `Select Media Library` drop down menu and select the library you wish to work with.
 
-**Make sure you have already selected the correct library to work with on the Global Settings -> Library Mapping page and configured the folder path correctly.**
+**Make sure you have already selected the correct library to work with on the Global Settings -> Library Mapping page and configured the folder path correctly, if needed.**
 
 Once the library has been selected above, click on the `Run` button to find any missing media.
 
