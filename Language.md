@@ -21,20 +21,20 @@ We wish to thank you in advance for helping to make WebTools-NG the best app on 
 
 ## Translating WebTools-NG
 
-We welcome everyone that wishes to translate WebTools-NG into a new language, add missing translations, or correct translation mistakes.
+We welcome anyone that wishes to translate WebTools-NG into a new language, add missing translations, or correct translation mistakes.
 
-### To answer some of the questions you may have:
+### First of all, to answer some questions:
 
 * **Where do I sign up?**
-  * You may sign up at the POEdit translation site [here](https://poeditor.com/join/project?hash=yFjdfkDfup)
+  * You may sign up at POEdit translation site [here](https://poeditor.com/join/project?hash=yFjdfkDfup)
 * **Where can I ask questions regarding my translation work?**
-  * You may signup for our Slack forum [here](https://join.slack.com/t/webtools-ng/shared_invite/zt-h4opzgkh-Ge_AA86xuxqoORnDxD3AwA)
+  * You may sign up for our Slack forum [here](https://join.slack.com/t/webtools-ng/shared_invite/zt-h4opzgkh-Ge_AA86xuxqoORnDxD3AwA)
 * **What's in it for me?**
-  * You help your fellow countrymen to use WebTools-NG more comfortably
-  * Your POEdit signup name will be listed on the `About Us` page in WebTools-NG
+  * You help your fellow countrymen use WebTools-NG more comfortably
+  * Your POEdit sign up name will be listed on the `About Us` page in WebTools-NG
 * **Any catches?**
   * Yes ;)
-    * If you have not made any changes, then after 14 days, you will be deleted. Only active translators will be credited.
+  * If after 14 days, you have not made any translations or otherwise contributed, you will be deleted, so only active translators will receive any credit
 * **How do I see my translations in action?**
   * The second you make a change on the translation site, it's active
   * To see it in WebTools-NG, go to the [Language](https://github.com/WebTools-NG/WebTools-NG/wiki/Language) page, and click on `Force download`
