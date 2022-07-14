@@ -19,11 +19,11 @@ We wish to thank you in advance for helping to make WebTools-NG the best app on 
 
 ***
 
-### Translating WebTools-NG
+## Translating WebTools-NG
 
 We welcome everyone that wishes to translate WebTools-NG into a new language, add missing translations, or correct translation mistakes.
 
-To answer some of the questions you may have:
+### To answer some of the questions you may have:
 
 * **Where do I sign up?**
   * You may sign up at the POEdit translation site [here](https://poeditor.com/join/project?hash=yFjdfkDfup)
