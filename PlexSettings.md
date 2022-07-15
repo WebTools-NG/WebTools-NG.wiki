@@ -1,6 +1,6 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="48" height="48" /> Plex Media Server - Server Settings module
 
-#### Warning: use of this module is advised for advanced users only!
+### Warning: use of this module is advised for advanced users only!
 
 If you are unsure what these settings do, then please leave them alone, as you may easily misconfigure your Plex Media Server and render it inoperable.
 
