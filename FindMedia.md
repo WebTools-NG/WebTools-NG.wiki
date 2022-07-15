@@ -36,7 +36,7 @@ You may click on the settings button in the top right corner of the Find Media p
 * **Ignore Hidden file/directories on Linux/Mac**
    * This option lets WebTools-NG ignore hidden system files and folders on Linux and Mac operating systems.
 * **Reset to factory standard**
-   * Clicking on this button will reset the values on the settings page to their defaults.
+   * Clicking on this button will reset the values on the settings page only, to their defaults. This does not effect any other settings within WebTools-NG.
 * **Save & Return**
    * Clicking on this button will save any changes you have made and will then return you to the Find Media module page.
 
