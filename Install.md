@@ -54,7 +54,7 @@ To find your Plex Token, see this page: [Finding a Plex authentication token](ht
 
 Open a Command Prompt or Windows Terminal window and **cd** to the location of WebTools-NG.exe on your PC, then enter the following:
 
-**E.G.** `Drive:\Path\WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
+**E.G.** `WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
 The default installaion folder is: `C:\Users\**Your User Name**\AppData\Local\Programs\webtools-ng`
 
