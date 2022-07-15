@@ -16,11 +16,13 @@ Before doing anything else, select which server you wish to work with from the s
 
 ***
 
-Next, select which filter settings you wish to use, `Show only hidden settings`, `Show only advanced settings` or `Show all settings`.
-
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings01b.png)
 
+Next, select which filter settings you wish to use, `Show only hidden settings`, `Show only advanced settings` or `Show all settings`.
+
 ***
+
+**Note:** _You must select a server to use before you enter the Server Settings module. If you fail to do so, then the `Select Settings Group` may not be populated. Exit the Server Settings module, select a Server from the drop down menu at the top of the window and then re-enter the Server Settings module._
 
 Then click on the Select Settings Group drop down menu and scroll through the list of settings groups.
 
@@ -29,7 +31,7 @@ Then click on the Select Settings Group drop down menu and scroll through the li
 Click on a settings group to select that group of settings.
 
 ***
-Now a list of settings should be displayed. Click on the name of a setting to open that setting's edit dialogue where you may enter a new value for the setting.
+A list of settings should be displayed. Click on the name of a setting to open that setting's edit dialogue where you may enter a new value for the setting.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings03a.png)
 
