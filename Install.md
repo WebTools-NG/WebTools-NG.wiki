@@ -78,7 +78,7 @@ Alternatively, You may do the following on the Mac:
 
 1. Locate WebTools-NG in the Applications folder using Finder.
 2. Right-click on WebTools-NG and select "Show Package Contents."
-3. Locate the executable file. (Contents/MacOS/WebTools-NG)
+3. Locate the executable file. (Contents/MacOS/**WebTools-NG**)
 4. Drag that file onto your blank Terminal command line and add `X-Plex-Token=(your Plex token)`
 5. Leave your Terminal window open while you use the application.
 
