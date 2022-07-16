@@ -159,6 +159,30 @@ For more information regarding these settings, please visit the [Plex Advanced/H
 <td><b>Value</b></td>
 </tr>
 <tr>
+<td>iTunesSharingEnabled</td>
+<td>Enable iTunes plugin</td>
+<td>A server restart is required for a change to take effect.</td>
+<td>bool</td>
+<td>false</td>
+<td>true</td>
+</tr>
+<tr>
+<td>iTunesLibraryXmlPath</td>
+<td>iTunes library XML path</td>
+<td></td>
+<td>text</td>
+<td></td>
+<td>/volume1/iTunes/iTunes Music Library.xml</td>
+</tr>
+<tr>
+<td>disableCapabilityChecking</td>
+<td>Disable capability checking</td>
+<td>Capability checking ensures that plug-ins that are incompatible with this version of the server or the current client application you are using are hidden. Disabling capability checking is useful during development, but will enable access to plug-ins that may perform unreliably with certain client applications.</td>
+<td>bool</td>
+<td>false</td>
+<td>true</td>
+</tr>
+<tr>
 <td>PluginsLaunchTimeout</td>
 <td>Number of seconds to wait before a plugin times out</td>
 <td></td>
