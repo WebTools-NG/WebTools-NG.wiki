@@ -738,3 +738,7 @@ For further information regarding these settings, please visit the Plex Advanced
 <td></td>
 </tr>
 </table>
+
+***
+
+[[Back|ServerSettings]]
