@@ -8,7 +8,7 @@ For more information regarding these settings, please visit the [Plex Advanced/H
 
 Choose a Settings Group to view all of the available settings for that group.
 
-**Note:** _Some groups may not be visible unless you have selected `Show all settings`._
+**Note:** _Some groups may not be visible unless you have selected `Show all settings` on the `Server Settings` page._
 
 ### Settings Groups:
 
