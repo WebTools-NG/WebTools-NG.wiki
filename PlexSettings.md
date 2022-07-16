@@ -6,7 +6,7 @@ If you are unsure what these settings do, then please leave them alone, as you m
 
 For more information regarding these settings, please visit the [Plex Advanced/Hidden server settings](https://support.plex.tv/articles/201105343-advanced-hidden-server-settings/) page or ask on the [Plex Forums](https://forums.plex.tv/) if you wish to know more about these hidden/advanced settings.
 
-For a list of all the groups and server settings, see the [[Server Settings List | ServerSettingsList]]
+For a list of all the Groups and Server Settings, see the [[Server Settings List | ServerSettingsList]].
 
 ***
 
