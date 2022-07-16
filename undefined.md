@@ -1,5 +1,4 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="48" height="48" /> Plex Media Server - Server Settings Group - undefined
-
 For more information regarding these settings, please visit the [Plex Advanced/Hidden server settings](https://support.plex.tv/articles/201105343-advanced-hidden-server-settings/) page or ask on the [Plex Forums](https://forums.plex.tv/) if you wish to know more about these hidden/advanced settings.
 
 ***
@@ -13,6 +12,14 @@ For more information regarding these settings, please visit the [Plex Advanced/H
 <td><b>Type</b></td>
 <td><b>Default</b></td>
 <td><b>Value</b></td>
+</tr>
+<tr>
+<td>CrashUploadRetries</td>
+<td></td>
+<td></td>
+<td>bool</td>
+<td>false</td>
+<td>false</td>
 </tr>
 <tr>
 <td>MachineIdentifier</td>
@@ -52,7 +59,7 @@ For more information regarding these settings, please visit the [Plex Advanced/H
 <td>A server restart is required for a change to take effect.</td>
 <td>text</td>
 <td>the,das,der,a,an,el,la</td>
-<td></td>
+<td>the,das,der,a,an,el,la</td>
 </tr>
 <tr>
 <td>TranscoderVideoResolutionLimit</td>
