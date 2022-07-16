@@ -67,8 +67,8 @@ For more information regarding these settings, please visit the [Plex Advanced/H
 <td>Preferred network interface</td>
 <td>The network interface local clients will use to connect.</td>
 <td>text</td>
-<td>bond0</td>
 <td></td>
+<td>bond0</td>
 </tr>
 <tr>
 <td>DisableTLSv1_0</td>
