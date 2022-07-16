@@ -741,4 +741,4 @@ For further information regarding these settings, please visit the Plex Advanced
 
 ***
 
-[[Back|ServerSettings]]
+[[Back|PlexSettings]]
