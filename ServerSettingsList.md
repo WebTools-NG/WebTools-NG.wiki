@@ -6,7 +6,7 @@ For further information regarding these settings, please visit the Plex Advanced
 
 ***
 
-### Settings Group: Butler
+### Settings Group: butler
 <table>
 <tr>
 <td><b>Name</b></td>
