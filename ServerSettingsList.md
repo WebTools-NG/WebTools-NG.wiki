@@ -6,7 +6,7 @@ For more information regarding these settings, please visit the [Plex Advanced/H
 
 ***
 
-Choose a Settings Group to view the available settings for that group.
+Choose a Settings Group to view all of the available settings for that group.
 
 ### Settings Groups:
 
