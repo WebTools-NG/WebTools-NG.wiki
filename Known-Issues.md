@@ -28,14 +28,14 @@ Here we list known issues.
 * If you choose to output the `Sort Title` field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools.  
 
 * If you select `Library` in the Select Export Type menu.
-  * Then you may only select `Libraries` in the Select Sub Type menu
-  * There will be no selections available in the Select Media Library or Export Level menus.
+  * Then you may only select `Libraries` in the `Select Sub Type` menu
+  * There will be no selections available in the `Select Media Library` or `Export Level` menus.
   * The Library selection will output the definitions of your Libraries and NOT their contents.
 
 * If you choose to output Posters and/or Art, make sure you select at least the Title field to export as well. Also, in [[ExportTools|Export]] Settings, make sure you enter the width and height separated by an asterix `*` like so: **400*600**.
 
 * v0.3.16 of WebTools-NG & ExportTools > Settings
-  * There was a bug with the ExportTools > Settings page where upon entering the page you are unable to make changes to the settings. A workaround is      to open Help > About WebTools, close the dialogue and then proceed to make changes to the settings. An alternative method is to click outside of the WebTools-NG window, to deselect the window and then click on the window again and continue as normal.
+  * There was a bug with the ExportTools > Settings page where upon entering the page you are unable to make changes to the settings. A workaround is to open Help > About WebTools-NG, close the dialogue and then proceed to make changes to the settings. An alternative method is to click outside of the WebTools-NG window, to deselect the window and then click on the window again and continue as normal.
 
 * **Note:** _The settings select bug has been identified and corrected in the pre-release version found here: https://github.com/WebTools-NG/WebTools-NG/releases/tag/v0.3.17_
 
