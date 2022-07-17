@@ -13,6 +13,9 @@ Here we list known issues.
 * Column Separator
   * ExportTools Settings. If any character is used as a column separator and that character is contained within the Plex description for a Movie or TV Show, it may cause the ExportTools output file to become scrambled. We recommend that you only use the **|** Pipe character as the separator. [#183](https://github.com/WebTools-NG/WebTools-NG/issues/183)
 
+* Automatic Login
+  * When logging in automatically by using your Plex Token, especially when using a script/batch file, the login may fail due to a change in your Plex token. Plex will change the Plex Token under some circumstances and that may render your old token unusable. Please check that your Plex Token is up to date before creating an Issue report, thanks.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools
 
 * When exporting to XLSX, and the library is very large, there's a possibility that it may never finish
