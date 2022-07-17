@@ -42,4 +42,8 @@ You may click on the settings button in the top right corner of the Find Media p
 
 ***
 
+**Note:** _In order to use this module, you must be local to your Plex Media Server media storage device._
+
+***
+
 [[Back|ButlerTasks]] | [[Next|PlexSettings]] 
