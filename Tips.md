@@ -6,7 +6,7 @@
 
 ### To import a .csv file so that the columns are presented correctly in Microsoft Excel:
 
-_To open the .csv file in Microsoft Excel:_
+**_To open the .csv file in Microsoft Excel:_**
 
 * Open a new Excel document, or open a new worksheet in your existing Excel workbook.
 * Navigate to the `Data` tab
@@ -31,7 +31,7 @@ For Windows 10 version 2004 or later and with Microsoft Office installed locally
 
 This may also work for Open Office etc. (not tested).
 
-**Note:** This is NOT required for .xlsx files.
+**Note:** _This is NOT required for .xlsx files._
 
 **Change the default List Separator Character in Windows 10/11:**
 1. Search for `Control Panel`, using the search field on the task bar.
