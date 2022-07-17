@@ -30,7 +30,7 @@ Here we list known issues.
   * If you choose to output the `Sort Title` field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools.  
 
 * **Outputting a Library**
-  * If you select `Library` in the Select Export Type menu.
+  * If you select `Library` in the `Select Export Type` menu.
   * Then you may only select `Libraries` in the `Select Sub Type` menu
   * There will be no selections available in the `Select Media Library` or `Export Level` menus.
   * The Library selection will output the definitions of your Libraries and NOT their contents.
