@@ -4,56 +4,62 @@ Here we list known issues.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png" width="48" height="48" /> General
 
-* Internet Connection
+* **Internet Connection**
   * An active Internet Connection is required in order for WebTools-NG to communicate with your Plex Media Server/s via https://plex.tv. Your Plex Media Server does NOT need to be configured for Remote Access at all, but an active Internet connection is required and your Plex Media Server needs to be online and properly authenticated with plex.tv.
 
-* Switch Language
+* **Switch Language**
   * When switching language, the top menu is not updated to the new language until after a restart of the WebTools-NG application [#32](https://github.com/WebTools-NG/WebTools-NG/issues/32)
 
-* Column Separator
+* **Column Separator**
   * ExportTools Settings. If any character is used as a column separator and that character is contained within the Plex description for a Movie or TV Show, it may cause the ExportTools output file to become scrambled. We recommend that you only use the **|** Pipe character as the separator. [#183](https://github.com/WebTools-NG/WebTools-NG/issues/183)
 
-* Automatic Login
+* **Automatic Login**
   * When logging in automatically by using your Plex Token, especially when using a script/batch file, the login may fail due to a change in your Plex token. Plex will change the Plex Token under some circumstances and that may render your old token unusable. Please check that your Plex Token is up to date before creating an Issue report, thanks.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools
 
-* When exporting to XLSX, and the library is very large, there's a possibility that it may never finish
+* **Exporting to .xlsx**
+  * When exporting to XLSX, and the library is very large, there's a possibility that it may never finish
   * This is due to the way we currently handle XLSX, where everything is held in memory
     * See: https://github.com/WebTools-NG/WebTools-NG/issues/331
     * **Note:** _exporting to a CSV file is fine, so if exporting very large libraries, use only CSV for now_
 
 * **Note:** _Exporting as XLSX is currently disabled_
 
-* If you choose to output the `Sort Title` field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools.  
+* **Outputting the Sort Title**
+  * If you choose to output the `Sort Title` field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools.  
 
-* If you select `Library` in the Select Export Type menu.
+* **Outputting a Library**
+  * If you select `Library` in the Select Export Type menu.
   * Then you may only select `Libraries` in the `Select Sub Type` menu
   * There will be no selections available in the `Select Media Library` or `Export Level` menus.
   * The Library selection will output the definitions of your Libraries and NOT their contents.
 
-* If you choose to output Posters and/or Art, make sure you select at least the Title field to export as well. Also, in [[ExportTools|Export]] Settings, make sure you enter the width and height separated by an asterix `*` like so: **400*600**.
+* **Outputting Posters and/or Art**
+  * If you choose to output Posters and/or Art, make sure you select at least the Title field to export as well. Also, in [[ExportTools|Export]] Settings, make sure you enter the width and height separated by an asterix `*` like so: **400*600**.
 
-* v0.3.16 of WebTools-NG & ExportTools > Settings
+* **v0.3.16 of WebTools-NG & ExportTools > Settings**
   * There was a bug with the ExportTools > Settings page where upon entering the page you are unable to make changes to the settings. A workaround is to open Help > About WebTools-NG, close the dialogue and then proceed to make changes to the settings. An alternative method is to click outside of the WebTools-NG window, to deselect the window and then click on the window again and continue as normal.
 
 * **Note:** _The settings select bug has been identified and corrected in the pre-release version found here: https://github.com/WebTools-NG/WebTools-NG/releases/tag/v0.3.17_
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Tux-314x314.png" width="48" height="48" /> Linux OS
 
-* No Icon for Linux
+* **No Icon for Linux**
   * This is sadly an Electron issue, and out of our hands
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Apple-logo.png" width="48" height="48" /> Mac OS 
 
-* There's a warning, when running the .dmg file on a Mac, stating it's untrusted
+* **Mac warning when running WebTools-NG**
+  * There's a warning, when running the .dmg file on a Mac, stating it's untrusted
   * This is due to the fact, that the WebTools-NG application is not signed. We sadly, do not the have money to pay an annual fee to Apple just to satisfy this requirement in MacOS.
   * To work around it, please view this [page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
   * To avoid this issue, hit the `Donate` button below, so we can gather enough money for an Apple Developer Membership
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Docker-logo-01.png" width="48" height="48" /> Docker
 
-* If you are using a Docker container and you access your Plex Media Server from a different IP Address to that of the Docker container, then you should enter the Plex Media Server URL into the `Plex > Settings > Network > Custom server access URLs` box like so:
+* **Using a Docker Container**
+  * If you are using a Docker container and you access your Plex Media Server from a different IP Address to that of the Docker container, then you should enter the Plex Media Server URL into the `Plex > Settings > Network > Custom server access URLs` box like so:
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Custom%20Server%20Access.png)
 
