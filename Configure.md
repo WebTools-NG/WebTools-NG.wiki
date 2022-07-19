@@ -14,6 +14,10 @@ A friendly reminder may appear in the lower right corner of the window, when sel
 
 Some of the various features and settings are outlined below:
 
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Home.png" width="32" height="32" /> Home Button
+
+Click on the Home icon to return to the WebTools-NG Home page.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/SidebarMenuSM.png" width="32" height="32" /> Sidebar Menu
 
 You may expand or collapse the sidebar menu by clicking on the double arrow icon on the bottom left of the window.
