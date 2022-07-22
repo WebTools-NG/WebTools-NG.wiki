@@ -9,10 +9,6 @@
 * This is a short video outlining the steps needed to create a Custom Level and to Export Art & Posters from a Movies library.
 * Click on the image below to view the video.
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=U6pIS2zsU7k
-" target="_blank"><img src="http://img.youtube.com/vi/U6pIS2zsU7k/0.jpg" 
-alt="WebTools-NG Export Art & Posters" width="505" height="380" border="10" /></a>
-
 <a href="https://youtu.be/U6pIS2zsU7k" target="_blank"><img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ExportArt.png" 
 alt="WebTools-NG Export Art & Posters" width="505" height="380" /></a>
 
