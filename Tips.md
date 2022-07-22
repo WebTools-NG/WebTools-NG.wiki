@@ -4,6 +4,12 @@
 
 ***
 
+### To create a Custom Level and to Export Art & Posters from a Movies library.
+
+[Watch The Video](https://raw.githubusercontent.com/WebTools-NG/WebTools-NG/master/wiki/modules/exporttools/ExportArt.mp4)
+
+***
+
 ### To import a .csv file so that the columns are presented correctly in Microsoft Excel:
 
 **_To open the .csv file in Microsoft Excel:_**
