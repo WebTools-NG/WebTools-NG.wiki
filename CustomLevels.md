@@ -39,6 +39,9 @@ To create a custom level of your very own, follow the steps below:
 
 **Note:** _If you choose to output the `Sort Title` field, then be aware it may not be populated, because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools._
 
+***
+
+For a short video showing how to create a Custom Level and then to Export Art & Posters from a Movies library, see the [[Hints & Tips|Tips]] page.
 
 ***
 
