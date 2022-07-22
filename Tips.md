@@ -8,6 +8,9 @@
 
 * You may [Watch The Video](https://youtu.be/U6pIS2zsU7k) here.
 
+<a href="https://youtu.be/U6pIS2zsU7k" target="_blank"><img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ExportArt.png" 
+alt="WebTools-NG Export Art & Posters" width="1009" height="760" /></a>
+
 ***
 
 ### To import a .csv file so that the columns are presented correctly in Microsoft Excel:
