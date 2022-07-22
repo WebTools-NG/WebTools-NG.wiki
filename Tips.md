@@ -6,7 +6,9 @@
 
 ### To create a Custom Level and to Export Art & Posters from a Movies library.
 
-You [Watch The Video](https://raw.githubusercontent.com/WebTools-NG/WebTools-NG/master/wiki/modules/exporttools/ExportArt.mp4) here.
+* You may [Watch The Video](https://raw.githubusercontent.com/WebTools-NG/WebTools-NG/master/wiki/modules/exporttools/ExportArt.mp4) here.
+
+* You may [Watch The Video](https://youtu.be/U6pIS2zsU7k) here.
 
 **Note:** _If your browser does not support raw video playback, then you may need to download the file and play it locally._
 
