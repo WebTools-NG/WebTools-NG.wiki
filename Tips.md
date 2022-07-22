@@ -1,6 +1,6 @@
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Hints & Tips
 
-### To find missing files from your Plex Media Server libraries, use the [[Find Media|FindMedia]] module.
+### To find missing files from your Plex Media Server libraries or your file system, use the [[Find Media|FindMedia]] module.
 
 ***
 
