@@ -43,7 +43,7 @@ To create a custom level of your very own, follow the steps below:
 
 ***
 
-For a short video showing how to create a Custom Level and then to Export Art & Posters from a Movies library, see the [[Hints & Tips|Tips]] page.
+See the [[Hints & Tips|Tips]] page, for a short video showing how to create a Custom Level and then to Export Art & Posters from a Movies library.
 
 ***
 
