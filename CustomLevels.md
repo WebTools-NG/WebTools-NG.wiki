@@ -37,7 +37,7 @@ To create a custom level of your very own, follow the steps below:
 
 **Note:** _When selecting the Export Posters or Export Art fields, please make sure you have configured the poster or art dimensions on the ExportTools settings page. See [[ExportTools Settings|Export]]. Also, make sure your custom level includes at least the Title as well as Export Art and/or Export Posters._
 
-**Note:** _When exporting Art and/or Posters, do note that the art and/or posters may not be in the specified resolution. This is due to the way Plex exports the images. The resolution will depend on the image resolution of the images that your Plex Media Server has stored and the image resolution you have specified in the settings.
+**Note:** _When exporting Art and/or Posters, do note that the art and/or posters may not be in the specified resolution. This is due to the way Plex exports the images. The resolution will depend on the image resolution of the images that your Plex Media Server has stored and the image resolution you have specified in the settings._
 
 **Note:** _If you choose to output the `Sort Title` field, then be aware it may not be populated, because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools._
 
