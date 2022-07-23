@@ -36,7 +36,9 @@ Here we list known issues.
   * The Library selection will output the definitions of your Libraries and NOT their contents.
 
 * **Outputting Posters and/or Art**
-  * If you choose to output Posters and/or Art, make sure you select at least the Title field to export as well. Also, in [[ExportTools|Export]] Settings, make sure you enter the width and height separated by an asterix `*` like so: **400*600**.
+  * If you choose to output Art and/or Posters, make sure you select at least the Title field to export as well. Also, in [[ExportTools|Export]] Settings, make sure you enter the width and height separated by an asterix `*` like so: **400*600**.
+
+  * When exporting Art and/or Posters, do note that the art and/or posters may not be in the specified resolution. This is due to the way Plex exports the images. The resolution will depend on the image resolution of the images that your Plex Media Server has stored and the image resolution you have specified in the settings.
 
 * **v0.3.16 of WebTools-NG & ExportTools > Settings**
   * There was a bug with the ExportTools > Settings page where upon entering the page you are unable to make changes to the settings. A workaround is to open Help > About WebTools-NG, close the dialogue and then proceed to make changes to the settings. An alternative method is to click outside of the WebTools-NG window, to deselect the window and then click on the window again and continue as normal.
