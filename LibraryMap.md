@@ -4,7 +4,7 @@ Library Mapping allows you to select the library you wish to work with when usin
 
 The local file/directory path will then be compared to the Plex Media Server database in order to locate any missing files that may exist between the local folder/directory and the PMS database.
 
-**Note:** _You need to be local to the Plex Media Server media storage device when setting the folder paths. Library Mapping and other modules may fail to work correctly if you are not local to your Server storage device._
+**Note:** _In order to use this module, you must be local to your Plex Media Server media storage device._
 
 ***
 
