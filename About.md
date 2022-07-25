@@ -41,7 +41,7 @@ You may select the sub-module you wish to use from the menu on the left of the w
 
 ***
 
-**Note:** _Before you can use WebTools-NG you need to sign in. A Sign in with plex.tv dialogue will open and you can enter your Plex username and password. For security reasons, the password will NOT be saved._
+**Note:** _Before you can use WebTools-NG you need to sign in. A Sign in with plex.tv dialogue will open and you can enter your Plex username and password. For security reasons, the password will **NOT** be saved._
 
 _Also note, that we currently **ONLY** support auth using your plex.tv credentials, and **NOT** using a Google or Facebook login._
 
