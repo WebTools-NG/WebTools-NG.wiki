@@ -16,6 +16,13 @@ Here we list known issues.
 * **Automatic Login**
   * When logging in automatically by using your Plex Token, especially when using a script/batch file, the login may fail due to a change in your Plex token. Plex will change the Plex Token under some circumstances and that may render your old token unusable. Please check that your Plex Token is up to date before creating an Issue report, thanks.
 
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Microsoft%20Excel.png" width="48" height="48" /> Microsoft Excel
+
+* **Importing a .csv file into Microsoft Excel**
+   * When importing a .csv file into Microsoft Excel you may observe empty fields or poorly formatted results. This is NOT caused by the .csv output file from ExportTools. If you check the raw file in a text editor, you will notice all data is present and correct, without any formatting. The issue lies with Microsoft Excel. We highly recommend that you use Libre Office Calc instead of Microsoft Excel, it is a free download and the results are 100% better.  
+
+   * See the [[Hints & Tips|Tips]] page for details on importing a .csv file into Microsoft Excel.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools
 
 * **Exporting to .xlsx**
