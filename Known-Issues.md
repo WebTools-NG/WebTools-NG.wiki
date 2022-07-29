@@ -19,8 +19,9 @@ Here we list known issues.
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Microsoft%20Excel.png" width="48" height="48" /> Microsoft Excel
 
 * **Importing a .csv file into Microsoft Excel**
-   * When importing a .csv file into Microsoft Excel you may observe empty fields or poorly formatted results. This is NOT caused by the .csv output file from ExportTools. If you check the raw file in a text editor, you will notice all data is present and correct, without any formatting. The issue lies with Microsoft Excel. We highly recommend that you use Libre Office Calc instead of Microsoft Excel, it is a free download and the results are 100% better.  
+   * When importing a .csv file into Microsoft Excel you may observe empty fields or poorly formatted results. This is NOT caused by the .csv output file from ExportTools. If you check the raw file using a text editor, you will notice all data is present and correct, without any formatting. The issue lies with Microsoft Excel. We highly recommend that you use Libre Office Calc instead of Microsoft Excel, it is a free download and the results are 100% better.  
 
+   * If you do find missing data from the raw .csv file, then please submit a Github Issue report, thanks.
    * See the [[Hints & Tips|Tips]] page for details on importing a .csv file into Microsoft Excel.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools
