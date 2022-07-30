@@ -10,7 +10,7 @@ As detailed above, you may select one of the sub-modules from the menu on the le
 
 * [[Butler Scheduled Tasks|ButlerTasks]]
 * [[Find Media|FindMedia]]
-* [[Settings|PlexSettings]] (For Advanced Users Only!)
+* [[Server Settings|PlexSettings]] (For Advanced Users Only!)
 * [[View State Copy|ViewState]]
 
 Please see the above pages for more details regarding each of the sub modules.
