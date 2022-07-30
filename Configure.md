@@ -32,7 +32,7 @@ Visit the [[ExportTools|Export]] page for more details.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex-tv/Plex-tv.png" width="32" height="32" /> Plex.tv module
 
-This module will show some details about those who share your server and only requires that you choose a server before using the module.
+This module will show some details about those who share your Plex Media Server/s. There are no other settings or requirements to use this module.
 
 Visit the [[Plex.tv|Plex.tv]] page for more details.
 
