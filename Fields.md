@@ -62,6 +62,7 @@ Created at TZOffset|N/A|N/A|N/A|N/A|N/A|N/A|X
 Deleted|?|X|X|?|?|?|X
 Directors|X|?|X|?|X|?|?
 Duration|X|X|X|?|?|X|?
+Edition Title|x|N/A|N/A|N/A|N/A|N/A|N/A
 Episode|N/A|N/A|X|N/A|N/A|N/A|N/A
 Extras|X|X|X|X|?|?|N/A
 Extras-behindthescenes|X|X|?|X|?|?|N/A
