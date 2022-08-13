@@ -28,6 +28,36 @@ Language translations are provided by our friends @ [POEditor](https://poeditor.
 
 ***
 
+**Special thanks go to the following:**
+
+<a href="https://plex.tv/">
+    <img alt="Plex" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex_logo_2022-02.png" width="50">
+</a>
+<br>
+<a href="https://plex.tv/">
+    For providing the best multimedia server EVER!
+</a>
+<br>
+<br>
+<a href="https://poeditor.com/">
+    <img alt="POEditor" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="50">
+</a>
+<br>
+<a href="https://poeditor.com/">
+    For providing translations for free, since we are Open Source
+</a>
+<br>
+<br>
+<a href="https://www.themoviedb.org/">
+    <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/TMDB-Full.svg" width="50">
+</a>
+<br>
+<a href="https://www.themoviedb.org/">
+    For providing a beautiful API for free, since we are a non profit project
+</a>
+
+***
+
 From everyone here, thank you for using WebTools-NG. We hope you enjoy it and find it useful and please recommend the program to your friends, and once again, thank you for using and/or contributing to WebTools-NG. :)
 
 ***
