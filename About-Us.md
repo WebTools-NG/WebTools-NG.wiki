@@ -61,9 +61,8 @@ Language translations are provided by our friends @ [POEditor](https://poeditor.
     <img alt="TVDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/TVDB%20Logo.png" width="50">
 </a>
 <br>
-<a href="https://www.thetvdb.com/">
-    For providing a beautiful API for free, since we are a non profit Open Source project
-</a>
+<a href="https://www.thetvdb.com/">For providing a beautiful API for free, since we are a non profit Open Source project.</a><br>   
+    <a href="https://thetvdb.com/subscribe"> Please consider subscribing to the TVDB</a> 
 
 ***
 
