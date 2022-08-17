@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex-tv/Plex-tv.png" width="32" height="32" /> Plex.TV module
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex-tv.png" width="32" height="32" /> Plex.TV module
 
 The Plex.TV module allows you to identify anyone you have shared your Plex Media Server/s with.
 
