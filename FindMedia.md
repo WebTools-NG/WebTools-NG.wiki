@@ -25,7 +25,7 @@ Once the library has been selected above, click on the `Run` button to find any 
 The progress will be displayed in the `Status:` box.
 
 ***
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-02.png" width="48" height="48" /> Plex Media Server - Find Media module Settings
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="48" height="48" /> Plex Media Server - Find Media module Settings
 
 You may click on the settings button in the top right corner of the Find Media page and adjust the following settings there.
 
