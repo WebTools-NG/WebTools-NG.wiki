@@ -30,7 +30,7 @@ Also, be sure to check the [[Global Settings|Global-Settings]] > [[Export Settin
 
 Visit the [[ExportTools|Export]] page for more details.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex-tv/Plex-tv.png" width="32" height="32" /> Plex.tv module
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex-tv.png" width="32" height="32" /> Plex.tv module
 
 This module will show some details about those who share your Plex Media Server/s. There are no other settings or requirements to use this module.
 
