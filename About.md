@@ -25,7 +25,7 @@ This is handy for diagnosing problems with your Plex library or if you simply wa
 
 It may show missing files, mis-identified files or any number of other things that may be useful in checking the health of your Plex library and it's media.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex-tv/Plex-tv.png" width="32" height="32" /> Plex.tv module
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex-tv.png" width="32" height="32" /> Plex.tv module
 
 The Plex.tv module allows you to discover some details about the people you share your server/s with.
 
