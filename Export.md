@@ -12,7 +12,7 @@ Before you proceed, make sure you have selected a server to work with. Most oper
 
 ***
 
-Please check the ExportTools module Settings (further down the page) and the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page and make sure you have configured them correctly.
+Please check the ExportTools module Settings [further down the page](#head1234) and the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page and make sure you have configured them correctly.
 
 ***
 
@@ -52,7 +52,7 @@ _If you select the `Sub Type` to be Playlists, then you are not able to select a
 
 ***
 
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="48" height="48" /> ExportTools module Settings
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="48" height="48" /> ExportTools module Settings<a name="head1234"></a>
 
 Click on the Settings button in the top right corner of the ExportTools page in order to adjust the following settings:
 
