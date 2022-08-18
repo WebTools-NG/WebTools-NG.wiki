@@ -24,7 +24,7 @@ You may expand or collapse the sidebar menu by clicking on the double arrow icon
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools module
 
-The ExportTools module has a number of important settings that you should select. Click on the Settings icon <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-02.png" width="18" height="18" /> in the top right corner of the page.
+The ExportTools module has a number of important settings that you should select. Click on the Settings icon <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="18" height="18" /> in the top right corner of the page.
 
 Also, be sure to check the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page, for further settings.
 
