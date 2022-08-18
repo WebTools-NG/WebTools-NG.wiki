@@ -25,25 +25,5 @@ Once the library has been selected above, click on the `Run` button to find any 
 The progress will be displayed in the `Status:` box.
 
 ***
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="48" height="48" /> Plex Media Server - Find Media module Settings
-
-You may click on the settings button in the top right corner of the Find Media page and adjust the following settings there.
-
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-03a.png)
-
-* **Note: Click here for general settings regarding export**
-   * This link will take you to the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the Find Media Settings page.
-* **Comma separated file extensions to look for**
-   * This option allows you to set the specific file extensions to look for when comparing your local folder/directory with your Plex Media Server database.
-* **Comma separated list of directories to skip**
-   * This option allows you to enter a list of folder paths, separated by a comma, that should be skipped when comparing  your local directories and the Plex Media Server database.
-* **Ignore Hidden file/directories on Linux/Mac**
-   * This option lets WebTools-NG ignore hidden system files and folders on Linux and Mac operating systems.
-* **Reset to factory standard**
-   * Clicking on this button will reset the values on the settings page only, to their defaults. This does not effect any other settings within WebTools-NG.
-* **Save & Return**
-   * Clicking on this button will save any changes you have made and will then return you to the Find Media module page.
-
-***
 
 [[Back|ButlerTasks]] | [[Next|PlexSettings]] 
