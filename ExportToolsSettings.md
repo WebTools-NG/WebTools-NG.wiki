@@ -29,6 +29,8 @@ You may click on the Settings button in the top right corner of the ExportTools 
 * **Default Id for suggested folder and filename for movies**
    * This drop down menu will allow you to select which online database to use when suggesting file/folder names for your movies.
 
+***
+
 Do NOT forget to configure the Export settings on the Global Settings -> [[Export Settings|ExportSettings]] page.
 
 ***
