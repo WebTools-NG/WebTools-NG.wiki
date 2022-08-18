@@ -5,7 +5,7 @@ You may click on the Settings button in the top right corner of the ExportTools 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-03e.png)
 
 * **Note: Click here for general settings regarding export**
-   * This link will take you to the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the ExportTools Settings page. The `Return to ExportTools` button will return you to the ExportTools module page.
+   * This link will take you to the Global Settings > [[Export Settings|ExportSettings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the ExportTools Settings page. The `Return to ExportTools` button will return you to the ExportTools module page.
 * **Poster width * height**
    * This sets the width and height for your posters. The posters will be scaled to this resolution during the export. Make sure you use an asterix `*` and NOT an `X` when defining the dimensions.
 * **Art width * height**
@@ -29,7 +29,7 @@ You may click on the Settings button in the top right corner of the ExportTools 
 * **Default Id for suggested folder and filename for movies**
    * This drop down menu will allow you to select which online database to use when suggesting file/folder names for your movies.
 
-Do NOT forget to configure the Export settings on the [[Global Settings|Global-Settings]] -> [[Export Settings|ExportSettings]] page.
+Do NOT forget to configure the Export settings on the Global Settings -> [[Export Settings|ExportSettings]] page.
 
 ***
 
