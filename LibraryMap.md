@@ -12,7 +12,7 @@ The local file/directory path will then be compared to the Plex Media Server dat
 
 Before you do anything else, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect.png)
 
 ***
 
