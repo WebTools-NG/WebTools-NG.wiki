@@ -4,7 +4,7 @@ The Find Media module allows you to scan your local folders and compare the list
 
 ***
 
-See the [[Find Media Settings|FindMediaSettings]] page and the [[Global Settings|Global-Settings]] > [[Library Mapping|LibraryMap]] page to make sure all settings are correct before proceeding.
+Before proceeding, please see the [[Find Media Settings|FindMediaSettings]] page and the [[Global Settings|Global-Settings]] > [[Library Mapping|LibraryMap]] page to make sure all settings are correct.
 
 ***
 
