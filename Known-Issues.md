@@ -58,7 +58,7 @@ Here we list known issues.
 * **No Icon for Linux**
   * This is sadly an Electron issue, and out of our hands
 * **Appimage files wont run**
-  * In Ubuntu 22.04 or greater, you must install libfuse2 using this command: `sudo apt install libfuse2`, before you are able to run .appimage files. See this page for more details: [It's Foss](https://itsfoss.com/cant-run-appimage-ubuntu/)
+  * In Ubuntu 22.04 or greater, you must install libfuse2 using this command in Terminal: `sudo apt install libfuse2`, before you are able to run .appimage files. See this page for more details: [It's Foss](https://itsfoss.com/cant-run-appimage-ubuntu/)
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Apple-logo.png" width="48" height="48" /> Mac OS 
 
