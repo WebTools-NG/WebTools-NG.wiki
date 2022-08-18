@@ -12,7 +12,7 @@ Before you proceed, make sure you have selected a server to work with. Most oper
 
 ***
 
-Please check the [[ExportTools module Settings|ExportSettings]] and the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page and make sure you have configured them correctly.
+Please check the [[ExportTools module Settings|ExportToolsSettings]] and the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page and make sure you have configured them correctly.
 
 ***
 
