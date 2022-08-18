@@ -30,4 +30,4 @@ The progress will be displayed in the `Status:` box.
 
 ***
 
-[[Back|ButlerTasks]] | [[Next|PlexSettings]] 
+[[Back|ButlerTasks]] | [[Next|FindMediaSettings]] 
