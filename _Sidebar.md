@@ -12,7 +12,7 @@
 
 ### Tool Modules
 * [[ExportTools|Export]]
-    * [[Settings|ExportToolsSettings]]
+    * [[ExportTools Settings|ExportToolsSettings]]
     * [[Custom Levels|CustomLevels]]
       * [[Built-in Levels|Export-Tools-Built-in-Levels]]
       * [[Available Fields for Levels|Fields]]
@@ -21,7 +21,7 @@
 * [[Plex Media Server|PMS]]
     * [[Butler Scheduled Tasks|ButlerTasks]]
     * [[Find Media|FindMedia]]
-      * [[Settings|FindMediaSettings]]
+      * [[Find Media Settings|FindMediaSettings]]
     * [[Server Settings|PlexSettings]]
     * [[View State Copy|ViewState]] 
 
