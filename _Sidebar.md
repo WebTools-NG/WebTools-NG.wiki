@@ -12,6 +12,7 @@
 
 ### Tool Modules
 * [[ExportTools|Export]]
+    * [[Settings|ExportToolsSettings]]
     * [[Custom Levels|CustomLevels]]
       * [[Built-in Levels|Export-Tools-Built-in-Levels]]
       * [[Available Fields for Levels|Fields]]
