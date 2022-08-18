@@ -57,4 +57,4 @@ See the [[Hints & Tips|Tips]] page for details on setting the Default Column Sep
 
 ***
 
-[[Back|FindMedia]] | [[Next|ViewState]]
+[[Back|FindMediaSettings]] | [[Next|ViewState]]
