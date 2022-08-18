@@ -1,0 +1,42 @@
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="48" height="48" /> ExportTools module Settings<a name="head1234"></a>
+
+Click on the Settings button in the top right corner of the ExportTools page in order to adjust the following settings:
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-03e.png)
+
+* **Note: Click here for general settings regarding export**
+   * This link will take you to the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the ExportTools Settings page. The `Return to ExportTools` button will return you to the ExportTools module page.
+* **Poster width * height**
+   * This sets the width and height for your posters. The posters will be scaled to this resolution during the export. Make sure you use an asterix `*` and NOT an `X` when defining the dimensions.
+* **Art width * height**
+   * This sets the width and height for your posters. The posters will be scaled to this resolution during the export. Make sure you use an asterix `*` and NOT an `X` when defining the dimensions.
+* **Export to csv**
+   * This option allows you to export to a .csv file ready to import into Microsoft Excel, Open Office, etc.
+* **Export to xlsx**
+   * This option allows you to export to a .xlsx file ready to import into Microsoft Excel, Open Office, etc. This option is currently disabled.
+* **Default "Original Title" to "Title", if empty**
+   * This option allows you to replace the `Original Title` field with the `Title` field if the `Original Title` field is empty.
+* **Default "Sort Title" to "Title", if empty**
+   * This option allows you to replace the `Sort Title` field with the `Title` field if the `Sort Title` field is empty.
+* **For Suggested filename strip extra info from filename so only essential info is kept**
+   * This option allows you to remove unnecessary information from the suggested filename.
+* **When suggesting file or foldername, use original title**
+   * This option allows you to replace the suggested title with the original title.
+* **Don't add a timestamp to export file name**
+   * This option allows you to remove the timestamp from the output file's name.
+* **Don't add item range to export file name**
+   * This option allows you to remove the number of items in the range from the output file's name.
+* **Default Id for suggested folder and filename for movies**
+   * This drop down menu will allow you to select which online database to use when suggesting file/folder names for your movies.
+
+Do NOT forget to configure the Export settings on the [[Global Settings|Global-Settings]] -> [[Export Settings|ExportSettings]] page.
+
+***
+
+See the [[Hints & Tips|Tips]] page for details on creating a custom level and exporting Art & Posters from a Movies library.  
+See the [[Hints & Tips|Tips]] page for details on importing a .csv file into Microsoft Excel.  
+See the [[Hints & Tips|Tips]] page for details on setting the Default Column Separator for Microsoft Excel in Windows 10 or later.
+
+***
+
+[[Back|Export]]
