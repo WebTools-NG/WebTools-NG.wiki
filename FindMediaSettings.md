@@ -1,6 +1,6 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="48" height="48" /> Plex Media Server - Find Media module Settings
 
-You may click on the settings button in the top right corner of the Find Media page and adjust the following settings there.
+You may click on the settings button in the top right corner of the Find Media page and adjust the following settings.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-03b.png)
 
