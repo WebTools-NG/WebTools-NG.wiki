@@ -4,13 +4,17 @@ The Find Media module allows you to scan your local folders and compare the list
 
 ***
 
+See the [[Find Media Settings|FindMediaSettings]] page and the [[Global Settings|GlobalSettings]] > [[Library Mapping|LibraryMapping]] page to make sure all settings are correct before proceeding.
+
+***
+
 **Note:** _In order to use this module, you must be local to your Plex Media Server media storage device._
 
 ***
 
 Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/SeverSelect.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect.png)
 
 ***
 
