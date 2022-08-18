@@ -32,6 +32,8 @@ Then simply double click the package to open WebTools-NG.
 
 The process will be similar on other distributions of Linux, such as Mint, Debian, Fedora, etc...
 
+Note: In Ubuntu 22.04 or greater, you must install libfuse2 before you are able to run .appimage files. See this page for more details: [It's Foss](https://itsfoss.com/cant-run-appimage-ubuntu/)
+
 ***
 
 ### Running the program from the commandline/terminal
