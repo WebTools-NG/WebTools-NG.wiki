@@ -6,9 +6,11 @@ You may click on the Settings button in the top right corner of the ExportTools 
 * **Note: Click here for general settings regarding export**
    * This link will take you to the Global Settings > [[Export Settings|ExportSettings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the ExportTools Settings page. The `Return to ExportTools` button will return you to the ExportTools module page.
 * **Poster width * height**
-   * This sets the width and height for your posters. The posters will be scaled to this resolution during the export. Make sure you use an asterix `*` and NOT an `X` when defining the dimensions.
+   * This sets the width and height for your posters. The posters will be scaled to this resolution during the export. Make sure you use an asterix `*` and NOT an `X` when defining the dimensions.  
+**Note:** Plex will not always scale an image. For example, if Plex has a 720p image stored, then it may not scale that image to 1080p for ExportTools as scaling the image is often handled by your Plex client devices.
 * **Art width * height**
-   * This sets the width and height for your posters. The posters will be scaled to this resolution during the export. Make sure you use an asterix `*` and NOT an `X` when defining the dimensions.
+   * This sets the width and height for your posters. The posters will be scaled to this resolution during the export. Make sure you use an asterix `*` and NOT an `X` when defining the dimensions.  
+**Note:** Plex will not always scale an image. For example, if Plex has a 720p image stored, then it may not scale that image to 1080p for ExportTools as scaling the image is often handled by your Plex client devices.
 * **Export to csv**
    * This option allows you to export to a .csv file ready to import into Microsoft Excel, Open Office, etc.
 * **Export to xlsx**
