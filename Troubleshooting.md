@@ -20,6 +20,9 @@ If importing a .csv file into Microsoft Excel and you find blank/missing fields 
 
 **Note:** _The .csv file does NOT contain any text formatting. The Text formatting is applied by Microsoft Excel, in this case._
 
+See the [Hints & Tips](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) page for details on importing a .csv file into Microsoft Excel.  
+See the [Hints & Tips](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) page for details on setting the Default Column Separator for Microsoft Excel in Windows 10 or later.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Beta.png" width="32" height="32" /> Beta Testing
 
 If you have the time, please consider signing up for [[Beta Testing|Beta Testing]]
