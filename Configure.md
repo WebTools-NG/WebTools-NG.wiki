@@ -51,7 +51,7 @@ Visit the [[Plex Media Server|PMS]] page for more details.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="32" height="32" /> Module Settings
 
-Look for this icon in the top right corner of a module page. You may click on this icon to adjust various settings for the module in question.
+Look for this icon in the top right corner of a module page. You may click on this icon to adjust various settings for the module in question. You should always check the settings before using any module.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
 
