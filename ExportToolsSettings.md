@@ -7,10 +7,10 @@ You may click on the Settings button in the top right corner of the ExportTools 
    * This link will take you to the Global Settings > [[Export Settings|ExportSettings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the ExportTools Settings page. The `Return to ExportTools` button will return you to the ExportTools module page.
 * **Poster width * height**
    * This sets the width and height for your posters. The posters will be scaled to this resolution during the export. Make sure you use an asterix `*` and NOT an `X` when defining the dimensions.  
-**Note:** _Plex may not always scale an image. For example, if Plex has a 720p image stored, then it may not scale that image to 1080p for ExportTools as scaling the image is often handled by your Plex client devices._
+**Note:** _When exporting Art and/or Posters, do note that the art and/or posters may not be in the specified resolution. This is due to the way Plex exports the images. The resolution will depend on the image resolution of the images that your Plex Media Server has stored and the image resolution you have specified in the settings._
 * **Art width * height**
    * This sets the width and height for your posters. The posters will be scaled to this resolution during the export. Make sure you use an asterix `*` and NOT an `X` when defining the dimensions.  
-**Note:** _Plex may not always scale an image. For example, if Plex has a 720p image stored, then it may not scale that image to 1080p for ExportTools as scaling the image is often handled by your Plex client devices._
+**Note:** _When exporting Art and/or Posters, do note that the art and/or posters may not be in the specified resolution. This is due to the way Plex exports the images. The resolution will depend on the image resolution of the images that your Plex Media Server has stored and the image resolution you have specified in the settings._
 * **Export to csv**
    * This option allows you to export to a .csv file ready to import into Microsoft Excel, Open Office, etc.
 * **Export to xlsx**
