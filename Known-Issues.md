@@ -31,9 +31,8 @@ See the [Hints & Tips](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) pag
   * When exporting to XLSX, and the library is very large, there's a possibility that it may never finish
   * This is due to the way we currently handle XLSX, where everything is held in memory
     * See: https://github.com/WebTools-NG/WebTools-NG/issues/331
-    * **Note:** _exporting to a CSV file is fine, so if exporting very large libraries, use only CSV for now_
-
-* **Note:** _Exporting as XLSX is currently disabled_
+    * **Note:** _exporting to a CSV file is fine, so if exporting very large libraries, use only CSV for now_  
+    **Note:** _Exporting as XLSX is currently disabled_
 
 * **Outputting the Sort Title**
   * If you choose to output the `Sort Title` field, then be aware it may not be populated because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools.  
