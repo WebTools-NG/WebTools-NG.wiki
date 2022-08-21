@@ -71,8 +71,8 @@ Here we list known issues.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Docker-logo-01.png" width="48" height="48" /> Docker
 
-* **Using a Docker Container**
-  * If you are using a Docker container and you access your Plex Media Server from a different IP Address to that of the Docker container, then you should enter the Plex Media Server URL into the `Plex > Settings > Network > Custom server access URLs` box like so:
+* **Using a Docker Container for Plex Media Server**
+  * If you are using a Docker container for Plex Media Server and you access your Plex Media Server from a different IP Address to that of the Docker container, then you should enter the Plex Media Server URL into the `Plex > Settings > Network > Custom server access URLs` box like so:
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Custom%20Server%20Access.png)
 
