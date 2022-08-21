@@ -49,7 +49,7 @@ The currently available modules include:
 
 Visit the [[Plex Media Server|PMS]] page for more details.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="32" height="32" />Module Settings
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="32" height="32" /> Module Settings
 
 Look for this icon in the top right corner of a module page. You may click on this icon to adjust various settings for the module in question.
 
