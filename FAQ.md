@@ -25,7 +25,7 @@ This is an ongoing list of questions we get frequently.
 
 ***
 
-### **ExportTools**  
+### <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> **ExportTools**  
 * **Why is a CSV file generated, when I selected to export to xlsx?**
   * The CSV file is used to generate the xlsx file, and as such, it is necessary
 * **ExportTools module is missing a field**
@@ -33,7 +33,7 @@ This is an ongoing list of questions we get frequently.
 
 ***
 
-### **Commandline execution (Automation)**
+### <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Windows-CMD.png" width="48" height="43" /> **Commandline execution (Automation)**
   * Currently, this is not supported
     * See [Automation](https://github.com/WebTools-NG/WebTools-NG/issues/370) for progress on this
 
