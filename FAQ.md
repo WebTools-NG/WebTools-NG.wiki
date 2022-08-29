@@ -4,7 +4,7 @@ This is an ongoing list of questions we get frequently.
 
 ***
 
-### WebTools-NG
+### ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) WebTools-NG
 
 * **What is WebTools-NG?**
   * See [here](About)
