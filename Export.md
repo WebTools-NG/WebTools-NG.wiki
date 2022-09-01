@@ -44,7 +44,7 @@ After clicking on the Export Media button, you may be presented with the followi
 
 **Note:** _If you choose `Select Export Type` to be Playlists and the `Sub Type` to be Audio, the `Select Media Library` drop down menu will contain a list of your existing Audio playlists. Select a playlist and the contents of that playlist will be output to the .xlsx and/or .csv file. The same applies if you select the Sub Type to be Video._
 
-_If you select the `Sub Type` to be Playlists, then you are not able to select anything in the `Select Media Library` drop down menu and the output will be a complete list of all of your existing playlists, but not their contents. ._
+_If you select the `Sub Type` to be Playlists, then you are not able to select anything in the `Select Media Library` drop down menu and the output will be a complete list of all of your existing playlists, but not their contents._
 
 **Note:** _If you choose to output the `Sort Title` field, then be aware it may not be populated, because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools._
 
