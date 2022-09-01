@@ -55,7 +55,7 @@ Look for this icon in the top right corner of a module page. You may click on th
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
 
-On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially when you need to troubleshoot WebTools-NG.
+On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially if/when you need to troubleshoot WebTools-NG.
 
 Other Settings found in Global Settings include:  
 * [[General Settings|GeneralSettings]]
