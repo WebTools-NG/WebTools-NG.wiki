@@ -23,7 +23,7 @@ ExportTools allows you to output a .csv and/or .xlsx file that contains a full l
 
 This is handy for diagnosing problems with your Plex library or if you simply want to see what information Plex holds about your media.
 
-It may show missing files, mis-identified files or any number of other things that may be useful in checking the health of your Plex library and it's media.
+It may show missing files, mis-identified files or any number of other data that may be useful in checking the health of your Plex library and it's media.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex-tv.png" width="32" height="32" /> Plex.tv module
 
