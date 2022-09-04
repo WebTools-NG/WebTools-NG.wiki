@@ -55,7 +55,7 @@ Look for this icon in the top right corner of a module page. You may click on th
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ToolTip-a.png" width="32" height="32" /> Tool Tips
 
-Roll your mouse over this icon for some information related to the function.
+Roll your mouse pointer over this icon or tap on the icon, for some information related to the function in question.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
 
