@@ -22,7 +22,7 @@ From the `Select Export Type` drop down menu, select the type of library or play
 
 From the `Select Media Library` drop down menu, select which library you wish to output.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LibrarySelect.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LibrarySelect-a.png)
 
 From the `Export Level` drop down menu, select the Export Level you wish to use.
 
