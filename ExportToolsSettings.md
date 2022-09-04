@@ -15,7 +15,7 @@ You may click on the Settings button in the top right corner of the ExportTools 
    * This option will allow you to export the Posters and Art in their original size (as stored by Plex).
 * **Export Art and Posters in a file tree**
    * This option allows the output .csv file to be saved in the folder you nominated in [[Export Settings|ExportSettings]]. This folder will also contain a `tree` folder that contains a folder with your Servers name and that will contain a folder with your Library's name and that will contain your Movie folders which in turn will contain the art and poster for that Movie.  
-**E.G.** _H:\Downloads\WebTools-NG\ExportTools\Posters and Art\tree\ROGStrix\Movies 4K\Movie Folders\Art.jpg + Poster.jpg_
+**E.G.** _H:\Downloads\WebTools-NG\ExportTools\Posters and Art\tree\ROGStrix\Movies 4K\Movie Folder\Art.jpg + Poster.jpg_
 * **Export to csv**
    * This option allows you to export to a .csv file ready to import into Microsoft Excel, Open Office, etc.
 * **Export to xlsx**
