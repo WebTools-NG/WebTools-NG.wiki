@@ -58,5 +58,5 @@ If you simply sign up, but neither participate in the beta-testing, nor translat
 Thank You! 👍
 
 ***
-
+[Home](https://github.com/WebTools-NG/WebTools-NG/wiki/Configure#-home)
 [[Back|Licenses]]
