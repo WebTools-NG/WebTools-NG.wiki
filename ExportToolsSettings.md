@@ -11,6 +11,10 @@ You may click on the Settings button in the top right corner of the ExportTools 
 * **Art width * height**
    * This sets the width and height for your posters. The posters will be scaled to this resolution during the export. Make sure you use an asterix `*` and NOT an `X` when defining the dimensions.  
 **Note:** _When exporting Art and/or Posters, do note that the art and/or posters may not be in the specified resolution. This is due to the way Plex exports the images. The resolution may depend on the image resolution of the images that your Plex Media Server has stored and the image resolution you have specified in the settings._
+* **Export Art and Posters in original size**
+   * This option will allow you to export the Posters and Art in their original size (as stored by Plex).
+* **Export Art and Posters in a file tree**
+   * This option allows the output .csv file to be saved in the folder you nominated in [[Export Settings|ExportSettings]]. This folder will also contain a `tree` folder that contains a folder with your Servers name and that will contain a folder with your Library's name and that will contain any Movie folders you may have. **E.G.** _H:\Downloads\WebTools-NG\ExportTools\Posters and Art\tree\ROGStrix\Movies 4K_
 * **Export to csv**
    * This option allows you to export to a .csv file ready to import into Microsoft Excel, Open Office, etc.
 * **Export to xlsx**
