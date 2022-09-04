@@ -18,7 +18,7 @@ Please check the [[ExportTools module Settings|ExportToolsSettings]] <img src="h
 
 From the `Select Export Type` drop down menu, select the type of library or playlist you wish to export. Then, from the `Select Sub Type` drop down menu, select the library sub type to use.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-01a.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-01b.png)
 
 From the `Select Media Library` drop down menu, select which library you wish to output.
 
@@ -28,7 +28,7 @@ From the `Export Level` drop down menu, select the Export Level you wish to use.
 
 **Note:** _If you select `Suggest Naming` (as shown below), this will scrape the database you selected under **Default Id for suggested folder and filename for movies** in ExportTools Settings (icon, top right of page), for the filenames instead of the actual filenames you have used for your files._
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LevelSelect3.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LevelSelect4.png)
 
 After you have made all of the necessary selections, then you may click on the `Export Media` button to output your selections to an .xlsx and/or .csv file.
 
