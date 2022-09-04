@@ -53,6 +53,10 @@ Visit the [[Plex Media Server|PMS]] page for more details.
 
 Look for this icon in the top right corner of a module page. You may click on this icon to adjust various settings for the module in question. You should always check the settings before using any module.
 
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ToolTip-a.png" width="32" height="32" /> Tool Tips
+
+Roll your mouse over this icon for some information related to the function.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Global Settings
 
 On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially if/when you need to troubleshoot WebTools-NG.
