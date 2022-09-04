@@ -10,6 +10,8 @@ _There are some prerequisites though:_
 2. _If your TV Show library was converted to the new Plex TV Series agents, then you must run Refresh Metadata for the entire library._
 3. _For now, we are using the TMDB for lookup purposes, but in the near future we hope to include the TVDB, aired and DVD listings for lookups as well._
 
+***
+
 **Note:** _In order to use this module, you must be local to your Plex Media Server media storage device._  
 
 ***
