@@ -2,7 +2,7 @@
 
 On the Global Settings tab, you are able to select from a number of settings groups.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSettings3.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSettings4.png)
 
 * **[[General Settings|GeneralSettings]]**
    * This area allows you to set the global settings for the WebTools-NG program.
