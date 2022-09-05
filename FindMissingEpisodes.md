@@ -8,3 +8,21 @@ _There are some prerequisites though:_
 3. _For now, we are using the TMDB for lookup purposes, but in the near future we hope to include the TVDB, aired and DVD listings for lookups as well._
 
 ***
+
+Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect.png)
+
+***
+
+In order to use the Find Missing Episodes function, you need to make the selections shown below (**Note:** _your TV Show library may be named differently_):
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissingEpisodes.png)
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissingEpisodesButton.png)
+
+After making the above selections, click on the Export Media button. A .csv and/or .xlsx file will be output to the folder you specified in Global Settings > [[Export Settings|ExportSettings]].
+
+The .csv and/or .xlsx file/s will contain a list of the TV Shows in your library along with various information regarding the information held by your Plex Media Server and the information held at the TMDB.
+
+You may use this information to correct your PMS TV Show library and to Find Missing Episodes in your library.
