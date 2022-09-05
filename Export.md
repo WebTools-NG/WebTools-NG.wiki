@@ -16,6 +16,10 @@ Please check the [[ExportTools module Settings|ExportToolsSettings]] <img src="h
 
 ***
 
+To use ExportTools to Find Missing Episodes, see the [[Find Missing Episodes|FindMissingEpisodes]] page.
+
+***
+
 From the `Select Export Type` drop down menu, select the type of library or playlist you wish to export. Then, from the `Select Sub Type` drop down menu, select the library sub type to use.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-01b.png)
