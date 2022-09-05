@@ -53,6 +53,12 @@ See the [Hints & Tips](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) pag
 
 * **Note:** _The settings select bug has been identified and corrected in the pre-release version found here: https://github.com/WebTools-NG/WebTools-NG/releases/tag/v0.3.17_
 
+* **Finding Missing TV Show Episodes**
+
+  * If you select a TV Show library, then that library must be using the new `Plex TV Series` agents.
+  * If the library was converted to use the new `Plex TV Series` agents, then you MUST Refresh Metadata for the entire library.
+  * Please check the above and make sure your TV Show library complies with these restrictions before creating a Github issue, thanks.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Tux-314x314.png" width="48" height="48" /> Linux OS
 
 * **No Icon for Linux**
@@ -70,13 +76,6 @@ See the [Hints & Tips](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) pag
   * To work around it, please view this [page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
   * To avoid this issue, hit the `Donate` button below, so we can gather enough money for an Apple Developer Membership
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="48" height="48" /> Plex Media Server - Find Media module
-
-* **Finding Missing TV Show Episodes**
-
-  * If you select a TV Show library, then that library must be using the new `Plex TV Series` agents.
-  * If the library was converted to use the new `Plex TV Series` agents, then you MUST Refresh Metadata for the entire library.
-  * Failing to observe the above may result in improper findings and may fail to export anything at all.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Docker-logo-01.png" width="48" height="48" /> Docker
 
