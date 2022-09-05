@@ -20,9 +20,10 @@ In order to use the Find Missing Episodes function, you need to make the selecti
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissingEpisodes.png)
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissingEpisodesButton.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-ExportMedia.png)
 
-After making the above selections, click on the Export Media button. A .csv and/or .xlsx file will be output to the folder you specified in Global Settings > [[Export Settings|ExportSettings]].
+After making the above selections, click on the Export Media button. The status of the export will be displayed in the Status: box.  
+A .csv and/or .xlsx file will be output to the folder you specified in Global Settings > [[Export Settings|ExportSettings]].
 
 The .csv and/or .xlsx file/s will contain a list of the TV Shows in your library along with various information held by your Plex Media Server and information held at the TMDB for each of the series you have in your library. 
 
