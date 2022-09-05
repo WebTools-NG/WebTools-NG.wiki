@@ -25,8 +25,7 @@ After making the above selections, click on the Export Media button. A .csv and/
 
 The .csv and/or .xlsx file/s will contain a list of the TV Shows in your library along with various information regarding the information held by your Plex Media Server and the information held at the TMDB for each of the series you have in your library.
 
-You may use this information to correct any misnamed episodes in your PMS TV Show library and to Find Missing Episodes in your library.
-
+You may use this information to correct any misnamed episodes in your PMS TV Show library and/or to Find Missing Episodes in your library.
 
 ***
 
