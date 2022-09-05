@@ -70,7 +70,7 @@ See the [Hints & Tips](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) pag
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="48" height="48" /> Plex Media Server - Find Media module
 
-* **Finding Missing Episodes**
+* **Finding Missing TV Show Episodes**
    * If you select a TV Show library, then that library must be using the new `Plex TV Series` agents.
    * If the library was converted to use the new Plex TV Series` agents, then you MUST Refresh Metadata for the entire library.
 
