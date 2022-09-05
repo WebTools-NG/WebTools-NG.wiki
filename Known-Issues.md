@@ -56,6 +56,7 @@ See the [Hints & Tips](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) pag
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Tux-314x314.png" width="48" height="48" /> Linux OS
 
 * **No Icon for Linux**
+
   * This is sadly an Electron issue, and out of our hands
 * **Appimage files wont run**
   * In Ubuntu 22.04 or greater, you must install libfuse2 using this command in Terminal: `sudo apt install libfuse2`, before you are able to run .appimage files. See this page for more details: [It's Foss](https://itsfoss.com/cant-run-appimage-ubuntu/)
@@ -63,6 +64,7 @@ See the [Hints & Tips](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) pag
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Apple-logo.png" width="48" height="48" /> Mac OS 
 
 * **Mac warning when running WebTools-NG**
+
   * There's a warning, when opening the .dmg file on a Mac, stating it is untrusted
   * This is due to the fact, that the WebTools-NG application is not signed. We sadly, do not the have money to pay an annual fee to Apple just to satisfy this requirement in MacOS.
   * To work around it, please view this [page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
@@ -71,6 +73,7 @@ See the [Hints & Tips](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) pag
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="48" height="48" /> Plex Media Server - Find Media module
 
 * **Finding Missing TV Show Episodes**
+
   * If you select a TV Show library, then that library must be using the new `Plex TV Series` agents.
   * If the library was converted to use the new `Plex TV Series` agents, then you MUST Refresh Metadata for the entire library.
   * Failing to observe the above may result in improper findings and may fail to export anything at all.
@@ -78,6 +81,7 @@ See the [Hints & Tips](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) pag
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Docker-logo-01.png" width="48" height="48" /> Docker
 
 * **Using a Docker Container for Plex Media Server**
+
   * If you are using a Docker container for Plex Media Server and you access your Plex Media Server from a different IP Address to that of the Docker container, then you should enter the Plex Media Server URL into the `Plex > Settings > Network > Custom server access URLs` box like so:
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Custom%20Server%20Access.png)
