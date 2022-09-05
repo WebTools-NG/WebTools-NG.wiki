@@ -72,7 +72,8 @@ See the [Hints & Tips](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) pag
 
 * **Finding Missing TV Show Episodes**
    * If you select a TV Show library, then that library must be using the new `Plex TV Series` agents.
-   * If the library was converted to use the new Plex TV Series` agents, then you MUST Refresh Metadata for the entire library.
+   * If the library was converted to use the new `Plex TV Series` agents, then you MUST Refresh Metadata for the entire library.
+   * Failing to observe the above may result in improper findings and may fail to export anything at all.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Docker-logo-01.png" width="48" height="48" /> Docker
 
