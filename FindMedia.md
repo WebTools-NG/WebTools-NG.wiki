@@ -37,6 +37,8 @@ Once the library has been selected above, click on the `Run` button to find any 
 
 The progress will be displayed in the `Status:` box.
 
+Check the .csv and/or .xlsx file to see the list of missing files.
+
 ***
 
 [[Back|ButlerTasks]] | [[Next|FindMediaSettings]] 
