@@ -6,15 +6,15 @@ To customise the data output by ExportTools, click on ExportTools, then [[Custom
 
 ***
 
-Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
-
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect.png)
-
-***
-
 Please check the [[ExportTools module Settings|ExportToolsSettings]] <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="20" height="20" /> and the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page and make sure you have configured them correctly.
 
 To use ExportTools to Find Missing Episodes, see the [[Find Missing Episodes|FindMissingEpisodes]] page.
+
+***
+
+Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect.png)
 
 ***
 
