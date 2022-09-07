@@ -8,9 +8,9 @@ For more information regarding these settings, please visit the [Plex Advanced/H
 
 For a list of all the Groups and Server Settings, see the [[Server Settings List | ServerSettingsList]].
 
-***
-
 To access the module, click on Plex Media Server, then click on `Server Settings` below it.
+
+***
 
 Before doing anything else, select which server you wish to work with from the server selector drop down menu.
 
