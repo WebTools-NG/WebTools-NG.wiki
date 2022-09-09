@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Welcome to the WebTools-NG Help Wiki!
+# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-32-NG.png) Welcome to the WebTools-NG Help Wiki!
 
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WTNGLogo01.png)
 
