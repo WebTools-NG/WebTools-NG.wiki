@@ -5,7 +5,6 @@
 _There are some prerequisites though:_
 1. _Your TV Show library must have been created with or converted to use the new `Plex TV Series` agents._
 2. _If your TV Show library was converted to the new `Plex TV Series` agents, then you MUST run Refresh Metadata for the entire TV Show library._
-3. _For now, we are using the TMDB for lookup purposes, but in the near future we hope to include the TVDB, aired and DVD listings for lookups as well._
 
 ***
 
@@ -26,7 +25,7 @@ After making the above selections, click on the Export Media button. The status 
 
 A .csv and/or .xlsx file will be output to the folder you specified in Global Settings > [[Export Settings|ExportSettings]].
 
-The .csv and/or .xlsx file/s will contain a list of the TV Shows in your library along with various information held by your Plex Media Server and information held at the TMDB for each of the series you have in your library. 
+The .csv and/or .xlsx file/s will contain a list of the TV Shows in your library along with various information held by your Plex Media Server and information held at the TMDB and/or TVDB for each of the series you have in your library. 
 
 You may use this information to help correct any misnamed/ordered episodes in your PMS TV Show library and/or to Find Missing Episodes in your TV Show library.
 
