@@ -1,7 +1,7 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools module Settings  <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="48" height="48" />
 You may click on the Settings button in the top right corner of the ExportTools page in order to adjust the following settings:
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-03f.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-03g.png)
 
 * **Note: Click here for general settings regarding export**
    * This link will take you to the Global Settings > [[Export Settings|ExportSettings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the ExportTools Settings page. The `Return to ExportTools` button will return you to the ExportTools module page.
@@ -32,6 +32,8 @@ You may click on the Settings button in the top right corner of the ExportTools 
    * This option allows you to remove the timestamp from the output file's name.
 * **Don't add item range to export file name**
    * This option allows you to remove the number of items in the range from the output file's name.
+* **Ignore specials in 'Find missing episodes'
+   * This option allows you to ignore the TV Show Specials when using 'Find Missing Episodes'
 * **Default Id for suggested folder and filename for movies**
    * This drop down menu will allow you to select which online database to use when suggesting file/folder names for your movies.
 
