@@ -32,7 +32,7 @@ You may click on the Settings button in the top right corner of the ExportTools 
    * This option allows you to remove the timestamp from the output file's name.
 * **Don't add item range to export file name**
    * This option allows you to remove the number of items in the range from the output file's name.
-* **Ignore specials in 'Find missing episodes'
+* **Ignore specials in 'Find missing episodes'**
    * This option allows you to ignore the TV Show Specials when using 'Find Missing Episodes'
 * **Default Id for suggested folder and filename for movies**
    * This drop down menu will allow you to select which online database to use when suggesting file/folder names for your movies.
