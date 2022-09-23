@@ -33,4 +33,14 @@ You may use this information to help correct any misnamed/ordered episodes in yo
 
 ***
 
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/Seasons.png)
+
+After opening the .csv output from Find Missing Episodes, some of you may have been wondering what the numbers mean in the column shown above.
+
+The first number indicates the season number and the following number indicates the number of episodes in that season `{'1':40,`. The comma separates each season.
+
+So in the example shown above, there are 4 seasons, each season containing 40 episodes.
+
+***
+
 [[Back|CustomLevels]] | [[Next|Plex.tv]] 
