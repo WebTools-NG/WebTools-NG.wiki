@@ -37,7 +37,7 @@ You may use this information to help correct any misnamed/ordered episodes in yo
 
 After opening the .csv output from Find Missing Episodes, some of you may have been wondering what the numbers mean in the column shown above.
 
-The first number indicates the number of the season and the following number indicates the number of episodes in that season `{'1':40,`. The comma separates each season.
+The first number indicates the number of the season and the following number indicates the number of episodes in that season `{'1':40,`. The comma separates each season and episode count.
 
 So in the example shown above, there are 4 seasons, each season containing 40 episodes.
 
