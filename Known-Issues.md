@@ -48,7 +48,7 @@ See the [Hints & Tips](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) pag
 
   * When exporting Art and/or Posters, do note that the art and/or posters may not be in the specified resolution. This may be due to the way Plex exports the images. The resolution may depend on the image resolution of the images that your Plex Media Server has stored and the image resolution you have specified in the settings.
 
-  * When adding Export Art, Export Posters, Export Show Art, Export Season Posters or Export Show Posters to a Custom Level, these items will **always** be sorted to the bottom of the list. You may sort any of the fields above these items, but not below them. The field order will resort to these items being at the bottom of the list upon saving the Custom Level.
+  * When adding Export Art, Export Posters, Export Show Art, Export Season Posters or Export Show Posters to a Custom Level, these items will **always** be sorted to the bottom of the list. You may sort any of the fields above these items, but not below them. The field order will resort to these items being at the bottom of the list upon saving the Custom Level. Thanks go to @kiwichick888 for reminding us of this fact :)
 
 * **v0.3.16 of WebTools-NG & ExportTools > Settings**
   * There was a bug with the ExportTools > Settings page where upon entering the page you are unable to make changes to the settings. A workaround is to open Help > About WebTools-NG, close the dialogue and then proceed to make changes to the settings. An alternative method is to click outside of the WebTools-NG window, to deselect the window and then click on the window again and continue as normal.
