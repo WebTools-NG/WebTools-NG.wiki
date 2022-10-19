@@ -207,6 +207,8 @@ Viewed Tracks|N/A|?|?|?|?|?|?
 Writers|X|?|X|N/A|?|?|?
 Year|X|N/A|X|N/A|X|?|X
 
+**Note:** _Export Art, Export Posters, Export Show Art, Export Season Posters and Export Show Posters are not displayed here as they are program triggers and not fields that can be exported to the .csv and/or .xlsx files._
+
 ***
 
 [[Back|CustomLevels]]
