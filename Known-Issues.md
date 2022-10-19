@@ -91,7 +91,6 @@ You may try re-matching the series in Plex or you may Plex Dance the series. You
 * **Using a Docker Container for Plex Media Server**
 
   * If you are using a Docker container for Plex Media Server and you access your Plex Media Server from a different IP Address to that of the Docker container, then you should enter the Plex Media Server URL into the `Plex > Settings > Network > Custom server access URLs` box like so:
-
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Custom%20Server%20Access.png)
 
   * This will allow WebTools-NG to access your server from the specified URL instead of the Docker container URL which usually begins with 172.x.x.x
