@@ -53,7 +53,7 @@ See the [Hints & Tips](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) pag
 * **v0.3.16 of WebTools-NG & ExportTools > Settings**
   * There was a bug with the ExportTools > Settings page where upon entering the page you are unable to make changes to the settings. A workaround is to open Help > About WebTools-NG, close the dialogue and then proceed to make changes to the settings. An alternative method is to click outside of the WebTools-NG window, to deselect the window and then click on the window again and continue as normal.
 
-* **Note:** _The settings select bug has been identified and corrected in the pre-release version found here: https://github.com/WebTools-NG/WebTools-NG/releases/tag/v0.3.17_
+* **Note:** _The settings select bug has been identified and corrected in the latest version found here: https://github.com/WebTools-NG/WebTools-NG/releases_
 
 * **Finding Missing TV Show Episodes**
 
