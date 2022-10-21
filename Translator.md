@@ -7,7 +7,7 @@ Any assistance you provide will be greatly appreciated and acknowledged.
 ### First of all, to answer some questions:
 
 * **Where do I sign up?**
-  * You may sign up at POEditor translation site [here](https://poeditor.com/join/project?hash=yFjdfkDfup)
+  * You may sign up at the POEditor translation site [here](https://poeditor.com/join/project?hash=yFjdfkDfup)
 * **Where can I ask questions regarding my translation work?**
   * You may sign up for our Slack forum [here](https://join.slack.com/t/webtools-ng/shared_invite/zt-h4opzgkh-Ge_AA86xuxqoORnDxD3AwA)
 * **What's in it for me?**
