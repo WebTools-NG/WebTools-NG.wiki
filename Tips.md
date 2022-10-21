@@ -4,6 +4,10 @@
 
 ***
 
+### To find missing episodes from your Plex Media Server TV Show libraries, use the [[Find Missing Episodes|FindMissingEpisodes]] feature of the ExportTools module.
+
+***
+
 ### To create a Custom Level and to Export Art & Posters from a Movies library.
 
 * This is a short video outlining the steps needed to create a Custom Level and to Export Art & Posters from a Movies library
