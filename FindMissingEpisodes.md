@@ -17,7 +17,7 @@ Before you proceed, make sure you have selected a server to work with. Most oper
 ***
 
 In order to use the Find Missing Episodes function, you need to make the selections shown below:  
-**Note:** _your TV Show library may be named differently_
+**Note:** _your TV Show Media Library may be named differently_
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissingEpisodes.png)
 
