@@ -14,6 +14,16 @@ alt="WebTools-NG Export Art & Posters" width="400" height="275" border="10" /></
 
 ***
 
+### To edit a Custom Level.
+
+* Another short video outlining how to edit a Custom Level
+* Click on the image below to view the video
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=JXoUYPbqd5M" target="_blank"><img src="http://img.youtube.com/vi/JXoUYPbqd5M/0.jpg" 
+alt="WebTools-NG Edit Custom Levels" width="400" height="275" border="10" /></a>
+
+***
+
 ### To import a .csv file so that the columns are presented correctly in Microsoft Excel:
 
 **_To open the .csv file in Microsoft Excel:_**
