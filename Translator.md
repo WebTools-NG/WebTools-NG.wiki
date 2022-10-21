@@ -22,4 +22,13 @@ Any assistance you provide will be greatly appreciated and acknowledged.
 
 ***
 
+<a href="https://poeditor.com/">
+    <img alt="POEditor" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="75">
+</a>
+<br>
+<a href="https://poeditor.com/">Thanks go to POEditor, for providing translations for free, since we are a non profit Open Source project.</a><br>
+<br>
+
+***
+
 [[Back|FAQ]] | [[Next|About-Us]]
