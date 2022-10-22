@@ -33,7 +33,6 @@
     * [[Export Settings|ExportSettings]]
     * [[PMS Settings|PMSSettings]]
     * [[Library Mapping|LibraryMap]]
-    * [[Factory Reset|FactoryReset]]
 
 ### Help
 * [[Hints & Tips & Videos|Tips]]
