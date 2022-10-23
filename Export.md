@@ -8,7 +8,7 @@ See the [[Hints & Tips & Videos|Tips]] page for more details on creating a Custo
 
 ***
 
-Please check the [[ExportTools module Settings|ExportToolsSettings]] <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="20" height="20" /> and the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page and make sure you have configured them correctly.
+Please check the [[ExportTools module Settings|ExportToolsSettings]] <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="20" height="20" /> and the Global-Settings > [[Export Settings|ExportSettings]] page and make sure you have configured them correctly.
 
 To use ExportTools to Find Missing Episodes, see the [[Find Missing Episodes|FindMissingEpisodes]] page.
 
