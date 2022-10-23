@@ -43,9 +43,9 @@ Do NOT forget to configure the Export settings on the Global Settings -> [[Expor
 
 ***
 
-See the [[Hints & Tips|Tips]] page for details on creating a custom level and exporting Art & Posters from a Movies library.  
-See the [[Hints & Tips|Tips]] page for details on importing a .csv file into Microsoft Excel.  
-See the [[Hints & Tips|Tips]] page for details on setting the Default Column Separator for Microsoft Excel in Windows 10 or later.
+See the [[Hints & Tips & Videos|Tips]] page for details on creating a custom level and exporting Art & Posters from a Movies library.  
+See the [[Hints & Tips & videos|Tips]] page for details on importing a .csv file into Microsoft Excel.  
+See the [[Hints & Tips & Videos|Tips]] page for details on setting the Default Column Separator for Microsoft Excel in Windows 10 or later.
 
 ***
 
