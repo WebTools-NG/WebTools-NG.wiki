@@ -16,7 +16,7 @@ Him too --> Casper (aka [CPSO](https://forums.plex.tv/u/CPSO/summary)), a Plex c
 
 ***
 
-The Wiki was tossed together by Andy M (aka trumpy81 on GitHub)
+The Wiki was tossed together by Andy M (aka [trumpy81](https://github.com/trumpy81) on GitHub)
 
 ***
 
