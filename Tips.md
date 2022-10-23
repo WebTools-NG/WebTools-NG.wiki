@@ -33,7 +33,7 @@ alt="WebTools-NG Edit Custom Levels" width="400" height="275" border="10" /></a>
 * **On the Custom Levels Page:**
    * Select Export Type, Sub Type and Media Library 
    * Select the Export Level to be the default `All` and then Export Media
-   * Open the .csv and/or .xlsx files in Microsoft Excel or Libre Office Calc, etc. and view the contents of the file then you may easily choose which levels you actual need and create a Custom Level based on your needs.
+   * Open the .csv and/or .xlsx files in Microsoft Excel or Libre Office Calc, etc. and view the contents of the file. You may then more easily choose which levels you actually need and create a Custom Level based on your needs.
 
 ***
 
