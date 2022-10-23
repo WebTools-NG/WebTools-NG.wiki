@@ -5,7 +5,7 @@ In the File Menu, you will find two important options.
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/FileMenu.png)
 
 * **Open Log Directory**
-   * This option will open your file browser to the WebTools-NG Log folder. The log folder will contain the logs files produced by WebTools-NG during it's operation. These logs are particularly useful when reporting any issues you may be having with WebTools-NG. Please .zip the log file/s before submitting them to a WebTools-NG [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues) report, thanks.
+   * This option will open your file browser to the WebTools-NG Log folder. The log folder will contain the log files produced by WebTools-NG during it's operation. These logs are particularly useful when reporting any issues you may be having with WebTools-NG. Please .zip the log file/s before submitting them to a WebTools-NG [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues) report, thanks.
 
    * Also see the [[Global Settings|Global-Settings]] page to set the logging level as required.
 * **Quit**
