@@ -21,7 +21,7 @@ We hope you enjoy using WebTools-NG :)
 
 ***
 
-**Note:** _Before using WebTools-NG, you must have a fully installed and working Plex Media Server installation and it must be connected to the Internet in order for WebTools-NG to communicate with your Plex Media Server. To download and to configure Plex Media Server, see the support pages at [Plex](https://support.plex.tv/hc/en-us)._
+**Note:** _Before using WebTools-NG, you must have a fully installed and working Plex Media Server installation and it must be connected to the Internet in order for WebTools-NG to communicate with your Plex Media Server/s. To download and to configure Plex Media Server, see the support pages at [Plex](https://support.plex.tv/hc/en-us)._
 
 ***
 
