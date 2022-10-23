@@ -80,27 +80,27 @@ This may also work for Open Office etc. (not tested).
 **Note:** _This is NOT required for .xlsx files._
 
 **Change the default List Separator Character in Windows 10/11:**
-1. Search for `Control Panel`, using the search field on the task bar.
-2. Click on `Control Panel` (top of results list).
-3. Click on `View by:` and select large or small icons
-4. Click on `Region`.
-5. In the `Region` dialogue, click on the `Additional Settings` button (bottom right of the dialogue).
-6. Type a new separator in the `List separator:` box. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
-7. Click `OK` twice and close the `Control Panel`.
-8. Open WebTools-NG and click on Global Settings > [[Export Settings|ExportSettings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
+   * Search for `Control Panel`, using the search field on the task bar.
+   * Click on `Control Panel` (top of results list).
+   * Click on `View by:` and select large or small icons
+   * Click on `Region`.
+   * In the `Region` dialogue, click on the `Additional Settings` button (bottom right of the dialogue).
+   * Type a new separator in the `List separator:` box. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
+   * Click `OK` twice and close the `Control Panel`.
+   * Open WebTools-NG and click on Global Settings > [[Export Settings|ExportSettings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
 
 **Alternative way to get to the Region settings in Windows 10:**
-1. Click on `Start Menu` button
-2. Click on `Settings` (gear icon bottom left)
-3. Click on `Time & Language`
-4. Click on `Date, Time & regional formatting` (top right of window)
-5. Click on `Additional date, time & regional settings` (top right of window)
-6. Click on `Change date, time or number formats` (under Region)
-7. Click on `Additional settings` (bottom right of dialogue)
-8. Type a new separator in the `List separator:` box. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
-9. Click on OK.
-10. Close all open windows.
-11. Open WebTools-NG and click on Global Settings > [[Export Settings|ExportSettings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
+   * Click on `Start Menu` button
+   * Click on `Settings` (gear icon bottom left)
+   * Click on `Time & Language`
+   * Click on `Date, Time & regional formatting` (top right of window)
+   * Click on `Additional date, time & regional settings` (top right of window)
+   * Click on `Change date, time or number formats` (under Region)
+   * Click on `Additional settings` (bottom right of dialogue)
+   * Type a new separator in the `List separator:` box. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
+   * Click on OK.
+   * Close all open windows.
+   * Open WebTools-NG and click on Global Settings > [[Export Settings|ExportSettings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
 
 ***
 
