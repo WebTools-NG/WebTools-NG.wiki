@@ -35,6 +35,13 @@ To create a custom level of your very own, follow the steps below:
    * Click on the `Save level` button to save your custom level.
    * Click on the `Delete level` button if you wish to delete your custom level.
 
+### How to determine the best fields to use in a Custom Level
+
+* **On the Custom Levels Page:**
+   * Select Export Type, Sub Type and Media Library 
+   * Select the Export Level to be the default `All` and then Export Media
+   * Open the .csv and/or .xlsx files in Microsoft Excel or Libre Office Calc, etc. and view the contents of the file then you may easily choose which levels you actual need and create a Custom Level based on your needs.
+
 **Note:** _When selecting the Export Posters or Export Art fields, please make sure you have configured the poster or art dimensions on the ExportTools settings page. See [[ExportTools Settings|Export]]. Also, make sure your Custom Level includes at least the Title as well as Export Art and/or Export Posters._
 
 **Note:** _When adding Export Art, Export Posters, Export Show Art, Export Season Posters or Export Show Posters to a Custom Level, these items will **always** be sorted to the bottom of the list. You may sort any of the fields above these items, but not below them. The field order will resort to these items being at the bottom of the list upon saving the Custom Level. Thanks go to [kiwichick888](https://github.com/kiwichick888) for reminding us of this :)_
