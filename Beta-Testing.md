@@ -38,7 +38,7 @@ If you want to participate in the beta program for WebTools-NG, then it does inv
 * **Testing**
   * You should test as many functions of WebTools-NG as possible
 * **Bug Reporting**
-  * If you are facing a bug, and it's not listed [here](https://github.com/WebTools-NG/WebTools-NG/issues?q=is%3Aopen+is%3Aissue), then you must create a new [Bug] Issue report
+  * If you are facing a bug, and it's not listed [here](https://github.com/WebTools-NG/WebTools-NG/issues?q=is%3Aopen+is%3Aissue), then you must create a new [BUG] Issue report
 * **Feature Requests**
   * If you have a feature you would like to see included in WebTools-NG, or you have any suggestions for enhancements to existing features and they are not listed [here](https://github.com/WebTools-NG/WebTools-NG/issues?q=is%3Aopen+is%3Aissue), then please create a new [RFE] Issue report
 * **Questions**
