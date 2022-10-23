@@ -4,7 +4,7 @@ If you are creating a [Github Issue](https://github.com/WebTools-NG/WebTools-NG/
 
 To get decent logs, you need to reconfigure WebTools-NG, so after launch, go to Global Settings > [[General Settings|GeneralSettings]] and do the following:
 
-* Set **What file log level to use (Change only if asked by the devs)** to **verbose** as a minimum, you may be asked to set this to **debug** or **silly** when investigating an issue
+* Set **Log level to use (Change only if asked by the devs)** to **verbose** as a minimum, you may be asked to set this to **debug** or **silly** when investigating an issue
 * Set **Size of logfile, before rollover** to at least **4Mb**
 * Restart WebTools-NG
 * Reproduce the issue
