@@ -24,7 +24,7 @@ To use the ExportTools module, make a selection from the `Select Export Type` dr
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-01b.png)
 
-From the `Select Media Library` drop down menu, select which library you wish to output.
+From the `Select Media Library` drop down menu, select which library you wish to output from.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LibrarySelect-a.png)
 
