@@ -28,6 +28,27 @@ alt="WebTools-NG Edit Custom Levels" width="400" height="275" border="10" /></a>
 
 ***
 
+### To edit a Custom Level that you created previously:
+
+* **On The Custom Levels Page:**
+   * `Select type to customise`
+   * Select the Custom Level from the `Custom Level` drop down menu.
+   * Go to `Available fields` and drag a field to the `Custom fields` box to include that field in your Custom Level.
+   * You may also drag a field from the `Custom fields` box to the `Available fields` box if you wish to remove a field.
+   * Click on the `Save level` button to save your custom level.
+   * Click on the `Delete level` button if you wish to delete your custom level.
+
+***
+
+### How to determine the best fields to use in a Custom Level
+
+* **On the Custom Levels Page:**
+   * Select Export Type, Sub Type and Media Library 
+   * Select the Export Level to be the default `All` and then Export Media
+   * Open the .csv and/or .xlsx files in Microsoft Excel or Libre Office Calc, etc. and view the contents of the file then you may easily choose which levels you actual need and create a Custom Level based on your needs.
+
+***
+
 ### To import a .csv file so that the columns are presented correctly in Microsoft Excel.
 
 **_To open the .csv file in Microsoft Excel:_**
