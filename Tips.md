@@ -38,6 +38,18 @@ alt="WebTools-NG Edit Custom Levels" width="400" height="275" border="10" /></a>
 
 ***
 
+### What do the numbers mean?
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/Seasons.png)
+
+After opening the .csv output from Find Missing Episodes, some of you may have been wondering what the numbers mean in the column shown above.
+
+The first number indicates the number of the season and the following number indicates the number of episodes in that season. E.G. `{'1':40,` This shows Season 1 with 40 episodes. The comma separates each season and episode count.
+
+In the example shown above, there are 4 seasons, each season containing 40 episodes.
+
+***
+
 ### To import a .csv file so that the columns are presented correctly in Microsoft Excel.
 
 **_To open the .csv file in Microsoft Excel:_**
