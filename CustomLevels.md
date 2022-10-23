@@ -25,22 +25,7 @@ To create a custom level of your very own, follow the steps below:
    * Click on the ExportTools button on the top left of the window and then, `Select Export Type`, `Select Sub Type`, `Select Media Library` and select your custom level from the `Export Level` drop down menu and click on the `Export Media` button.
    * You should now have an .xlsx and/or .csv file in your selected output directory (configured in [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]]), that is filled only with your custom fields.
 
-### To edit a Custom Level that you created previously:
-
-* **On The Custom Levels Page:**
-   * `Select type to customise`
-   * Select the Custom Level from the `Custom Level` drop down menu.
-   * Go to `Available fields` and drag a field to the `Custom fields` box to include that field in your Custom Level.
-   * You may also drag a field from the `Custom fields` box to the `Available fields` box if you wish to remove a field.
-   * Click on the `Save level` button to save your custom level.
-   * Click on the `Delete level` button if you wish to delete your custom level.
-
-### How to determine the best fields to use in a Custom Level
-
-* **On the Custom Levels Page:**
-   * Select Export Type, Sub Type and Media Library 
-   * Select the Export Level to be the default `All` and then Export Media
-   * Open the .csv and/or .xlsx files in Microsoft Excel or Libre Office Calc, etc. and view the contents of the file then you may easily choose which levels you actual need and create a Custom Level based on your needs.
+***
 
 **Note:** _When selecting the Export Posters or Export Art fields, please make sure you have configured the poster or art dimensions on the ExportTools settings page. See [[ExportTools Settings|Export]]. Also, make sure your Custom Level includes at least the Title as well as Export Art and/or Export Posters._
 
@@ -52,7 +37,7 @@ To create a custom level of your very own, follow the steps below:
 
 ***
 
-See the [[Hints & Tips|Tips]] page for details on creating a custom level and exporting Art & Posters from a Movies library.
+See the [[Hints & Tips & Videos|Tips]] page for details on creating a custom level and exporting Art & Posters from a Movies library.
 
 ***
 
