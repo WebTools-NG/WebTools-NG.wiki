@@ -4,6 +4,8 @@ The ExportTools module allows you to export any or all of the information about 
 
 To customise the data output by ExportTools, click on ExportTools, then [[Custom Levels|CustomLevels]] (displayed under the ExportTools menu item), to create any custom levels you may wish to use to export your media with.
 
+See the [[Hints & Tips & Videos|Tips]] page for more details on creating a custom level etc...
+
 ***
 
 Please check the [[ExportTools module Settings|ExportToolsSettings]] <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="20" height="20" /> and the [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]] page and make sure you have configured them correctly.
