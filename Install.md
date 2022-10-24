@@ -24,11 +24,13 @@ You can find the latest installer package for Windows/Mac/Linux [here](https://g
 
 **Note:** _this package is intended for use on desktop PC's/Laptops and is NOT intended to be used on a NAS of any description._
 
-Download the WebTools-NG.appimage package from the WebTools-NG github page using Firefox or any other browser.
+Download the WebTools-NG.appimage package from the WebTools-NG Github page using Firefox or any other browser.
 
 Then, navigate to the downloads folder, right click on the package and select Properties. On the Permissions tab, enable `Allow executing file as program`.
 
 Then simply double click the package to open WebTools-NG.
+
+You may move the .appimage package to any location you wish.
 
 The process will be similar on other distributions of Linux, such as Mint, Debian, Fedora, etc...
 
@@ -60,7 +62,7 @@ Open a Command Prompt or Windows Terminal window and **cd** to the location of W
 
 **E.G.** `WebTools-NG.exe X-Plex-Token=gfhjguhyt7466753wjhgdf`
 
-The default installaion folder is: `C:\Users\**Your User Name**\AppData\Local\Programs\webtools-ng`
+The default installation folder is: `C:\Users\**Your User Name**\AppData\Local\Programs\webtools-ng`
 
 **Note:** _The token shown above is bogus and will not work, you must use your own Plex token._
 
