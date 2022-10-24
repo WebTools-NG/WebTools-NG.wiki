@@ -50,6 +50,8 @@ You should use this method with caution, particularly if you add the commands to
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 
+**Note:** _Using this method removes the need to enter two passwords for 2FA logins._
+
 ***
 
 ### For Windows:
@@ -63,6 +65,8 @@ The default installaion folder is: `C:\Users\**Your User Name**\AppData\Local\Pr
 **Note:** _The token shown above is bogus and will not work, you must use your own Plex token._
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
+
+**Note:** _Using this method removes the need to enter two passwords for 2FA logins._
 
 ***
 
@@ -85,6 +89,8 @@ Alternatively, You may do the following on the Mac:
 5. Leave your Terminal window open while you use the application
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
+
+**Note:** _Using this method removes the need to enter two passwords for 2FA logins._
 
 ***
 
