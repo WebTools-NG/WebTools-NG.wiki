@@ -20,6 +20,7 @@ Artist Art url|X|N/A|N/A
 Artist Poster url|X|N/A|N/A
 Audience Rating|N/A|N/A|X
 Audio Track Artist|X|N/A|N/A
+| **Fields** | **Audio** | **Photo** | **Video** |
 Audio Track Album No|X|N/A|N/A
 Audio Track No|X|N/A|N/A
 Chapter Source|N/A|N/A|X
@@ -30,6 +31,7 @@ Created at TZOffset|N/A|X|N/A
 Directors|N/A|N/A|X
 Duration|X|N/A|X
 Genre|N/A|N/A|X
+| **Fields** | **Audio** | **Photo** | **Video** |
 Key|X|X|X
 Last Viewed at|X|N/A|X
 Media Aspect Ratio|N/A|X|X
@@ -40,6 +42,7 @@ Media Container|X|X|X
 Media Duration|X|N/A|X
 Media Height|N/A|X|X
 Media Id|X|X|X
+| **Fields** | **Audio** | **Photo** | **Video** |
 Media Video Codec|N/A|N/A|X
 Media Video FrameRate|N/A|N/A|X
 Media Video Profile|N/A|N/A|X
@@ -50,6 +53,7 @@ Part Container|X|X|X
 Part Duration|X|N/A|X
 Part File|X|X|X
 Part File Combined|X|X|X
+| **Fields** | **Audio** | **Photo** | **Video** |
 Part File Path|X|X|X
 Part Id|X|X|X
 Part Indexed|N/A|N/A|X
@@ -60,6 +64,7 @@ Part Video Profile|N/A|N/A|X
 Photo Album Name|N/A|X|N/A
 Photo Album Poster|N/A|X|N/A
 Photo Top Album Art|N/A|X|N/A
+| **Fields** | **Audio** | **Photo** | **Video** |
 Photo Top Album Name|N/A|X|N/A
 Photo Top Album Poster|N/A|X|N/A
 Poster url|N/A|X|X
@@ -70,6 +75,7 @@ Summary|X|X|X
 Tagline|N/A|N/A|X
 Title|X|X|X
 Updated|X|X|X
+| **Fields** | **Audio** | **Photo** | **Video** |
 View Count|X|N/A|X
 Writers|N/A|N/A|X
 Year|N/A|X|X
