@@ -2,9 +2,9 @@
 
 ### These are the playlist fields that the ExportTools module handles
 
-`?`........ means we are unsure if it's supported for the type of export  
+`?`........... means we are unsure if it's supported for the type of export  
 `N/A` ..... means it does not exist for the type of export  
-`X` ....... means you can export it for the type of export  
+`X` ......... means you can export it for the type of export  
 
 | Fields | Audio | Photo | Video |
 | :--- | :---: | :---: | :---: |
