@@ -52,7 +52,7 @@ You should use this method with caution, particularly if you add the commands to
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 
-**Note:** _Using this method removes the need to enter two passwords for 2FA logins._
+**Note:** _Using this method removes the need to enter a password & code for 2FA logins._
 
 ***
 
@@ -68,7 +68,7 @@ The default installation folder is: `C:\Users\**Your User Name**\AppData\Local\P
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 
-**Note:** _Using this method removes the need to enter two passwords for 2FA logins._
+**Note:** _Using this method removes the need to enter a password & code for 2FA logins._
 
 ***
 
@@ -92,7 +92,7 @@ Alternatively, You may do the following on the Mac:
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 
-**Note:** _Using this method removes the need to enter two passwords for 2FA logins._
+**Note:** _Using this method removes the need to enter a password & code for 2FA logins._
 
 ***
 
