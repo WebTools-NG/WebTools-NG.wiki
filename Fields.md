@@ -20,6 +20,7 @@ Artist|N/A|N/A|N/A|N/A|X|N/A|N/A
 Artist Art url|N/A|N/A|N/A|N/A|?|X|N/A
 Artist Poster url|N/A|N/A|N/A|N/A|?|X|N/A
 Audience Rating|X|X|X|?|?|?|?
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Audio Stream Album Gain|N/A|N/A|N/A|N/A|N/A|X|N/A
 Audio Stream Album Peak|N/A|N/A|N/A|N/A|N/A|X|N/A
 Audio Stream Album Range|N/A|N/A|N/A|N/A|N/A|X|N/A
@@ -30,6 +31,7 @@ Audio Stream Bitrate Mode|X|N/A|X|N/A|N/A|?|N/A
 Audio Stream Channels|X|N/A|X|N/A|N/A|X|N/A
 Audio Stream Codec|X|N/A|X|N/A|N/A|X|N/A
 Audio Stream Codec ID|X|N/A|X|N/A|N/A|?|N/A
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Audio Stream Default|X|N/A|X|N/A|N/A|X|N/A
 Audio Stream Display Title|?|N/A|X|N/A|N/A|X|N/A
 Audio Stream Duration|X|N/A|X|N/A|N/A|?|N/A
@@ -40,6 +42,7 @@ Audio Stream Index|X|N/A|X|N/A|N/A|?|N/A
 Audio Stream Language|X|N/A|X|N/A|N/A|X|N/A
 Audio Stream Language Code|X|N/A|X|N/A|N/A|X|N/A
 Audio Stream loudness|?|N/A|?|N/A|N/A|X|N/A
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Audio Stream LRA|?|N/A|?|N/A|N/A|X|N/A
 Audio Stream Peak|?|N/A|?|N/A|N/A|X|N/A
 Audio Stream Profile|X|N/A|X|N/A|N/A|X|N/A
@@ -50,6 +53,7 @@ Audio Stream Start Ramp|?|N/A|?|N/A|N/A|X|N/A
 Audio Stream Title|X|N/A|X|N/A|N/A|X|N/A
 Audio Track Album No|N/A|N/A|N/A|N/A|N/A|X|N/A
 Audio Track Artist|N/A|N/A|N/A|N/A|N/A|X|N/A
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Audio Track No|N/A|N/A|N/A|N/A|N/A|X|N/A
 Chapter Count|X|?|X|N/A|N/A|X|N/A
 Chapter Source|X|?|X|N/A|N/A|X|N/A
@@ -60,6 +64,7 @@ Country|X|?|?|X|?|?|?
 Created at Accuracy|N/A|N/A|N/A|N/A|N/A|N/A|X
 Created at TZOffset|N/A|N/A|N/A|N/A|N/A|N/A|X
 Deleted|?|X|X|?|?|?|X
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Directors|X|?|X|?|X|?|?
 Duration|X|X|X|?|?|X|?
 Edition Title|X|N/A|N/A|N/A|N/A|N/A|N/A
@@ -70,6 +75,7 @@ Extras-deleted|X|X|?|X|?|?|N/A
 Extras-featurette|X|X|?|X|?|?|N/A
 Extras-interview|X|X|?|X|?|?|N/A
 Extras-music video|?|?|?|X||?|N/A
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Extras-scene|X|X|?|X|?|?|N/A
 Extras-sceneOrSample|X|X|?|X|?|?|N/A
 Extras-short|X|X|?|X|?|?|N/A
@@ -80,6 +86,7 @@ IMDB Link|X|X|X|N/A|?|?|N/A
 Intro Start|N/A|N/A|X|N/A|N/A|N/A|N/A
 Intro Stop|N/A|N/A|X|N/A|N/A|N/A|N/A
 Key|X|X|X|X|X|X|X
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Last Viewed at|X|X|X|X|X|X|?
 Labels|X|X|?|?|X|?|?
 Location|N/A|X|?|X|?|?|?
@@ -90,6 +97,7 @@ Media Aspect Ratio|X|N/A|X|N/A|N/A|?|X
 Media Audio Channels|X|N/A|X|N/A|N/A|X|N/A
 Media Audio Codec|X|N/A|X|N/A|N/A|X|N/A
 Media Bitrate|X|N/A|X|N/A|N/A|X|?
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Media Container|X|N/A|X|N/A|N/A|X|X
 Media Exposure|N/A|N/A|N/A|N/A|N/A|N/A|X
 Media Duration|X|N/A|X|N/A|N/A|X|?
@@ -100,6 +108,7 @@ Media Make|N/A|N/A|N/A|N/A|N/A|N/A|X
 Media Model|N/A|N/A|N/A|N/A|N/A|N/A|X
 Media Title|X|N/A|X|N/A|N/A|?|N/A
 Media Video Codec|X|N/A|X|N/A|N/A|?|N/A
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Media Video FrameRate|X|N/A|X|N/A|N/A|?|N/A
 Media Video Profile|X|N/A|X|N/A|N/A|?|N/A
 Media Video Resolution|X|N/A|X|N/A|N/A|?|N/A
@@ -110,6 +119,7 @@ Mood|N/A|N/A|N/A|X|X|X|?
 Optimized versions|X|X|N/A|N/A|N/A|N/A|N/A
 Original Title|X|X|X|X|N/A|X|?
 Part Accessible|X|N/A|X|N/A|N/A|X|X
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Part Container|X|N/A|X|N/A|N/A|X|X
 Part Duration|X|X|X|N/A|N/A|X|?
 Part Deep Analysis Version|X|N/A|X|N/A|N/A|X|?
@@ -120,6 +130,7 @@ Part File Path|X|N/A|X|N/A|N/A|X|X
 Part has Thumbnail|X|N/A|X|N/A|N/A|X|?
 Part Id|X|N/A|X|N/A|N/A|X|X
 Part Indexed|X|N/A|X|N/A|N/A|?|?
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Part Optimized for Streaming|X|N/A|X|N/A|N/A|X|?
 Part Orientation|N/A|N/A|?|N/A|N/A|?|X
 Part Required Bandwidths|X|N/A|X|N/A|N/A|X|?
@@ -131,6 +142,7 @@ Photo Album Poster|N/A|N/A|N/A|N/A|N/A|N/A|X
 Photo Top Album Art|N/A|N/A|N/A|N/A|N/A|N/A|X
 Photo Top Album Name|N/A|N/A|N/A|N/A|N/A|N/A|X
 Photo Top Album Poster|N/A|N/A|N/A|N/A|N/A|N/A|X
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 PMS Media Path|X|X|N/A|N/A|N/A|X|N/A
 PMS Metadata Path|X|X|X|X|X|N/A|N/A
 Poster url|X|X|X|X|X|X|X
@@ -141,6 +153,7 @@ Season|N/A|?|X|N/A|N/A|N/A|N/A
 Series Title|N/A|?|X|N/A|N/A|N/A|N/A
 Show Prefs Episode sorting|N/A|N/A|X|N/A|N/A|N/A|N/A
 Show Prefs Keep|N/A|N/A|X|N/A|N/A|N/A|N/A
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Show Prefs Delete episodes after playing|N/A|N/A|X|N/A|N/A|N/A|N/A
 Show Prefs Seasons|N/A|N/A|X|N/A|N/A|N/A|N/A
 Show Prefs Episode ordering|N/A|N/A|X|N/A|N/A|N/A|N/A
@@ -151,6 +164,7 @@ Similar|X|X|?|X|?|?|?
 Sort title|X|X|X|X|X|X|?
 Studio|X|X|?|N/A|X|?|N/A
 Style|?|?|?|X|X|?|?
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Subtitle Stream Codec|X|N/A|X|N/A|N/A|N/A|N/A
 Subtitle Stream Codec ID|X|N/A|X|N/A|N/A|N/A|N/A
 Subtitle Stream Default|X|N/A|X|N/A|N/A|N/A|N/A
@@ -161,6 +175,7 @@ Subtitle Stream Index|X|N/A|X|N/A|N/A|N/A|N/A
 Subtitle Stream Language|X|N/A|X|N/A|N/A|N/A|N/A
 Subtitle Stream Language Code|X|N/A|X|N/A|N/A|N/A|N/A
 Subtitle Stream Required Bandwidths|X|N/A|X|N/A|N/A|N/A|N/A
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Subtitle Stream Selected|X|N/A|X|N/A|N/A|N/A|N/A
 Subtitle Stream Title|X|N/A|X|N/A|N/A|N/A|N/A
 Summary|X|X|X|X|X|X|X
@@ -171,6 +186,7 @@ TMDB Link|X|X|X|N/A|N/A|N/A|N/A
 Track Counts|N/A|?|?|?|X|?|?
 TVDB ID|X|X|X|N/A|N/A|N/A|N/A
 Updated|X|X|X|X|X|X|X
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 User Rating|X|?|X|?|?|?|?
 Video Stream Anamorphic|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Bit Depth|X|N/A|X|N/A|N/A|N/A|N/A
@@ -181,6 +197,7 @@ Video Stream Codec|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Codec ID|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Color Primaries|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Color Range|X|N/A|X|N/A|N/A|N/A|N/A
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Video Stream Color Space|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Color Trc|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Default|X|N/A|X|N/A|N/A|N/A|N/A
@@ -191,6 +208,7 @@ Video Stream Has Scaling Matrix|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Height|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Index|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Language|X|N/A|X|N/A|N/A|N/A|N/A
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Video Stream Language Code|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Level|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Pixel Aspect Ratio|X|N/A|X|N/A|N/A|N/A|N/A
@@ -201,6 +219,7 @@ Video Stream Required Bandwidths|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Scan Type|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Stream Identifier|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Title|X|N/A|X|N/A|N/A|N/A|N/A
+| **Fields** | **Movie** | **TV Episode** | **TV Show** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 Video Stream Width|X|N/A|X|N/A|N/A|N/A|N/A
 View Count|X|N/A|X|?|?|?|?
 Viewed Tracks|N/A|?|?|?|?|?|?
