@@ -2,11 +2,9 @@
 
 ### These are the fields that the ExportTools module handles for Audio, Movies, Photo and TV
 
-When a field contains a `?`, it means we are unsure if it's supported for the type of export
-
-If a field is marked as `N/A` it means it does not exist for the type of export
-
-If a field is marked as `X` it means you can export it for the type of export
+`?` ........ means we are unsure if it's supported for the type of export  
+`N/A` ...... means it does not exist for the type of export  
+`X` ........ means you can export it for the type of export  
 
 | Fields | Movie | TV Episode | TV Show | Audio Album |Audio Artist | Audio Track | Photo |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
