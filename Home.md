@@ -29,4 +29,6 @@ WebTools-NG may be configured to use many different languages, thanks to the man
 
 ***
 
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissing-Output.png)
+
 [[Next|About]]
