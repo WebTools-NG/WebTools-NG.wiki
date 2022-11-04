@@ -35,9 +35,11 @@ _Right click on the image and select `Open Image in New Tab` for a better view o
 
 You may use this information to help correct any misnamed/ordered episodes in your PMS TV Show library and/or to Find Missing Episodes in your TV Show library.
 
-Under the Missing column, you may notice `Episode mismatch`. This will usually indicate missing episodes from your TV Show.
-
-You may also notice `Guid problem found, please refresh metadata, or sort order not avail at cloud provider`. This may indicate that 'Refresh Metadata' is required for the TV Show. It may also indicate that you may need to `Edit TV Show > Advanced > Episode Ordering` and change it from 'Library default' to any of the other options, 'The Movie Database (Aired), The TVDB (Aired), etc...'
+Under the Missing column, you may notice:
+   * `Episode mismatch`. This will usually indicate missing episodes from your TV Show.
+   * `Guid problem found, please refresh metadata, or sort order not avail at cloud provider`.
+      * This may indicate that 'Refresh Metadata' is required for the TV Show.
+      * It may also indicate that you may need to `Edit TV Show > Advanced > Episode Ordering` and change it from 'Library default' to any of the other options, 'The Movie Database (Aired), The TVDB (Aired), etc...'
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/Seasons.png)
    * Some of you may have been wondering what the numbers mean in the column shown above.
