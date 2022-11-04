@@ -36,8 +36,8 @@ _Right click on the image and select `Open Image in New Tab` for a better view o
 You may use this information to help correct any misnamed/ordered episodes in your PMS TV Show library and/or to Find Missing Episodes in your TV Show library.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/Seasons.png)
-   * some of you may have been wondering what the numbers mean in some of the columns shown above.
-   * The first number after the parenthesis indicates the number of the season and the following number after the colon indicates the number of episodes in that season. E.G. `{'1':40,` This shows Season 1 with 40 episodes. The comma separates each season and episode count.
+   * Some of you may have been wondering what the numbers mean in the column shown above.
+   * The first number after the parenthesis ( indicates the number of the season and the following number after the colon : indicates the number of episodes in that season. E.G. `{'1':40,` This shows Season 1 with 40 episodes. The comma , separates each season and episode count.
    * In the example shown above, there are 4 seasons, each season containing 40 episodes.
 
 ***
