@@ -27,7 +27,11 @@ After making the above selections, click on the Export Media button. The status 
 
 A .csv and/or .xlsx file will be output to the export folder you specified in Global Settings > [[Export Settings|ExportSettings]].
 
-The .csv and/or .xlsx file/s will contain a list of the TV Shows in your library along with various information held by your Plex Media Server and information held at the TMDB and/or TVDB for each of the series you have in your library. 
+The .csv and/or .xlsx file/s will contain a list of the TV Shows in your library along with various information held by your Plex Media Server and information held at the TMDB and/or TVDB for each of the series you have in your library.
+
+Here is a sample of the output file:  
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissing-Output.png)  
+_Right click on the image and select `Open Image in New Tab` for a better view of the image._ 
 
 You may use this information to help correct any misnamed/ordered episodes in your PMS TV Show library and/or to Find Missing Episodes in your TV Show library.
 
