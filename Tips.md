@@ -37,6 +37,18 @@ alt="WebTools-NG Edit Custom Levels" width="400" height="275" border="10" /></a>
    * Open the .csv and/or .xlsx files in Microsoft Excel or Libre Office Calc, etc. and view the contents of the file. You may then more easily choose which levels you actually need and create a Custom Level based on your needs.
 
 ***
+### Find Missing Episodes output sample
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissing-Output-03.png)  
+_Right click on the image and select `Open Image in New Tab` for a better view of the image._
+
+Under the Missing column, you may notice:
+   * `Episode mismatch`. This will usually indicate missing episodes from your TV Show.
+   * `Guid problem found, please refresh metadata, or sort order not avail at cloud provider`.
+      * This may indicate that 'Refresh Metadata' is required for the TV Show.
+      * It may also indicate that you may need to `Edit TV Show > Advanced > Episode Ordering` and change it from 'Library default' to any of the other options, 'The Movie Database (Aired), The TVDB (Aired), etc...'
+
+***
 
 ### What do the numbers mean?
 
