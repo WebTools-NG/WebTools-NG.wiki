@@ -39,7 +39,7 @@ alt="WebTools-NG Edit Custom Levels" width="400" height="275" border="10" /></a>
 ***
 ### Find Missing Episodes output sample
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissing-Output-05.png)  
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissing-Output-06.png)  
 _Right click on the image and select `Open Image in New Tab` for a better view of the image._
 
 Under the Missing column, you may notice:
