@@ -30,10 +30,14 @@ A .csv and/or .xlsx file will be output to the export folder you specified in Gl
 The .csv and/or .xlsx file/s will contain a list of the TV Shows in your library along with various information held by your Plex Media Server and information held at the TMDB and/or TVDB for each of the series you have in your library.
 
 Here is a sample of the output file:  
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissing-Output.png)  
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissing-Output-02.png)  
 _Right click on the image and select `Open Image in New Tab` for a better view of the image._
 
 You may use this information to help correct any misnamed/ordered episodes in your PMS TV Show library and/or to Find Missing Episodes in your TV Show library.
+
+Under the Missing column, you may notice `Episode mismatch`. This will usually indicate missing episodes from the TV Show.
+
+You may also notice 'Guid problem found, please refresh metadata, or sort order not avail at cloud provider`. This may indicate that `Refresh Metadata` is required for the TV Show. It may also indicate that you may need to change `Edit TV Show > Advanced > Episode Ordering` for the TV Show from `Library default` to any of the other options, The Movie Database (Aired), The TVDB (Aired), etc...
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/Seasons.png)
    * Some of you may have been wondering what the numbers mean in the column shown above.
