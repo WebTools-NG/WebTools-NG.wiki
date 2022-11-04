@@ -37,7 +37,7 @@ You may use this information to help correct any misnamed/ordered episodes in yo
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/Seasons.png)
    * Some of you may have been wondering what the numbers mean in the column shown above.
-   * The first number after the parenthesis ( indicates the number of the season and the following number after the colon : indicates the number of episodes in that season. E.G. `{'1':40,` This shows Season 1 with 40 episodes. The comma , separates each season and episode count.
+   * The first number after the curly bracket { indicates the number of the season and the following number after the colon : indicates the number of episodes in that season. E.G. `{'1':40,` This shows Season 1 with 40 episodes. The comma , separates each season and episode count.
    * In the example shown above, there are 4 seasons, each season containing 40 episodes.
 
 ***
