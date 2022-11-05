@@ -33,7 +33,7 @@ Here is a sample of the output file:
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissing-Output-06.png)  
 _Right click on the image and select `Open Image in New Tab` for a better view of the image._
 
-You may use this information to help correct any misnamed/ordered episodes in your PMS TV Show library and/or to Find Missing Episodes in your TV Show library.
+You may use this information to help correct any misnamed/disordered episodes in your PMS TV Show library and/or to Find Missing Episodes in your TV Show library.
 
 Under the Missing column, you may notice:
    * `OK`. This means that your episode count matches the online databases, so no missing episodes.
