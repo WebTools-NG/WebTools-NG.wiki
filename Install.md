@@ -38,6 +38,18 @@ The process will be similar on other distributions of Linux, such as Mint, Debia
 
 ***
 
+### Login with your Plex credentials
+
+When you first open WebTools-NG, you will be greeted by the login dialogue:
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Login.png)
+
+Enter your Plex Username, Plex Password and if you have enabled 2FA for Plex, enter your 2FA verification code, then click on `Sign In`. You will then be taken to the WebTools-NG Home page.
+
+**Note:** _Your password and/or 2FA code will NOT be saved, you will need to enter them each time you log in._
+
+***
+
 ### Running the program from the commandline/terminal
 
 After installing WebTools-NG on your PC/Laptop, you may use the following method to open and log into your Plex account automatically.
