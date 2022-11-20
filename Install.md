@@ -44,7 +44,7 @@ When you first open WebTools-NG, you will be greeted by the login dialogue:
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Login-a.png)
 
-Enter your Plex Username, Plex Password and if you have enabled 2FA for Plex, enter your 2FA verification code, then click on `Sign In`. You will then be taken to the WebTools-NG Home page.
+Enter your Plex Username, Plex Password and if you have enabled 2FA for Plex, enter your 2FA verification code, then click on `Sign In`. You will then be taken to the WebTools-NG Welcome page.
 
 **Note:** _Your password and/or 2FA code will NOT be saved, you will need to enter them each time you log in._
 
