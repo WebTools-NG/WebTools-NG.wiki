@@ -10,7 +10,7 @@
    * This option allows you to select Full, Long, Medium or Short Date styles.
 * **Time Style**
    * This option allows you to select Full, Long, Medium or Short Time styles.
-* **Delimiter for multiple info in same field**
+* **Delimiter for multiple data in the same field**
    * This option allows you to set the separator used when a single field contains multiple pieces of information.
 * **Qualifier to use with a text based field for CSV (Use space for none)**
    * You may use any characters to qualify the text. A quote or double quote is recommended.
