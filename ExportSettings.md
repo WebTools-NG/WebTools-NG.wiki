@@ -14,7 +14,7 @@
    * This option allows you to set the separator used when the field contains multiple pieces of information.
 * **Qualifier to use with a text based field for CSV (Use space for none)**
    * You may use any characters to qualify the text. A quote or double quote is recommended.
-* **What to use if a field can't be found**
+* **What to use if a field cannot be found**
    * This option allows you to set the character/s you wish to use when a field is blank, or cannot be found.
 * **Delimiter between columns in CSV file (Use 9 for TAB)**
    * This option allows you to set the column separator so that Excel/Open Office etc. is able to distinguish the columns within the .csv file. It is recommended that you use the pipe character `|` as the separator.
