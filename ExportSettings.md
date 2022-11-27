@@ -23,7 +23,7 @@
 * **Replace NewLine character with**
    * This option allows you to set the word or characters used to replace the hidden NewLine (Line Feed/Line End) characters within the .csv file. `<Newline>` is the recommended default.
 * **Return**
-   * Click on the `Return to main Settings` button to return you to the Global Settings page.
+   * Click on the `Return` button to return you to the Global Settings page.
 
 ***
 
