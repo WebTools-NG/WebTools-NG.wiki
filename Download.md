@@ -4,10 +4,8 @@ The Download module allows you to download the original video files directly fro
 
 You may stop/resume a download at any time, if needed. Simply re-select an item for download and WebTools-NG will resume where it left off.
 
-**Note:** _In order to use this module, the server's owner MUST grant you Download rights and you need to have an active [Plex Pass](https://www.plex.tv/en-au/plex-pass/)._
-
-**Note:** _Server owners may impose a bandwidth limit in `Plex Settings > Remote Access > Internet upload speed`, but be aware that this may also effect the server owner's ability to stream media remotely._
-
+**Note:** _In order to use this module, the server's owner MUST grant you Download rights and you need to have an active [Plex Pass](https://www.plex.tv/en-au/plex-pass/)._  
+**Note:** _Server owners may impose a bandwidth limit in `Plex Settings > Remote Access > Internet upload speed`, but be aware that this may also effect the server owner's ability to stream media remotely._  
 **Note:** _We recommend that you discus the subject of bandwidth with the server owner/s before setting the `Maximum bandwidth to use` on the [[Download Settings|DownloadSettings]] page. If you are unable to discus the matter, then please set the `Maximum bandwidth to use` to the bare minimum setting, thanks._
 
 ***
