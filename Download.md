@@ -63,6 +63,8 @@ Return to the Download module page, where you may continue to select items to do
 Click on this button to commence downloading of the item/s in your download queue
 * **Status:**  
 This will display the overall progress of your downloads
+* **Double Arrow Icons**  
+Clicking on a Double Arrow icon (two triangles, up and down, top of each column) will sort the column in ascending or descending mode
 
 ***
 
