@@ -11,6 +11,8 @@
 * [[Help Menu|Help Menu]]
 
 ### Tool Modules
+* [[Download|Download]]
+    * [[Download Settings|DownloadSettings]]
 * [[ExportTools|Export]]
     * [[ExportTools Settings|ExportToolsSettings]]
     * [[Custom Levels|CustomLevels]]
