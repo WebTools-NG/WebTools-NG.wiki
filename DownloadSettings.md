@@ -9,7 +9,7 @@ You may click on the Settings button in the top right corner of the Download mod
 * **Maximum bandwidth to use**  
 This will set the maximum bandwidth for any of your downloads.
 * **Maximum errors allowed**  
-This sets the maximum number of download errors before a warning message is displayed in WebTools-NG
+This sets the maximum number of download errors before a warning message is displayed in WebTools-NG.
 * **Timeout when downloading**  
 This sets the amount of time WebTools-NG will wait for a server response, before giving up and/or retrying to download.
 
