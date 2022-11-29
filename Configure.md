@@ -26,6 +26,8 @@ You may expand or collapse the sidebar menu by clicking on the double arrow icon
 
 The Download module has a number of settings for you to set. Please discuss the subject of bandwidth with the server owners that share with you, before setting a bandwidth limit. If you are unable to discuss the matter, then please be respectful and set the bandwidth limit to the bare minimum, thanks.
 
+Visit the [[Download|Download]] page for more details.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools module
 
 The ExportTools module has a number of important settings that you should select. Click on the Settings icon <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="20" height="20" /> in the top right corner of the page.
