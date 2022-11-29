@@ -31,7 +31,7 @@ Select the library you wish to download from in the drop down menu
   
 Click on any item in the Media list to select an item. A dialogue will appear that will allow you to select that item and it's subtitle/s for download. The item/s will be added to the queue as soon as you click on the checkbox.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/MediaSelect-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/MediaSelect-02.png)
 
 Close the dialogue to return to the Media list.
 
