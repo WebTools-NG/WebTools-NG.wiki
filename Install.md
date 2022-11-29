@@ -40,13 +40,28 @@ The process will be similar on other distributions of Linux, such as Mint, Debia
 
 ### Login with your Plex credentials
 
+### Users tab
+
 When you first open WebTools-NG, you will be greeted by the login dialogue:
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Login-a.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Login01.png)
 
 Enter your Plex Username, Plex Password and if you have enabled 2FA for Plex, enter your 2FA verification code, then click on `Sign In`. You will then be taken to the WebTools-NG Welcome page.
 
-**Note:** _If you enable `Remember Username` then your username will be saved. Your password and/or 2FA code will NOT be saved._
+**Note:** _Your password and/or 2FA code will NOT be saved, you will need to enter them each time you log in._
+
+### Token tab 
+
+This is an alternative login method. Use this method instead of the traditional login method found on the Users tab.
+
+Click on the Token tab (top left corner of the login dialogue):
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/LoginWithToken01.png)
+
+Enter your Plex Token and then click on `Sign In`. You will then be taken to the WebTools-NG Welcome page.
+
+**Note:** _Entering your Plex Token overrides the need to enter a password and a code to authenticate a 2FA login._
+
 
 ***
 
