@@ -1,0 +1,50 @@
+# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Download.png" width="48" height="48" /> Download module
+
+The Download module allows you to download the original video files directly from any Plex Media Server that is shared with you, without needing to transcode the file at all. You are also able to download any corresponding subtitles. You may then add these files to your own Plex Media Server for playback on any of your own devices.
+
+You may stop/resume a download at any time, if needed. Simply re-select an item for download and WebTools-NG will resume where it left off.
+
+**Note:** _In order to use this module, the server's owner MUST grant you Download rights and you need to have an active [Plex Pass](https://www.plex.tv/en-au/plex-pass/)._
+
+**Note:** _Server owners may impose a bandwidth limit in `Plex Settings > Remote Access > Internet upload speed`, but be aware that this may also effect your ability to stream media remotely._
+
+**Note:** _We recommend that you discus the subject of bandwidth with the server owner/s before setting the 
+
+***
+
+Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect.png)
+
+***
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/Download-01.png)
+
+***
+
+* **Select server**  
+Select a server to download from in the drop down menu
+* **Select Media Library**  
+Select the library you wish to download from in the drop down menu
+
+**Note:** _The progress bar, shown under the `Select server` and `Select Media Library` drop down menus, will display the progress of reading the Server, Library and Media lists. The progress bar will be displayed in yellow and show the overall progress while WebTools-NG is reading the lists. The Media list will not be fully populated until the progress bar turns completely green (as shown above)._ 
+  
+Click on any item in the Media list to select an item. A dialogue will appear that will allow you to select that item and it's subtitle/s for download. The item/s will be added to the queue as soon as you click on the checkbox.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/MediaSelect-01.png)
+
+Close the dialogue to return to the Media list.
+
+You may also click on `Title` at the top of the Media list Title column to show the filter dialogue.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/MediaFilter.png)
+
+In the filter dialogue drop down menu, you may select to `include` or `exclude` the text you enter into the dialogue.
+
+You may also add multiple filters by clicking on the `And` button. The media list will then display items according to your filter and search criteria.
+
+The `Clear` button will remove all filters.
+
+***
+
+[[Back|Help-Menu]] | [[Next|DownloadSettings]]
