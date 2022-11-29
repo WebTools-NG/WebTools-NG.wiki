@@ -6,7 +6,7 @@ You may stop/resume a download at any time, if needed. Simply re-select an item 
 
 **Note:** _In order to use this module, the server's owner MUST grant you Download rights and you need to have an active [Plex Pass](https://www.plex.tv/en-au/plex-pass/)._
 
-**Note:** _Server owners may impose a bandwidth limit in `Plex Settings > Remote Access > Internet upload speed`, but be aware that this may also effect your ability to stream media remotely._
+**Note:** _Server owners may impose a bandwidth limit in `Plex Settings > Remote Access > Internet upload speed`, but be aware that this may also effect the server owner's ability to stream media remotely._
 
 **Note:** _We recommend that you discus the subject of bandwidth with the server owner/s before setting the 
 
