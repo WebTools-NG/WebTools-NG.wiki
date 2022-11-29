@@ -26,14 +26,20 @@ Before you proceed, make sure you have selected a server to work with. Most oper
 Select a server to download from in the drop down menu
 * **Select Media Library**  
 Select the library you wish to download from in the drop down menu
+* **Show Queue**  
+Click on the show Queue button to view your current download queue
 
 **Note:** _The progress bar, shown under the `Select server` and `Select Media Library` drop down menus, will display the progress of reading the Server, Library and Media lists. The progress bar will be displayed in yellow and show the overall progress while WebTools-NG is reading the lists. The Media list will not be fully populated until the progress bar turns completely green (as shown above)._ 
+
+***
   
 Click on any item in the Media list to select an item. A dialogue will appear that will allow you to select that item and it's subtitle/s for download. The item/s will be added to the queue as soon as you click on the checkbox.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/MediaSelect-02.png)
 
 Close the dialogue to return to the Media list.
+
+***
 
 You may also click on `Title` at the top of the Media list Title column to show the filter dialogue.
 
@@ -44,6 +50,14 @@ In the filter dialogue drop down menu, you may select to `include` or `exclude` 
 You may also add multiple filters by clicking on the `And` button. The media list will then display items according to your filter and search criteria.
 
 The `Clear` button will remove all filters.
+
+***
+
+Click on the Show Queue button to view your list of download items.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/ShowQueue.png)
+
+You may return to the Download module page, by clicking on the `Back to download` button, where you may continue to select items to download or you may click on the `Start Queue` button to start downloading the items you have selected.
 
 ***
 
