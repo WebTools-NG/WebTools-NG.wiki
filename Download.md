@@ -57,7 +57,12 @@ Click on the Show Queue button to view your list of download items.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/ShowQueue.png)
 
-You may return to the Download module page, by clicking on the `Back to download` button, where you may continue to select items to download or you may click on the `Start Queue` button to start downloading the items you have selected.
+* **Back to download**  
+Return to the Download module page, where you may continue to select items to download
+* **Start Queue**  
+Click on this button to commence downloading of the item/s in your download queue
+* **Status:**  
+This will display the overall progress of your downloads
 
 ***
 
