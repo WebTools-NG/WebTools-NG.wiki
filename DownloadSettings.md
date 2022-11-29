@@ -11,7 +11,7 @@ This will set the maximum bandwidth (speed) for any of your downloads.
 * **Maximum errors allowed**  
 This sets the maximum number of download errors before a warning message is displayed in WebTools-NG
 * **Timeout when downloading**  
-This sets the amount of time WebTools-NG will wait for a server response, before giving up on the download.
+This sets the amount of time WebTools-NG will wait for a server response, before giving up and retrying to download.
 
 **Note:** _Please be respectful and do NOT hog your friends bandwidth. Try to set the bandwidth to the bare minimum._  
 **Note:** _You may resume a failed download at a later time, simply reselect and re-add the item to the download queue and WebTools-NG will resume where it left off._
