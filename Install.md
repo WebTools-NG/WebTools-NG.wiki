@@ -40,7 +40,7 @@ The process will be similar on other distributions of Linux, such as Mint, Debia
 
 ### Login with your Plex credentials
 
-### Users tab
+### User tab
 
 When you first open WebTools-NG, you will be greeted by the login dialogue:
 
