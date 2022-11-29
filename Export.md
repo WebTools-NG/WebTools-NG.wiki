@@ -56,4 +56,4 @@ _If you select the `Sub Type` to be Playlists, then you are not able to select a
 
 ***
 
-[[Back|Help-Menu]] | [[Next|ExportToolsSettings]]
+[[Back|DownloadSettings]] | [[Next|ExportToolsSettings]]
