@@ -2,7 +2,7 @@
 
 The Download module allows you to download the original video files directly from any Plex Media Server that is shared with you, without needing to transcode the file at all. You are also able to download any corresponding subtitles or other local assets. You may then add these files to your own Plex Media Server for playback on any of your own devices.
 
-You may stop/resume a download at any time, if needed. Simply re-select an item for download and WebTools-NG will resume where it left off.
+You may stop/resume a download at any time, if needed. Simply click on Show Queue > Start Queue and WebTools-NG will resume where it left off.
 
 **Note:** _In order to use this module, the server's owner MUST grant you Download rights and you need to have an active [Plex Pass](https://www.plex.tv/en-au/plex-pass/)._
 
