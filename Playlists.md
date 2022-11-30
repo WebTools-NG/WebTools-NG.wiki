@@ -3,7 +3,7 @@
 ### These are the playlist fields that the ExportTools module handles
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableUnknown.png)
-...... means we are unsure if it's supported for the type of export  
+ ..... means we are unsure if it's supported for the type of export  
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
  ..... means it does not exist for the type of export  
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
