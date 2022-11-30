@@ -190,7 +190,7 @@ Video Stream Anamorphic|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Bit Depth|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Bitrate|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Cabac|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Chroma Location|X|N/A|X|N/A|N/A|N/A|N/A
+Video Stream Chroma Location|X|X|N/A|N/A|N/A|N/A|N/A
 Video Stream Chroma Sub Sampling|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Codec|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Codec ID|X|N/A|X|N/A|N/A|N/A|N/A
@@ -200,6 +200,14 @@ Video Stream Color Range|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Color Space|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Color Trc|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Default|X|N/A|X|N/A|N/A|N/A|N/A
+Video Stream DOVI BL compatible ID|X|X|N/A|N/A|N/A|N/A|N/A
+Video Stream DOVI BL Present|X|X|N/A|N/A|N/A|N/A|N/A
+Video Stream DOVI EL Present|X|X|N/A|N/A|N/A|N/A|N/A
+Video Stream DOVI Level|X|X|N/A|N/A|N/A|N/A|N/A
+Video Stream DOVI Present|X|X|N/A|N/A|N/A|N/A|N/A
+Video Stream DOVI Profile|X|X|N/A|N/A|N/A|N/A|N/A
+Video Stream DOVI RPU Present|X|X|N/A|N/A|N/A|N/A|N/A
+Video Stream DOVI Version|X|X|N/A|N/A|N/A|N/A|N/A
 Video Stream Duration|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Frame Rate|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Frame Rate Mode|X|N/A|X|N/A|N/A|N/A|N/A
