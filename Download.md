@@ -26,6 +26,8 @@ Before you proceed, make sure you have selected a server to work with. Most oper
 Select a server to download from in the drop down menu
 * **Select Media Library**  
 Select the library you wish to download from in the drop down menu
+* **Double Arrow Icons**  
+Clicking on a Double Arrow icon (two triangles, up and down at the top of each column) will sort the list by that column in ascending or descending order
 * **Show Queue**  
 Click on the show Queue button to view your current download queue
 
@@ -66,7 +68,9 @@ Clicking on a Double Arrow icon (two triangles, up and down at the top of each c
 * **Up and Down Arrow buttons**  
 You may click on these buttons to re-order your download queue
 * **Garbage Can button**  
-Click on this button to remove the item from the queue 
+Click on this button to remove the item from the queue
+* **i button**  
+Click on this button to display some information about the item in question 
 * **Status: box**  
 This will display the overall progress of your downloads
 
