@@ -2,80 +2,83 @@
 
 ### These are the playlist fields that the ExportTools module handles
 
-`?`........... means we are unsure if it's supported for the type of export  
-`N/A` ..... means it does not exist for the type of export  
-`X` ......... means you can export it for the type of export  
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableUnknown.png)
+...... means we are unsure if it's supported for the type of export  
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+ ..... means it does not exist for the type of export  
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+ ..... means you can export it for the type of export  
 
 | Fields | Audio | Photo | Video |
 | :--- | :---: | :---: | :---: |
-Added|X|X|X
-Album Artist Poster url|X|N/A|N/A
-Album Title|X|N/A|N/A
-Album Poster url|X|N/A|N/A
-Album Year|X|N/A|N/A
-Art url|X|X|X
-Artist Art url|X|N/A|N/A
-Artist Poster url|X|N/A|N/A
-Audience Rating|N/A|N/A|X
-Audio Track Artist|X|N/A|N/A
+Added|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Album Artist Poster url|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Album Title|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Album Poster url|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Album Year|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Art url|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Artist Art url|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Artist Poster url|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Audience Rating|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Audio Track Artist|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
 | **Fields** | **Audio** | **Photo** | **Video** |
-Audio Track Album No|X|N/A|N/A
-Audio Track No|X|N/A|N/A
-Chapter Source|N/A|N/A|X
-Content Rating|N/A|N/A|X
-Country|N/A|N/A|X
-Created at Accuracy|N/A|X|N/A
-Created at TZOffset|N/A|X|N/A
-Directors|N/A|N/A|X
-Duration|X|N/A|X
-Genre|N/A|N/A|X
+Audio Track Album No|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Audio Track No|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Chapter Source|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Content Rating|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Country|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Created at Accuracy|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Created at TZOffset|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Directors|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Duration|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Genre|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
 | **Fields** | **Audio** | **Photo** | **Video** |
-Key|X|X|X
-Last Viewed at|X|N/A|X
-Media Aspect Ratio|N/A|X|X
-Media Audio Channels|X|N/A|X
-Media Audio Codec|X|N/A|X
-Media Bitrate|X|N/A|X
-Media Container|X|X|X
-Media Duration|X|N/A|X
-Media Height|N/A|X|X
-Media Id|X|X|X
+Key|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Last Viewed at|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Media Aspect Ratio|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Media Audio Channels|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Media Audio Codec|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Media Bitrate|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Media Container|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Media Duration|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Media Height|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Media Id|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
 | **Fields** | **Audio** | **Photo** | **Video** |
-Media Video Codec|N/A|N/A|X
-Media Video FrameRate|N/A|N/A|X
-Media Video Profile|N/A|N/A|X
-Media Video Resolution|N/A|N/A|X
-Media Width|N/A|X|N/A
-Original Title|N/A|N/A|X
-Part Container|X|X|X
-Part Duration|X|N/A|X
-Part File|X|X|X
-Part File Combined|X|X|X
+Media Video Codec|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Media Video FrameRate|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Media Video Profile|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Media Video Resolution|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Media Width|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Original Title|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Part Container|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Part Duration|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Part File|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Part File Combined|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
 | **Fields** | **Audio** | **Photo** | **Video** |
-Part File Path|X|X|X
-Part Id|X|X|X
-Part Indexed|N/A|N/A|X
-Part Orientation|N/A|X|N/A
-Part Size|X|X|X
-Part Size as Bytes|X|X|X
-Part Video Profile|N/A|N/A|X
-Photo Album Name|N/A|X|N/A
-Photo Album Poster|N/A|X|N/A
-Photo Top Album Art|N/A|X|N/A
+Part File Path|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Part Id|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Part Indexed|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Part Orientation|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Part Size|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Part Size as Bytes|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Part Video Profile|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Photo Album Name|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Photo Album Poster|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Photo Top Album Art|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
 | **Fields** | **Audio** | **Photo** | **Video** |
-Photo Top Album Name|N/A|X|N/A
-Photo Top Album Poster|N/A|X|N/A
-Poster url|N/A|X|X
-Release Date|N/A|X|X
-Roles|N/A|N/A|X
-Studio|N/A|N/A|X
-Summary|X|X|X
-Tagline|N/A|N/A|X
-Title|X|X|X
-Updated|X|X|X
+Photo Top Album Name|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Photo Top Album Poster|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
+Poster url|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Release Date|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Roles|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Studio|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Summary|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Tagline|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Title|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Updated|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
 | **Fields** | **Audio** | **Photo** | **Video** |
-View Count|X|N/A|X
-Writers|N/A|N/A|X
-Year|N/A|X|X
+View Count|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Writers|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
+Year|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
 
 [Back](CustomLevels)
