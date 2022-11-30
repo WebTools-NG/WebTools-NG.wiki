@@ -3,11 +3,11 @@
 ### These are the fields that the ExportTools module handles for Audio, Movies, Photo and TV
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableUnknown.png)
- ........... means we are unsure if it's supported for the type of export  
+ ..... means we are unsure if it's supported for the type of export  
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png)
- ........... means it does not exist for the type of export  
+ ..... means it does not exist for the type of export  
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png)
- ........... means you can export it for the type of export  
+ ..... means you can export it for the type of export  
 
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
