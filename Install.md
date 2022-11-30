@@ -60,6 +60,8 @@ Click on the Token tab (top left corner of the login dialogue):
 
 Enter your Plex Token and then click on `Sign In`. You will then be taken to the WebTools-NG Welcome page.
 
+To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
+
 **Note:** _Entering your Plex Token overrides the need to enter a password and a code to authenticate a 2FA login._
 
 
