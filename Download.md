@@ -61,10 +61,15 @@ Click on the Show Queue button to view your list of download items.
 Return to the Download module page, where you may continue to select items to download
 * **Start Queue**  
 Click on this button to commence downloading of the item/s in your download queue
-* **Status:**  
-This will display the overall progress of your downloads
 * **Double Arrow Icons**  
-Clicking on a Double Arrow icon (two triangles, up and down, top of each column) will sort the column in ascending or descending mode
+Clicking on a Double Arrow icon (two triangles, up and down at the top of each column) will sort the list by that column in ascending or descending order
+* **Up and Down Arrow buttons**  
+You may click on these buttons to re-order your download queue
+* **Garbage Can button**  
+Click on this button to remove the item from the queue 
+* **Status: box**  
+This will display the overall progress of your downloads
+
 
 ***
 
