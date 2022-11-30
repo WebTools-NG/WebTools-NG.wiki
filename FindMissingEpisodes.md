@@ -14,6 +14,8 @@ Before you proceed, make sure you have selected a server to work with. Most oper
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect.png)
 
+**Note:** _Some modules may not work as expected when selecting a server other than your own._
+
 ***
 
 In order to use the Find Missing Episodes function, you need to make the selections shown below:  
