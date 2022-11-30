@@ -18,7 +18,7 @@ Before you proceed, make sure you have selected a server to work with. Most oper
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/Download-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/Download-02.png)
 
 ***
 
