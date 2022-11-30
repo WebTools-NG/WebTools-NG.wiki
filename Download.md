@@ -26,7 +26,7 @@ Before you proceed, make sure you have selected a server to work with. Most oper
 Select a server to download from in the drop down menu
 * **Select Media Library**  
 Select the library you wish to download from in the drop down menu
-* **Up/Down Triangle Icons**  
+* **Up/Down Triangle buttons**  
 Clicking on a triangle, up or down, at the top of each column, will sort the list by that column in ascending or descending order
 * **Show Queue**  
 Click on the show Queue button to view your current download queue
@@ -63,7 +63,7 @@ Click on the Show Queue button to view your list of download items.
 Return to the Download module page, where you may continue to select items to download
 * **Start Queue**  
 Click on this button to commence downloading of the item/s in your download queue
-* **Up/Down Triangle Icons**  
+* **Up/Down Triangle buttons**  
 Clicking on a triangle, up or down, at the top of each column, will sort the list by that column in ascending or descending order
 * **Up and Down Arrow buttons**  
 You may click on these buttons to re-order your download queue
