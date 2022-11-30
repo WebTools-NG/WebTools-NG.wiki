@@ -190,6 +190,7 @@ Video Stream Anamorphic|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Bit Depth|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Bitrate|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Cabac|X|N/A|X|N/A|N/A|N/A|N/A
+Video Stream Chroma Location|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Chroma Sub Sampling|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Codec|X|N/A|X|N/A|N/A|N/A|N/A
 Video Stream Codec ID|X|N/A|X|N/A|N/A|N/A|N/A
