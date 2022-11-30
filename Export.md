@@ -18,6 +18,8 @@ Before you proceed, make sure you have selected a server to work with. Most oper
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect.png)
 
+**Note:** _Some modules may not work as expected when selecting a server other than your own._
+
 ***
 
 To use the ExportTools module, make a selection from the `Select Export Type` drop down menu, select the type of library or playlist you wish to export. Then, from the `Select Sub Type` drop down menu, select the library sub type to use.
