@@ -3,235 +3,235 @@
 ### These are the fields that the ExportTools module handles for Audio, Movies, Photo and TV
 
 `?` ........... means we are unsure if it's supported for the type of export  
-`N/A` ...... means it does not exist for the type of export  
-`X` .......... means you can export it for the type of export  
+`X` ...... means it does not exist for the type of export  
+`O` .......... means you can export it for the type of export  
 
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 Added|X|X|X|X|X|X|X
-Album Artist Poster url|N/A|N/A|N/A|N/A|X|N/A|N/A
-Album Poster url|N/A|N/A|N/A|N/A|X|X|N/A
-Album Title|N/A|N/A|N/A|N/A|N/A|X|N/A
-Album Year|N/A|N/A|N/A|N/A|X|X|N/A
-Art url|X|X|X|N/A|X|X|X
-Artist|N/A|N/A|N/A|N/A|X|N/A|N/A
-Artist Art url|N/A|N/A|N/A|N/A|?|X|N/A
-Artist Poster url|N/A|N/A|N/A|N/A|?|X|N/A
-Audience Rating|X|X|X|?|?|?|?
+Album Artist Poster url|X|X|X|X|X|X|X
+Album Poster url|X|X|X|X|X|X|X
+Album Title|X|X|X|X|X|X|X
+Album Year|X|X|X|X|X|X|X
+Art url|O|O|O|X|O|O|O
+Artist|X|X|X|X|O|X|X
+Artist Art url|X|X|X|X|?|O|X
+Artist Poster url|X|X|X|X|?|O|X
+Audience Rating|O|O|O|?|?|?|?
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Audio Stream Album Gain|N/A|N/A|N/A|N/A|N/A|X|N/A
-Audio Stream Album Peak|N/A|N/A|N/A|N/A|N/A|X|N/A
-Audio Stream Album Range|N/A|N/A|N/A|N/A|N/A|X|N/A
-Audio Stream Audio Channel Layout|X|N/A|X|N/A|N/A|X|N/A
-Audio Stream Bit Depth|X|N/A|X|N/A|N/A|X|N/A
-Audio Stream Bitrate|X|N/A|X|N/A|N/A|X|N/A
-Audio Stream Bitrate Mode|X|N/A|X|N/A|N/A|?|N/A
-Audio Stream Channels|X|N/A|X|N/A|N/A|X|N/A
-Audio Stream Codec|X|N/A|X|N/A|N/A|X|N/A
-Audio Stream Codec ID|X|N/A|X|N/A|N/A|?|N/A
+Audio Stream Album Gain|X|X|X|X|X|O|X
+Audio Stream Album Peak|X|X|X|X|X|O|X
+Audio Stream Album Range|X|X|X|X|X|O|X
+Audio Stream Audio Channel Layout|O|X|O|X|X|O|X
+Audio Stream Bit Depth|O|X|O|X|X|O|X
+Audio Stream Bitrate|O|X|O|X|X|O|X
+Audio Stream Bitrate Mode|O|X|O|X|X|?|X
+Audio Stream Channels|O|X|O|X|X|O|X
+Audio Stream Codec|O|X|O|X|X|O|X
+Audio Stream Codec ID|O|X|O|X|X|?|X
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Audio Stream Default|X|N/A|X|N/A|N/A|X|N/A
-Audio Stream Display Title|?|N/A|X|N/A|N/A|X|N/A
-Audio Stream Duration|X|N/A|X|N/A|N/A|?|N/A
-Audio Stream End Ramp|?|N/A|?|N/A|N/A|X|N/A
-Audio Stream Extended Display Title|?|N/A|X|N/A|N/A|X|N/A
-Audio Stream gain|?|N/A|?|N/A|N/A|X|N/A
-Audio Stream Index|X|N/A|X|N/A|N/A|?|N/A
-Audio Stream Language|X|N/A|X|N/A|N/A|X|N/A
-Audio Stream Language Code|X|N/A|X|N/A|N/A|X|N/A
-Audio Stream loudness|?|N/A|?|N/A|N/A|X|N/A
+Audio Stream Default|O|X|O|X|X|O|X
+Audio Stream Display Title|?|X|O|X|X|O|X
+Audio Stream Duration|O|X|O|X|X|?|X
+Audio Stream End Ramp|?|X|?|X|X|O|X
+Audio Stream Extended Display Title|?|X|O|X|X|O|X
+Audio Stream gain|?|X|?|X|X|O|X
+Audio Stream IndeO|O|X|O|X|X|?|X
+Audio Stream Language|O|X|O|X|X|O|X
+Audio Stream Language Code|O|X|O|X|X|O|X
+Audio Stream loudness|?|X|?|X|X|O|X
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Audio Stream LRA|?|N/A|?|N/A|N/A|X|N/A
-Audio Stream Peak|?|N/A|?|N/A|N/A|X|N/A
-Audio Stream Profile|X|N/A|X|N/A|N/A|X|N/A
-Audio Stream Required Bandwidths|X|N/A|X|N/A|N/A|X|N/A
-Audio Stream Sampling Rate|X|N/A|X|N/A|N/A|X|N/A
-Audio Stream Selected|X|N/A|X|N/A|N/A|X|N/A
-Audio Stream Start Ramp|?|N/A|?|N/A|N/A|X|N/A
-Audio Stream Title|X|N/A|X|N/A|N/A|X|N/A
-Audio Track Album No|N/A|N/A|N/A|N/A|N/A|X|N/A
-Audio Track Artist|N/A|N/A|N/A|N/A|N/A|X|N/A
+Audio Stream LRA|?|X|?|X|X|O|X
+Audio Stream Peak|?|X|?|X|X|O|X
+Audio Stream Profile|O|X|O|X|X|O|X
+Audio Stream Required Bandwidths|O|X|O|X|X|O|X
+Audio Stream Sampling Rate|O|X|O|X|X|O|X
+Audio Stream Selected|O|X|O|X|X|O|X
+Audio Stream Start Ramp|?|X|?|X|X|O|X
+Audio Stream Title|O|X|O|X|X|O|X
+Audio Track Album No|X|X|X|X|X|O|X
+Audio Track Artist|X|X|X|X|X|O|X
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Audio Track No|N/A|N/A|N/A|N/A|N/A|X|N/A
-Chapter Count|X|?|X|N/A|N/A|X|N/A
-Chapter Source|X|?|X|N/A|N/A|X|N/A
-Chapter Title|X|?|X|N/A|N/A|X|N/A
-Collections|X|X|?|X|X|?|?
-Content Rating|X|X|X|?|?|?|?
-Country|X|?|?|X|?|?|?
-Created at Accuracy|N/A|N/A|N/A|N/A|N/A|N/A|X
-Created at TZOffset|N/A|N/A|N/A|N/A|N/A|N/A|X
-Deleted|?|X|X|?|?|?|X
+Audio Track No|X|X|X|X|X|O|X
+Chapter Count|O|?|O|X|X|O|X
+Chapter Source|O|?|O|X|X|O|X
+Chapter Title|O|?|O|X|X|O|X
+Collections|O|O|?|O|O|?|?
+Content Rating|O|O|O|?|?|?|?
+Country|O|?|?|O|?|?|?
+Created at Accuracy|X|X|X|X|X|X|O
+Created at TZOffset|X|X|X|X|X|X|O
+Deleted|?|O|O|?|?|?|O
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Directors|X|?|X|?|X|?|?
-Duration|X|X|X|?|?|X|?
-Edition Title|X|N/A|N/A|N/A|N/A|N/A|N/A
-Episode|N/A|N/A|X|N/A|N/A|N/A|N/A
-Extras|X|X|X|X|?|?|N/A
-Extras-behindthescenes|X|X|?|X|?|?|N/A
-Extras-deleted|X|X|?|X|?|?|N/A
-Extras-featurette|X|X|?|X|?|?|N/A
-Extras-interview|X|X|?|X|?|?|N/A
-Extras-music video|?|?|?|X||?|N/A
+Directors|O|?|O|?|O|?|?
+Duration|O|O|O|?|?|O|?
+Edition Title|O|X|X|X|X|X|X
+Episode|X|X|O|X|X|X|X
+Extras|O|O|O|O|?|?|X
+Extras-behindthescenes|O|O|?|O|?|?|X
+Extras-deleted|O|O|?|O|?|?|X
+Extras-featurette|O|O|?|O|?|?|X
+Extras-interview|O|O|?|O|?|?|X
+Extras-music video|?|?|?|O||?|X
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Extras-scene|X|X|?|X|?|?|N/A
-Extras-sceneOrSample|X|X|?|X|?|?|N/A
-Extras-short|X|X|?|X|?|?|N/A
-Extras-trailer|X|X|?|X|?|?|N/A
-Genre|X|X|?|X|X|?|?
-IMDB ID|X|X|X|N/A|?|?|N/A
-IMDB Link|X|X|X|N/A|?|?|N/A
-Intro Start|N/A|N/A|X|N/A|N/A|N/A|N/A
-Intro Stop|N/A|N/A|X|N/A|N/A|N/A|N/A
-Key|X|X|X|X|X|X|X
+Extras-scene|O|O|?|O|?|?|X
+Extras-sceneOrSample|O|O|?|O|?|?|X
+Extras-short|O|O|?|O|?|?|X
+Extras-trailer|O|O|?|O|?|?|X
+Genre|O|O|?|O|O|?|?
+IMDB ID|O|O|O|X|?|?|X
+IMDB Link|O|O|O|X|?|?|X
+Intro Start|X|X|O|X|X|X|X
+Intro Stop|X|X|O|X|X|X|X
+Key|O|O|O|O|O|O|O
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Last Viewed at|X|X|X|X|X|X|?
-Labels|X|X|?|?|X|?|?
-Location|N/A|X|?|X|?|?|?
-Locked Fields|X|X|X|X|X|X|?
-Loudness Analysis Version|?|N/A|?|N/A|X|?|N/A
-Media Aperture|N/A|N/A|N/A|N/A|N/A|?|X
-Media Aspect Ratio|X|N/A|X|N/A|N/A|?|X
-Media Audio Channels|X|N/A|X|N/A|N/A|X|N/A
-Media Audio Codec|X|N/A|X|N/A|N/A|X|N/A
-Media Bitrate|X|N/A|X|N/A|N/A|X|?
+Last Viewed at|O|O|O|O|O|O|?
+Labels|O|O|?|?|O|?|?
+Location|X|O|?|O|?|?|?
+Locked Fields|O|O|O|O|O|O|?
+Loudness Analysis Version|?|X|?|X|O|?|X
+Media Aperture|X|X|X|X|X|?|O
+Media Aspect Ratio|O|X|O|X|X|?|O
+Media Audio Channels|O|X|O|X|X|O|X
+Media Audio Codec|O|X|O|X|X|O|X
+Media Bitrate|O|X|O|X|X|O|?
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Media Container|X|N/A|X|N/A|N/A|X|X
-Media Exposure|N/A|N/A|N/A|N/A|N/A|N/A|X
-Media Duration|X|N/A|X|N/A|N/A|X|?
-Media Height|X|N/A|X|N/A|N/A|?|X
-Media Id|X|N/A|X|N/A|N/A|X|X
-Media Iso|N/A|N/A|N/A|N/A|N/A|N/A|X
-Media Make|N/A|N/A|N/A|N/A|N/A|N/A|X
-Media Model|N/A|N/A|N/A|N/A|N/A|N/A|X
-Media Title|X|N/A|X|N/A|N/A|?|N/A
-Media Video Codec|X|N/A|X|N/A|N/A|?|N/A
+Media Container|O|X|O|X|X|O|O
+Media Exposure|X|X|X|X|X|X|O
+Media Duration|O|X|O|X|X|O|?
+Media Height|O|X|O|X|X|?|O
+Media Id|O|X|O|X|X|O|O
+Media Iso|X|X|X|X|X|X|O
+Media Make|X|X|X|X|X|X|O
+Media Model|X|X|X|X|X|X|O
+Media Title|O|X|O|X|X|?|X
+Media Video Codec|O|X|O|X|X|?|X
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Media Video FrameRate|X|N/A|X|N/A|N/A|?|N/A
-Media Video Profile|X|N/A|X|N/A|N/A|?|N/A
-Media Video Resolution|X|N/A|X|N/A|N/A|?|N/A
-Media Width|X|N/A|X|N/A|N/A|?|X
-MetaData Language|X|X|X|X|X|?|N/A
-MetaDB Link|X|X|?|N/A|N/A|?|N/A
-Mood|N/A|N/A|N/A|X|X|X|?
-Optimized versions|X|X|N/A|N/A|N/A|N/A|N/A
-Original Title|X|X|X|X|N/A|X|?
-Part Accessible|X|N/A|X|N/A|N/A|X|X
+Media Video FrameRate|O|X|O|X|X|?|X
+Media Video Profile|O|X|O|X|X|?|X
+Media Video Resolution|O|X|O|X|X|?|X
+Media Width|O|X|O|X|X|?|O
+MetaData Language|O|O|O|O|O|?|X
+MetaDB Link|O|O|?|X|X|?|X
+Mood|X|X|X|O|O|O|?
+Optimized versions|O|O|X|X|X|X|X
+Original Title|O|O|O|O|X|O|?
+Part Accessible|O|X|O|X|X|O|O
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Part Container|X|N/A|X|N/A|N/A|X|X
-Part Duration|X|X|X|N/A|N/A|X|?
-Part Deep Analysis Version|X|N/A|X|N/A|N/A|X|?
-Part Exists|X|N/A|X|N/A|N/A|X|X
-Part File|X|N/A|X|N/A|N/A|X|X
-Part File Combined|X|N/A|X|N/A|N/A|X|X
-Part File Path|X|N/A|X|N/A|N/A|X|X
-Part has Thumbnail|X|N/A|X|N/A|N/A|X|?
-Part Id|X|N/A|X|N/A|N/A|X|X
-Part Indexed|X|N/A|X|N/A|N/A|?|?
+Part Container|O|X|O|X|X|O|O
+Part Duration|O|O|O|X|X|O|?
+Part Deep Analysis Version|O|X|O|X|X|O|?
+Part Exists|O|X|O|X|X|O|O
+Part File|O|X|O|X|X|O|O
+Part File Combined|O|X|O|X|X|O|O
+Part File Path|O|X|O|X|X|O|O
+Part has Thumbnail|O|X|O|X|X|O|?
+Part Id|O|X|O|X|X|O|O
+Part Indexed|O|X|O|X|X|?|?
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Part Optimized for Streaming|X|N/A|X|N/A|N/A|X|?
-Part Orientation|N/A|N/A|?|N/A|N/A|?|X
-Part Required Bandwidths|X|N/A|X|N/A|N/A|X|?
-Part Size|X|N/A|X|N/A|N/A|X|X
-Part Size as Bytes|X|N/A|X|N/A|N/A|X|X
-Part Video Profile|X|N/A|X|N/A|N/A|?|?
-Photo Album Name|N/A|N/A|N/A|N/A|N/A|N/A|X
-Photo Album Poster|N/A|N/A|N/A|N/A|N/A|N/A|X
-Photo Top Album Art|N/A|N/A|N/A|N/A|N/A|N/A|X
-Photo Top Album Name|N/A|N/A|N/A|N/A|N/A|N/A|X
-Photo Top Album Poster|N/A|N/A|N/A|N/A|N/A|N/A|X
+Part Optimized for Streaming|O|X|O|X|X|O|?
+Part Orientation|X|X|?|X|X|?|O
+Part Required Bandwidths|O|X|O|X|X|O|?
+Part Size|O|X|O|X|X|O|O
+Part Size as Bytes|O|X|O|X|X|O|O
+Part Video Profile|O|X|O|X|X|?|?
+Photo Album Name|X|X|X|X|X|X|O
+Photo Album Poster|X|X|X|X|X|X|O
+Photo Top Album Art|X|X|X|X|X|X|O
+Photo Top Album Name|X|X|X|X|X|X|O
+Photo Top Album Poster|X|X|X|X|X|X|O
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-PMS Media Path|X|X|N/A|N/A|N/A|X|N/A
-PMS Metadata Path|X|X|X|X|X|N/A|N/A
-Poster url|X|X|X|X|X|X|X
-Rating|X|X|X|?|X|?|?
-Release Date|X|X|X|X|X|?|X
-Roles|X|X|X|N/A|N/A|?|?
-Season|N/A|?|X|N/A|N/A|N/A|N/A
-Series Title|N/A|?|X|N/A|N/A|N/A|N/A
-Show Prefs Episode sorting|N/A|N/A|X|N/A|N/A|N/A|N/A
-Show Prefs Keep|N/A|N/A|X|N/A|N/A|N/A|N/A
+PMS Media Path|O|O|X|X|X|O|X
+PMS Metadata Path|O|O|O|O|O|X|X
+Poster url|O|O|O|O|O|O|O
+Rating|O|O|O|?|O|?|?
+Release Date|O|O|O|O|O|?|O
+Roles|O|O|O|X|X|?|?
+Season|X|?|O|X|X|X|X
+Series Title|X|?|O|X|X|X|X
+Show Prefs Episode sorting|X|X|O|X|X|X|X
+Show Prefs Keep|X|X|O|X|X|X|X
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Show Prefs Delete episodes after playing|N/A|N/A|X|N/A|N/A|N/A|N/A
-Show Prefs Seasons|N/A|N/A|X|N/A|N/A|N/A|N/A
-Show Prefs Episode ordering|N/A|N/A|X|N/A|N/A|N/A|N/A
-Show Prefs Metadata language|N/A|N/A|X|N/A|N/A|N/A|N/A
-Show Prefs Use original title|N/A|N/A|X|N/A|N/A|N/A|N/A
-Show Title|N/A|N/A|X|N/A|N/A|N/A|N/A
-Similar|X|X|?|X|?|?|?
-Sort title|X|X|X|X|X|X|?
-Studio|X|X|?|N/A|X|?|N/A
-Style|?|?|?|X|X|?|?
+Show Prefs Delete episodes after playing|X|X|O|X|X|X|X
+Show Prefs Seasons|X|X|O|X|X|X|X
+Show Prefs Episode ordering|X|X|O|X|X|X|X
+Show Prefs Metadata language|X|X|O|X|X|X|X
+Show Prefs Use original title|X|X|O|X|X|X|X
+Show Title|X|X|O|X|X|X|X
+Similar|O|O|?|O|?|?|?
+Sort title|O|O|O|O|O|O|?
+Studio|O|O|?|X|O|?|X
+Style|?|?|?|O|O|?|?
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Subtitle Stream Codec|X|N/A|X|N/A|N/A|N/A|N/A
-Subtitle Stream Codec ID|X|N/A|X|N/A|N/A|N/A|N/A
-Subtitle Stream Default|X|N/A|X|N/A|N/A|N/A|N/A
-Subtitle Stream Forced|X|N/A|X|N/A|N/A|N/A|N/A
-Subtitle Stream Format|X|N/A|X|N/A|N/A|N/A|N/A
-Subtitle Stream Header Compression|X|N/A|X|N/A|N/A|N/A|N/A
-Subtitle Stream Index|X|N/A|X|N/A|N/A|N/A|N/A
-Subtitle Stream Language|X|N/A|X|N/A|N/A|N/A|N/A
-Subtitle Stream Language Code|X|N/A|X|N/A|N/A|N/A|N/A
-Subtitle Stream Required Bandwidths|X|N/A|X|N/A|N/A|N/A|N/A
+Subtitle Stream Codec|O|X|O|X|X|X|X
+Subtitle Stream Codec ID|O|X|O|X|X|X|X
+Subtitle Stream Default|O|X|O|X|X|X|X
+Subtitle Stream Forced|O|X|O|X|X|X|X
+Subtitle Stream Format|O|X|O|X|X|X|X
+Subtitle Stream Header Compression|O|X|O|X|X|X|X
+Subtitle Stream IndeO|O|X|O|X|X|X|X
+Subtitle Stream Language|O|X|O|X|X|X|X
+Subtitle Stream Language Code|O|X|O|X|X|X|X
+Subtitle Stream Required Bandwidths|O|X|O|X|X|X|X
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Subtitle Stream Selected|X|N/A|X|N/A|N/A|N/A|N/A
-Subtitle Stream Title|X|N/A|X|N/A|N/A|N/A|N/A
-Summary|X|X|X|X|X|X|X
-Tagline|X|X|?|N/A|?|?|?
-Title|X|X|X|X|X|X|X
-TMDB ID|?|?|X|N/A|N/A|N/A|N/A
-TMDB Link|X|X|X|N/A|N/A|N/A|N/A
-Track Counts|N/A|?|?|?|X|?|?
-TVDB ID|X|X|X|N/A|N/A|N/A|N/A
-Updated|X|X|X|X|X|X|X
+Subtitle Stream Selected|O|X|O|X|X|X|X
+Subtitle Stream Title|O|X|O|X|X|X|X
+Summary|O|O|O|O|O|O|O
+Tagline|O|O|?|X|?|?|?
+Title|O|O|O|O|O|O|O
+TMDB ID|?|?|O|X|X|X|X
+TMDB Link|O|O|O|X|X|X|X
+Track Counts|X|?|?|?|O|?|?
+TVDB ID|O|O|O|X|X|X|X
+Updated|O|O|O|O|O|O|O
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-User Rating|X|?|X|?|?|?|?
-Video Stream Anamorphic|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Bit Depth|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Bitrate|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Cabac|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Chroma Location|X|X|N/A|N/A|N/A|N/A|N/A
-Video Stream Chroma Sub Sampling|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Codec|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Codec ID|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Color Primaries|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Color Range|X|N/A|X|N/A|N/A|N/A|N/A
+User Rating|O|?|O|?|?|?|?
+Video Stream Anamorphic|O|X|O|X|X|X|X
+Video Stream Bit Depth|O|X|O|X|X|X|X
+Video Stream Bitrate|O|X|O|X|X|X|X
+Video Stream Cabac|O|X|O|X|X|X|X
+Video Stream Chroma Location|O|O|X|X|X|X|X
+Video Stream Chroma Sub Sampling|O|X|O|X|X|X|X
+Video Stream Codec|O|X|O|X|X|X|X
+Video Stream Codec ID|O|X|O|X|X|X|X
+Video Stream Color Primaries|O|X|O|X|X|X|X
+Video Stream Color Range|O|X|O|X|X|X|X
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Video Stream Color Space|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Color Trc|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Default|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream DOVI BL compatible ID|X|X|N/A|N/A|N/A|N/A|N/A
-Video Stream DOVI BL Present|X|X|N/A|N/A|N/A|N/A|N/A
-Video Stream DOVI EL Present|X|X|N/A|N/A|N/A|N/A|N/A
-Video Stream DOVI Level|X|X|N/A|N/A|N/A|N/A|N/A
-Video Stream DOVI Present|X|X|N/A|N/A|N/A|N/A|N/A
-Video Stream DOVI Profile|X|X|N/A|N/A|N/A|N/A|N/A
-Video Stream DOVI RPU Present|X|X|N/A|N/A|N/A|N/A|N/A
-Video Stream DOVI Version|X|X|N/A|N/A|N/A|N/A|N/A
-Video Stream Duration|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Frame Rate|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Frame Rate Mode|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Has Scaling Matrix|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Height|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Index|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Language|X|N/A|X|N/A|N/A|N/A|N/A
+Video Stream Color Space|O|X|O|X|X|X|X
+Video Stream Color Trc|O|X|O|X|X|X|X
+Video Stream Default|O|X|O|X|X|X|X
+Video Stream DOVI BL compatible ID|O|O|X|X|X|X|X
+Video Stream DOVI BL Present|O|O|X|X|X|X|X
+Video Stream DOVI EL Present|O|O|X|X|X|X|X
+Video Stream DOVI Level|O|O|X|X|X|X|X
+Video Stream DOVI Present|O|O|X|X|X|X|X
+Video Stream DOVI Profile|O|O|X|X|X|X|X
+Video Stream DOVI RPU Present|O|O|X|X|X|X|X
+Video Stream DOVI Version|O|O|X|X|X|X|X
+Video Stream Duration|O|X|O|X|X|X|X
+Video Stream Frame Rate|O|X|O|X|X|X|X
+Video Stream Frame Rate Mode|O|X|O|X|X|X|X
+Video Stream Has Scaling MatriO|O|X|O|X|X|X|X
+Video Stream Height|O|X|O|X|X|X|X
+Video Stream IndeO|O|X|O|X|X|X|X
+Video Stream Language|O|X|O|X|X|X|X
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Video Stream Language Code|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Level|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Pixel Aspect Ratio|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Pixel Format|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Profile|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Ref Frames|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Required Bandwidths|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Scan Type|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Stream Identifier|X|N/A|X|N/A|N/A|N/A|N/A
-Video Stream Title|X|N/A|X|N/A|N/A|N/A|N/A
+Video Stream Language Code|O|X|O|X|X|X|X
+Video Stream Level|O|X|O|X|X|X|X
+Video Stream Pixel Aspect Ratio|O|X|O|X|X|X|X
+Video Stream Pixel Format|O|X|O|X|X|X|X
+Video Stream Profile|O|X|O|X|X|X|X
+Video Stream Ref Frames|O|X|O|X|X|X|X
+Video Stream Required Bandwidths|O|X|O|X|X|X|X
+Video Stream Scan Type|O|X|O|X|X|X|X
+Video Stream Stream Identifier|O|X|O|X|X|X|X
+Video Stream Title|O|X|O|X|X|X|X
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
-Video Stream Width|X|N/A|X|N/A|N/A|N/A|N/A
-View Count|X|N/A|X|?|?|?|?
-Viewed Tracks|N/A|?|?|?|?|?|?
-Writers|X|?|X|N/A|?|?|?
-Year|X|N/A|X|N/A|X|?|X
+Video Stream Width|O|X|O|X|X|X|X
+View Count|O|X|O|?|?|?|?
+Viewed Tracks|X|?|?|?|?|?|?
+Writers|O|?|O|X|?|?|?
+Year|O|X|O|X|O|?|O
 
 **Note:** _Export Art, Export Posters, Export Show Art, Export Season Posters and Export Show Posters are not displayed here as they are program triggers and not fields that can be exported to the .csv and/or .xlsx files._
 
