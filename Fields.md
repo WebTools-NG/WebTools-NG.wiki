@@ -250,7 +250,7 @@ Year|![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Ava
 ***
 
 **Note:** _The following fields are available as indicated, but do be aware that these fields are program triggers and they do NOT output anything to the .csv and/or .xlsx files.  
-All image files will be output into folders as defined in [ExportTools Settings|ExportToolsSettings] and Global Settings > [Export Settings|ExportSettings]_
+All image files will be output into folders as defined in [[ExportTools Settings|ExportToolsSettings]] and Global Settings > [[Export Settings|ExportSettings]]_
 
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
