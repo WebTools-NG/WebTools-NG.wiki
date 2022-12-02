@@ -24,7 +24,7 @@ If either of the methods above fail, then you should check your network connecti
  
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Microsoft%20Excel.png" width="32" height="32" /> Microsoft Excel
 
-If importing a .csv file into Microsoft Excel and you find blank/missing fields or the text formatting is messed up, open the .csv file using a plain text editor and confirm the data is actually missing before submitting a Github Issue report, thanks. We highly recommend you use Libre Office, it is free.
+If importing a .csv file into Microsoft Excel and you find blank/missing fields or the text formatting is messed up, open the .csv file using a plain text editor and confirm the data is actually missing before submitting a Github Issue report, thanks. We highly recommend you use Libre Office instead, it is free.
 
 **Note:** _The .csv file does NOT contain any text formatting. The Text formatting is applied by Microsoft Excel, in this case._
 
