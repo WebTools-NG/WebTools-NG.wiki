@@ -10,7 +10,7 @@ Before you proceed, you should always select the Plex Media Server you wish to w
 
 A friendly reminder may appear in the lower right corner of the window, when selecting the various modules and settings.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerWarning.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerWarning-01.png)
 
 ***
 
