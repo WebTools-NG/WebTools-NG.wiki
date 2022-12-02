@@ -18,7 +18,7 @@ To get decent logs, you need to reconfigure WebTools-NG, so after launch, go to 
 
 After selecting a server, you may be faced with a progress bar that stops advancing with an endless spinning arrow. When faced with this situation, sometimes it is advantageous to click on another module link in the menu and then return to the Download module.
 
-You may also try adjusting the `Timeout when downloading` function on the [[Download Settings|DownloadSettings]] page.
+You may also try adjusting the `Timeout when downloading` setting on the [[Download Settings|DownloadSettings]] page.
 
 If either of the methods above fail, then you should check your network connection. Always try rebooting the modem/router and all devices connected to it, including any wireless connections, first.
  
