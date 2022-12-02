@@ -28,7 +28,7 @@ Download the WebTools-NG.appimage package from the WebTools-NG Github page using
 
 Then, navigate to the downloads folder, right click on the package and select Properties. On the Permissions tab, enable `Allow executing file as program`.
 
-Then simply double click the package to open WebTools-NG.
+Then simply double click on the package to open WebTools-NG.
 
 You may move the .appimage package to any location you wish.
 
