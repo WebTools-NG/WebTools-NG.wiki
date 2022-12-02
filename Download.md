@@ -61,10 +61,10 @@ Click on the Show Queue button to view your list of download items.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/ShowQueue.png)
 
-* **Back to download**  
-Return to the Download module page, where you may continue to select items to download
 * **Start Queue**  
 Click on this button to commence downloading of the item/s in your download queue
+* **Back to download**  
+Return to the Download module page, where you may continue to select items to download
 * **Up/Down Triangle buttons**  
 Clicking on a triangle, up or down, at the top of each column, will sort the list by that column in ascending or descending order
 * **Up and Down Arrow buttons**  
