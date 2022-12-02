@@ -20,7 +20,7 @@ You can find the latest installer package for Windows/Mac/Linux [here](https://g
 
 ***
 
-### To install and run the program using Ubuntu Linux
+### To install and run the .appimage package using Ubuntu Linux
 
 **Note:** _this package is intended for use on desktop PC's/Laptops and is NOT intended to be used on a NAS of any description._
 
