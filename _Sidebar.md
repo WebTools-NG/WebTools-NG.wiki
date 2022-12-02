@@ -10,7 +10,7 @@
 * [[View Menu|View Menu]]
 * [[Help Menu|Help Menu]]
 
-### Tool Modules
+### Tools
 * [[Download|Download]]
     * [[Download Settings|DownloadSettings]]
 * [[ExportTools|Export]]
