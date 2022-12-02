@@ -1,6 +1,6 @@
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Known Issues
 
-Here we list known issues.
+Here we list all known issues with WebTools-NG.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png" width="32" height="32" /> General
 
