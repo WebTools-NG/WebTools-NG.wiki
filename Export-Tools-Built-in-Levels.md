@@ -24,6 +24,6 @@ Export Tools comes with some default built-in levels, that you can export
 * [[Available Fields for Playlists|Playlists]]
 
 |Fields|Audio Albums|Audio Artists|Audio Tracks|Movies|TV Shows|TV Episodes|Playlists Audio|Playlists Photo|Playlists Video|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 Test | Test | Test | Test | Test | Test | Test | Test | Test | Test
 
