@@ -2,7 +2,7 @@
 
 Here we list known issues.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png" width="48" height="48" /> General
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png" width="32" height="32" /> General
 
 * **Internet Connection**
   * An active Internet Connection is required in order for WebTools-NG to communicate with your Plex Media Server/s via https://plex.tv. Your Plex Media Server does NOT need to be configured for Remote Access at all, but an active Internet connection is required and your Plex Media Server needs to be online and properly authenticated with plex.tv.
@@ -16,7 +16,7 @@ Here we list known issues.
 * **Automatic Login**
   * When logging in automatically by using your Plex Token, especially when using a script/batch file, the login may fail due to a change in your Plex token. Plex will change the Plex Token under some circumstances and that may render your old token unusable. Please check that your Plex Token is up to date before creating an Issue report, thanks.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Microsoft%20Excel.png" width="48" height="48" /> Microsoft Excel
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Microsoft%20Excel.png" width="32" height="32" /> Microsoft Excel
 
 * **Importing a .csv file into Microsoft Excel**
   * When importing a .csv file into Microsoft Excel you may observe empty fields or poorly formatted results. This is generally, NOT caused by the .csv output file from ExportTools. If you check the raw .csv file using a text editor, you may notice all data is present and correct, without any formatting. The issue lies with Microsoft Excel. We highly recommend that you use Libre Office Calc instead of Microsoft Excel, it is a free download and the results are much better.  
@@ -25,7 +25,7 @@ Here we list known issues.
   * See the [[Hints & Tips & Videos|Tips]] page for details on importing a .csv file into Microsoft Excel.  
 See the [Hints & Tips & Videos](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) page for details on setting the Default Column Separator for Microsoft Excel in Windows 10.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools
 
 * **Exporting to .xlsx**
   * When exporting to XLSX, and the library is very large, there's a possibility that it may never finish
@@ -68,7 +68,7 @@ You may try re-matching the series in Plex or you may Plex Dance the series. You
 * **Note:** _You should always make sure your TV Show files and folders are named correctly._  
 * **Note:** _Not all issues can be corrected due to the many other possible issues with your TV series._
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Tux-314x314.png" width="48" height="48" /> Linux OS
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Tux-314x314.png" width="32" height="32" /> Linux OS
 
 * **No Icon for Linux**
 
@@ -76,7 +76,7 @@ You may try re-matching the series in Plex or you may Plex Dance the series. You
 * **Appimage files wont run**
   * In Ubuntu 22.04 or greater, you must install libfuse2 using this command in Terminal: `sudo apt install libfuse2`, before you are able to run .appimage files. See this page for more details: [It's Foss](https://itsfoss.com/cant-run-appimage-ubuntu/)
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Apple-logo.png" width="48" height="48" /> Mac OS 
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Apple-logo.png" width="32" height="32" /> Mac OS 
 
 * **Mac warning when running WebTools-NG**
 
@@ -86,7 +86,7 @@ You may try re-matching the series in Plex or you may Plex Dance the series. You
   * To avoid this issue, hit the `Donate` button below, so we can gather enough money for an Apple Developer Membership
 
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Docker-logo-01.png" width="48" height="48" /> Docker
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Docker-logo-01.png" width="32" height="32" /> Docker
 
 * **Using a Docker Container for Plex Media Server**
 
