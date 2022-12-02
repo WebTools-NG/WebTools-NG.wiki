@@ -14,7 +14,7 @@ To get decent logs, you need to reconfigure WebTools-NG, so after launch, go to 
 
 **Note:** _Remember to switch the **Log level to use (Change only if asked by the devs)** level back to **info**, since higher levels may have an impact on performance._
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Microsoft%20Excel.png" width="48" height="48" /> Microsoft Excel
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Microsoft%20Excel.png" width="32" height="32" /> Microsoft Excel
 
 If importing a .csv file into Microsoft Excel and you find blank/missing fields or the text formatting is messed up, open the .csv file using a plain text editor and confirm the data is actually missing before submitting a Github Issue report, thanks. We highly recommend you use Libre Office, it is free.
 
