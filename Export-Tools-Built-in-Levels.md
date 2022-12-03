@@ -46,7 +46,7 @@ You may use these built-in levels to export your playlist data.
 
 | Playlists Audio | Playlists Photo | Playlists Video | - | Playlist Info | Library Info |
 | :---: | :---: | :---: | :---: | :---: |:---: |
-| **Level 1** | **Level 1** | **Level 1** | - | **Level All** | **Level All** |
+| **Level 1** | **Level 1** | **Level 1** | - | **_Level All_** | **_Level All_** |
 | Added               | Added               | Added               | - | Added          | Agent              |
 | Album Year          | Key                 | Key                 | - | Item Counts    | Allow Sync         |
 | Audio Track Artist  | Release Date        | Last Viewed at      | - | Key            | Art url            |
@@ -55,7 +55,7 @@ You may use these built-in levels to export your playlist data.
 | Last Viewed at      | Year                | Summary             | - | Smart          | Created At         |
 | Title               |                     | Title               | - | Sort title     | Directory          |
 | **Playlists Audio** | **Playlists Photo** | **Playlists Video** | - | Summary        | Hidden             |
-| **Level 2**       | **Level 2**       | **Level 2**       | - | Title          | Language           |
+| **Level 2**         | **Level 2**         | **Level 2**         | - | Title          | Language           |
 | Added               | Added               | Added               | - | Type           | Library Key        |
 | Album Title         | Key                 | Country             | - | Updated        | Library Poster     |
 | Album Year          | Media Container     | Duration            | - | View Count     | Location           |
@@ -79,4 +79,3 @@ You may use these built-in levels to export your playlist data.
 ***
 
 [[Back|CustomLevels]]
-
