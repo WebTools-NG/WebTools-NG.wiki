@@ -18,6 +18,7 @@ You may use these built-in levels to export your media data.
 |          |            |          |                |          | Summary            |
 |          |            |          |                |          | User Rating        |
 |          |            |          |                |          | Year               |
+| **Audio Albums** | **Audio Artists** | **Audio Tracks** | **Movies** | **TV Shows** | **TV Episodes** |
 | **_Level 2_** | **_Level 2_** | **_Level 2_** | **_Level 2_** | **_Level 2_** | **_Level 2_** |
 | Media ID     | Added      | Added              | All of Level 1 + | Audience Rating | All of Level 1 + |
 | Rating       | Genre      | Duration           | Audience Rating  | Content Rating  | Added            |
@@ -46,25 +47,26 @@ You may use these built-in levels to export your playlist data.
 | Playlists Audio | Playlists Photo | Playlists Video | - | Playlist Info | Library Info |
 | :---: | :---: | :---: | :---: | :---: |:---: |
 | **_Level 1_** | **_Level 1_** | **_Level 1_** | - | **_Level All_** | **_Level All_** |
-| Added              | Added           | Added          | - | Added          | Agent              |
-| Album Year         | Key             | Key            | - | Item Counts    | Allow Sync         |
-| Audio Track Artist | Release Date    | Last Viewed at | - | Key            | Art url            |
-| Duration           | Title           | Original Title | - | Last Viewed at | Content            |
-| Key                | Updated         | Release Date   | - | Playlist Type  | Content Changed At |
-| Last Viewed at     | Year            | Summary        | - | Smart          | Created At         |
-| Title              |                 | Title          | - | Sort title     | Directory          |
-| **_Level 2_**      | **_Level 2_**   | **_Level 2_**  | - | Summary        | Hidden             |
-| Added              | Added           | Added          | - | Title          | Language           |
-| Album Title        | Key             | Country        | - | Type           | Library Key        |
-| Album Year         | Media Container | Duration       | - | Updated        | Library Poster     |
-| Audio Track Artist | Media Height    | Key            | - | View Count     | Location           |
-| Duration           | Media Width     | Last Viewed at | - |                | Poster url         |
-| Key                | Release Date    | Original Title | - |                | Refreshing         |
-| Last Viewed at     | Title           | Release Date   | - |                | Scanned At         |
-| Part File          | Updated         | Summary        | - |                | Scanner            |
-| Part File Combined | Year            | Tagline        | - |                | Title              |
-| Part File Path     |                 | Title          | - |                | Type               |
-| Title              |                 | Year           | - |                | Updated            |
+| Added               | Added               | Added               | - | Added          | Agent              |
+| Album Year          | Key                 | Key                 | - | Item Counts    | Allow Sync         |
+| Audio Track Artist  | Release Date        | Last Viewed at      | - | Key            | Art url            |
+| Duration            | Title               | Original Title      | - | Last Viewed at | Content            |
+| Key                 | Updated             | Release Date        | - | Playlist Type  | Content Changed At |
+| Last Viewed at      | Year                | Summary             | - | Smart          | Created At         |
+| Title               |                     | Title               | - | Sort title     | Directory          |
+| **Playlists Audio** | **Playlists Photo** | **Playlists Video** | - | Summary        | Hidden             |
+| **_Level 2_**       | **_Level 2_**       | **_Level 2_**       | - | Title          | Language           |
+| Added               | Added               | Added               | - | Type           | Library Key        |
+| Album Title         | Key                 | Country             | - | Updated        | Library Poster     |
+| Album Year          | Media Container     | Duration            | - | View Count     | Location           |
+| Audio Track Artist  | Media Height        | Key                 | - |                | Poster url         |
+| Duration            | Media Width         | Last Viewed at      | - |                | Refreshing         |
+| Key                 | Release Date        | Original Title      | - |                | Scanned At         |
+| Last Viewed at      | Title               | Release Date        | - |                | Scanner            |
+| Part File           | Updated             | Summary             | - |                | Title              |
+| Part File Combined  | Year                | Tagline             | - |                | Type               |
+| Part File Path      |                     | Title               | - |                | Updated            |
+| Title               |                     | Year                | - |                |                    |
 | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | - | **_Note_** | **_Note_** |
 
 **_Note_** = This export can not be customized
