@@ -6,7 +6,7 @@ You may use these built-in levels to export your media data.
 
 | Audio Albums | Audio Artists | Audio Tracks | Movies | TV Shows | TV Episodes |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **_Level 1_** | **_Level 1_** | **_Level 1_** | **_Level 1_** | **_Level 1_** | **_Level 1_** |
+| **Level 1** | **Level 1** | **Level 1** | **Level 1** | **Level 1** | **Level 1** |
 | Media ID | Media ID   | Added    | Content Rating | Media ID | Content Rating     |
 | Title    | Sort title | Duration | Media ID       | Summary  | Episode            |
 | Summary  | Summary    | Media ID | Rating         | Title    | Episode Sort Title |
@@ -19,7 +19,7 @@ You may use these built-in levels to export your media data.
 |          |            |          |                |          | User Rating        |
 |          |            |          |                |          | Year               |
 | **Audio Albums** | **Audio Artists** | **Audio Tracks** | **Movies** | **TV Shows** | **TV Episodes** |
-| **_Level 2_** | **_Level 2_** | **_Level 2_** | **_Level 2_** | **_Level 2_** | **_Level 2_** |
+| **Level 2** | **Level 2** | **Level 2** | **Level 2** | **Level 2** | **Level 2** |
 | Media ID     | Added      | Added              | All of Level 1 + | Audience Rating | All of Level 1 + |
 | Rating       | Genre      | Duration           | Audience Rating  | Content Rating  | Added            |
 | Release Date | Media ID   | Media ID           | Country          | Media ID        | **_Deleted_**    |
@@ -46,7 +46,7 @@ You may use these built-in levels to export your playlist data.
 
 | Playlists Audio | Playlists Photo | Playlists Video | - | Playlist Info | Library Info |
 | :---: | :---: | :---: | :---: | :---: |:---: |
-| **_Level 1_** | **_Level 1_** | **_Level 1_** | - | **_Level All_** | **_Level All_** |
+| **Level 1** | **Level 1** | **Level 1** | - | **_Level All_** | **_Level All_** |
 | Added               | Added               | Added               | - | Added          | Agent              |
 | Album Year          | Key                 | Key                 | - | Item Counts    | Allow Sync         |
 | Audio Track Artist  | Release Date        | Last Viewed at      | - | Key            | Art url            |
@@ -55,7 +55,7 @@ You may use these built-in levels to export your playlist data.
 | Last Viewed at      | Year                | Summary             | - | Smart          | Created At         |
 | Title               |                     | Title               | - | Sort title     | Directory          |
 | **Playlists Audio** | **Playlists Photo** | **Playlists Video** | - | Summary        | Hidden             |
-| **_Level 2_**       | **_Level 2_**       | **_Level 2_**       | - | Title          | Language           |
+| **Level 2**       | **Level 2**       | **Level 2**       | - | Title          | Language           |
 | Added               | Added               | Added               | - | Type           | Library Key        |
 | Album Title         | Key                 | Country             | - | Updated        | Library Poster     |
 | Album Year          | Media Container     | Duration            | - | View Count     | Location           |
@@ -77,5 +77,5 @@ You may use these built-in levels to export your playlist data.
 
 ***
 
-* [[All Available Fields for Levels|Fields]]
-* [[All Available Fields for Playlists|Playlists]]
+* [[Available Fields for Levels|Fields]]
+* [[Available Fields for Playlists|Playlists]]
