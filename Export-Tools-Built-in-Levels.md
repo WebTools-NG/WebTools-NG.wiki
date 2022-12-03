@@ -1,6 +1,6 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> Export Tools - Built-in Levels
 
-Export Tools comes with some default built-in levels, that you can export
+## Built-in Levels for Media
 
 | Audio Albums | Audio Artists | Audio Tracks | Movies | TV Shows | TV Episodes |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -35,7 +35,9 @@ Export Tools comes with some default built-in levels, that you can export
 **_Suggested Naming_** = This is a special level that will output a list of suggested naming for your Movies. The naming follows the Plex naming standard.  
 **_Deleted_** = When an item is deleted, but "Empty Trash" has not completed.
 
-### Built-in Levels for Playlists
+***
+
+## Built-in Levels for Playlists
 
 | Playlists Audio | Playlists Photo | Playlists Video | - | Playlist Info | Library Info |
 | :---: | :---: | :---: | :---: | :---: |:---: |
@@ -52,14 +54,14 @@ Export Tools comes with some default built-in levels, that you can export
 | Album Title        | Key             | Country        | - | Type           | Library Key        |
 | Album Year         | Media Container | Duration       | - | Updated        | Library Poster     |
 | Audio Track Artist | Media Height    | Key            | - | View Count     | Location           |
-| Duration           | Media Width     | Last Viewed at | - | **_Note_**     | Poster url         |
+| Duration           | Media Width     | Last Viewed at | - |                | Poster url         |
 | Key                | Release Date    | Original Title | - |                | Refreshing         |
 | Last Viewed at     | Title           | Release Date   | - |                | Scanned At         |
 | Part File          | Updated         | Summary        | - |                | Scanner            |
 | Part File Combined | Year            | Tagline        | - |                | Title              |
 | Part File Path     |                 | Title          | - |                | Type               |
 | Title              |                 | Year           | - |                | Updated            |
-| [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | - || **_Note_** |
+| [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | - | **_Note_** | **_Note_** |
 
 **_Note_** = This export can not be customized
 
