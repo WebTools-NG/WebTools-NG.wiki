@@ -46,7 +46,7 @@ You may use these built-in levels to export your playlist data.
 
 | Playlists Audio | Playlists Photo | Playlists Video | - | Playlist Info | Library Info |
 | :---: | :---: | :---: | :---: | :---: |:---: |
-| **Level 1** | **Level 1** | **Level 1** | - | **_Level All_** | **_Level All_** |
+| **Level 1** | **Level 1** | **Level 1** | - | **Level All** | **Level All** |
 | Added               | Added               | Added               | - | Added          | Agent              |
 | Album Year          | Key                 | Key                 | - | Item Counts    | Allow Sync         |
 | Audio Track Artist  | Release Date        | Last Viewed at      | - | Key            | Art url            |
