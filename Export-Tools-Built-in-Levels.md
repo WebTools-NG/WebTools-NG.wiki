@@ -2,6 +2,8 @@
 
 ## Built-in Levels for Media
 
+You may use these built-in levels to export your media data with.
+
 | Audio Albums | Audio Artists | Audio Tracks | Movies | TV Shows | TV Episodes |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **_Level 1_** | **_Level 1_** | **_Level 1_** | **_Level 1_** | **_Level 1_** | **_Level 1_** |
@@ -38,6 +40,8 @@
 ***
 
 ## Built-in Levels for Playlists
+
+You may use these built-in levels to export your playlist data with.
 
 | Playlists Audio | Playlists Photo | Playlists Video | - | Playlist Info | Library Info |
 | :---: | :---: | :---: | :---: | :---: |:---: |
