@@ -73,9 +73,10 @@ You may use these built-in levels to export your playlist data.
 
 ***
 
-[[Back|CustomLevels]]
+* [[All Available Fields for Levels|Fields]]
+* [[All Available Fields for Playlists|Playlists]]
 
 ***
 
-* [[All Available Fields for Levels|Fields]]
-* [[All Available Fields for Playlists|Playlists]]
+[[Back|CustomLevels]]
+
