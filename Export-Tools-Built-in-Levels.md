@@ -71,7 +71,7 @@ You may use these built-in levels to export your playlist data.
 
 ***
 
-[[Back|CustomLevels]] | [[Next|Audio-Albums-Built-in-Levels]]
+[[Back|CustomLevels]]
 
 ***
 
