@@ -78,4 +78,15 @@ This will display the overall progress of your downloads
 
 ***
 
+After starting a download, you should see something like this:
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/Downloading.png)
+
+* **Stop Queue**  
+Click on this button to stop the downloading of the item/s in your download queue
+* **Back to download**  
+Return to the Download module page, where you may continue to select items to download
+
+***
+
 [[Back|Help-Menu]] | [[Next|DownloadSettings]]
