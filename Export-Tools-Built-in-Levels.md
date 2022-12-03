@@ -34,7 +34,7 @@ You may use these built-in levels to export your media data with.
 | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) |
 |             |             |             | **_Suggested Naming_** |        |             |
 
-**_Suggested Naming_** = This is a special level that will output a list of suggested naming for your Movies. The naming follows the Plex naming standard.  
+**_Suggested Naming_** = This is a special level that will output a list of suggested naming for your Movies.  
 **_Deleted_** = When an item is deleted, but "Empty Trash" has not completed.
 
 ***
