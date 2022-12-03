@@ -4,9 +4,7 @@ Export Tools comes with some default built-in levels, that you can export
 
 | Audio Albums | Audio Artists | Audio Tracks | Movies | TV Shows | TV Episodes |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **------------** | **------------** | **------------** | **------------** | **------------** | **------------** |
 | **_Level 1_** | **_Level 1_** | **_Level 1_** | **_Level 1_** | **_Level 1_** | **_Level 1_** |
-| **------------** | **------------** | **------------** | **------------** | **------------** | **------------** |
 | Media ID | Media ID   | Added    | Content Rating | Media ID | Content Rating     |
 | Title    | Sort title | Duration | Media ID       | Summary  | Episode            |
 | Summary  | Summary    | Media ID | Rating         | Title    | Episode Sort Title |
@@ -18,9 +16,7 @@ Export Tools comes with some default built-in levels, that you can export
 |          |            |          |                |          | Summary            |
 |          |            |          |                |          | User Rating        |
 |          |            |          |                |          | Year               |
-| **------------** | **------------** | **------------** | **------------** | **------------** | **------------** |
 | **_Level 2_** | **_Level 2_** | **_Level 2_** | **_Level 2_** | **_Level 2_** | **_Level 2_** |
-| **------------** | **------------** | **------------** | **------------** | **------------** | **------------** |
 | Media ID     | Added      | Added              | All of Level 1 + | Audience Rating | All of Level 1 + |
 | Rating       | Genre      | Duration           | Audience Rating  | Content Rating  | Added            |
 | Release Date | Media ID   | Media ID           | Country          | Media ID        | **_Deleted_**    |
@@ -33,9 +29,7 @@ Export Tools comes with some default built-in levels, that you can export
 |              |            |                    | User Rating      |                 |                  |
 |              |            |                    | View Count       |                 |                  |
 |              |            |                    | Writers          |                 |                  |
-| **------------** | **------------** | **------------** | **------------** | **------------** | **------------** |
 | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) |
-| **------------** | **------------** | **------------** | **------------** | **------------** | **------------** |
 |             |             |             | **_Suggested Naming_** |        |             |
 
 **_Suggested Naming_** = This is a special level that will output a list of suggested naming for your Movies. The naming follows the Plex naming standard.  
@@ -45,9 +39,7 @@ Export Tools comes with some default built-in levels, that you can export
 
 | Playlists Audio | Playlists Photo | Playlists Video | Playlist Info | Library Info |
 | :---: | :---: | :---: | :---: | :---: |
-| **------------** | **------------** | **------------** | **------------** | **------------** |
 | **_Level 1_** | **_Level 1_** | **_Level 1_** | **_Level All_** | **_Level All_** |
-| **------------** | **------------** | **------------** | **------------** | **------------** |
 | Added              | Added        | Added          | Added          | Agent              |
 | Album Year         | Key          | Key            | Item Counts    | Allow Sync         |
 | Audio Track Artist | Release Date | Last Viewed at | Key            | Art url            |
@@ -68,9 +60,7 @@ Export Tools comes with some default built-in levels, that you can export
 |                    |              |                |                | Type               |
 |                    |              |                |                | Updated            |
 |                    |              |                |                | **_Note_**         |
-| **------------** | **------------** | **------------** ||| 
 | **_Level 2_** | **_Level 2_** | **_Level 2_** ||||
-| **------------** | **------------** | **------------** |||
 | Added              | Added           | Added          |||
 | Album Title        | Key             | Country        |||
 | Album Year         | Media Container | Duration       |||
@@ -82,15 +72,13 @@ Export Tools comes with some default built-in levels, that you can export
 | Part File Combined | Year            | Tagline        |||
 | Part File Path     |                 | Title          |||
 | Title              |                 | Year           |||
-| **------------** | **------------** | **------------** |||
 | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) |||
-| **------------** | **------------** | **------------** |||
 
 **_Note_** = This export can not be customized
 
 ***
 
-[[Back|CustomLevels]]
+[[Back|CustomLevels]] | [[Next|Audio-Albums-Built-in-Levels]]
 
 ***
 
