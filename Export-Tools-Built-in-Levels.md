@@ -67,7 +67,7 @@ You may use these built-in levels to export your playlist data.
 | Part File Combined  | Year                | Tagline             | - |                | Type               |
 | Part File Path      |                     | Title               | - |                | Updated            |
 | Title               |                     | Year                | - |                |                    |
-| [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | - | **_Note_** | **_Note_** |
+| [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Playlists) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Playlists) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Playlists) | - | **_Note_** | **_Note_** |
 
 **_Note_** = This export can not be customized
 
