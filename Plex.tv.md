@@ -16,4 +16,4 @@ See the [[Hints & Tips & Videos|Tips]] page for details on setting the Default C
 
 ***
 
-[[Back|FindMissingEpisodes]] | [[Next|PMS]]
+[[Back|ViewState]] | [[Next|Language]]
