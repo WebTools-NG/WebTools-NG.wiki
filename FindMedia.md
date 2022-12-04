@@ -34,4 +34,4 @@ Check the .csv and/or .xlsx file to see the list of missing files.
 
 ***
 
-[[Back|ButlerTasks]] | [[Next|FindMediaSettings]] 
+[[Back|ButlerTasks]] | [[Next|PlexSettings]] 
