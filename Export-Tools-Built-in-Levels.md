@@ -7,17 +7,17 @@ You may use these built-in levels to export your media data.
 | Audio Albums | Audio Artists | Audio Tracks | Movies | TV Shows | TV Episodes |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Level 1** | **Level 1** | **Level 1** | **Level 1** | **Level 1** | **Level 1** |
-| Artist       | Key        | Added              | Content Rating         | Key             | Content Rating     |
-| Key          | Sort title | Duration           | Key                    | Summary         | Episode            |
-| Title        | Summary    | Key                | Rating                 | Title           | Key                |
-| Summary      | Title      | Summary            | Sort title             |                 | Rating             |
-| Studio       |            | Title              | Studio                 |                 | Season             |
-|              |            |                    | Summary                |                 | Series Title       |
-|              |            |                    | Title                  |                 | Sort title         |
-|              |            |                    | Year                   |                 | Summary            |
-|              |            |                    |                        |                 | Title              |
-|              |            |                    |                        |                 | User Rating        |
-|              |            |                    |                        |                 | Year               |
+| Artist  | Key        | Added    | Content Rating | Key     | Content Rating |
+| Key     | Sort title | Duration | Key            | Summary | Episode        |
+| Title   | Summary    | Key      | Rating         | Title   | Key            |
+| Summary | Title      | Summary  | Sort title     |         | Rating         |
+| Studio  |            | Title    | Studio         |         | Season         |
+|         |            |          | Summary        |         | Series Title   |
+|         |            |          | Title          |         | Sort title     |
+|         |            |          | Year           |         | Summary        |
+|         |            |          |                |         | Title          |
+|         |            |          |                |         | User Rating    |
+|         |            |          |                |         | Year           |
 | **Audio Albums** | **Audio Artists** | **Audio Tracks** | **Movies** | **TV Shows** | **TV Episodes** |
 | **Level 2** | **Level 2** | **Level 2** | **Level 2** | **Level 2** | **Level 2** |
 | Artist       | Added      | Added              | All of Level 1 +       | Audience Rating | All of Level 1 +   |
