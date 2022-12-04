@@ -29,7 +29,7 @@ We hope you enjoy using WebTools-NG :)
 
 ***
 
-WebTools-NG may be configured to use many different languages, thanks to the many translators that support this project and a huge thanks goes to our friends @ [POEditor](https://poeditor.com), they kindly provided us with a [translation site](Translator) for free, since WebTools-NG is an Open-Source project.
+WebTools-NG may be configured to use many different languages, thanks to the many translators that support this project and a huge thanks goes to our friends at <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="16" height="16" /> [POEditor](https://poeditor.com), they kindly provided us with a [translation site](Translator) for free, since WebTools-NG is an Open-Source project.
 
 ***
 
