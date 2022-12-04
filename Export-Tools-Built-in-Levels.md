@@ -8,7 +8,7 @@ You may use these built-in levels to export your media data.
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Level 1** | **Level 1** | **Level 1** | **Level 1** | **Level 1** | **Level 1** |
 | Media ID     | Media ID   | Added              | Content Rating         | Media ID        | Content Rating     |
-| Title        | Sort title | Duration           | Media ID               | Summary         | Episode            |
+| Title        | Sort title | Duration           | Key                    | Summary         | Episode            |
 | Summary      | Summary    | Media ID           | Rating                 | Title           | Episode Sort Title |
 | Studio       | Title      | Summary            | Sort title             |                 | Episode Title      |
 |              |            | Title              | Studio                 |                 | Media ID           |
@@ -22,7 +22,7 @@ You may use these built-in levels to export your media data.
 | **Level 2** | **Level 2** | **Level 2** | **Level 2** | **Level 2** | **Level 2** |
 | Media ID     | Added      | Added              | All of Level 1 +       | Audience Rating | All of Level 1 +   |
 | Rating       | Genre      | Duration           | Audience Rating        | Content Rating  | Added              |
-| Release Date | Media ID   | Media ID           | Country                | Media ID        | **Deleted**      |
+| Release Date | Media ID   | Media ID           | Country                | Media ID        | **Deleted**        |
 | Studio       | Poster url | Part File          | Directors              | Studio          | Duration           |
 | Summary      | Sort title | Part File Combined | Duration               | Summary         | Poster url         |
 | Title        | Summary    | Part File Path     | Last Viewed at         | Title           | Release Date       |
