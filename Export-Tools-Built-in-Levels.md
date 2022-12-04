@@ -7,27 +7,28 @@ You may use these built-in levels to export your media data.
 | Audio Albums | Audio Artists | Audio Tracks | Movies | TV Shows | TV Episodes |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Level 1** | **Level 1** | **Level 1** | **Level 1** | **Level 1** | **Level 1** |
-| Media ID     | Media ID   | Added              | Content Rating         | Media ID        | Content Rating     |
-| Title        | Sort title | Duration           | Key                    | Summary         | Episode            |
-| Summary      | Summary    | Media ID           | Rating                 | Title           | Episode Sort Title |
-| Studio       | Title      | Summary            | Sort title             |                 | Episode Title      |
-|              |            | Title              | Studio                 |                 | Media ID           |
-|              |            |                    | Summary                |                 | Rating             |
-|              |            |                    | Title                  |                 | Season             |
-|              |            |                    | Year                   |                 | Series Title       |
-|              |            |                    |                        |                 | Summary            |
+| Artist       | Key        | Added              | Content Rating         | Key             | Content Rating     |
+| Key          | Sort title | Duration           | Key                    | Summary         | Episode            |
+| Title        | Summary    | Key                | Rating                 | Title           | Key                |
+| Summary      | Title      | Summary            | Sort title             |                 | Rating             |
+| Studio       |            | Title              | Studio                 |                 | Season             |
+|              |            |                    | Summary                |                 | Series Title       |
+|              |            |                    | Title                  |                 | Sort title         |
+|              |            |                    | Year                   |                 | Summary            |
+|              |            |                    |                        |                 | Title              |
 |              |            |                    |                        |                 | User Rating        |
 |              |            |                    |                        |                 | Year               |
 | **Audio Albums** | **Audio Artists** | **Audio Tracks** | **Movies** | **TV Shows** | **TV Episodes** |
 | **Level 2** | **Level 2** | **Level 2** | **Level 2** | **Level 2** | **Level 2** |
-| Media ID     | Added      | Added              | All of Level 1 +       | Audience Rating | All of Level 1 +   |
-| Rating       | Genre      | Duration           | Audience Rating        | Content Rating  | Added              |
-| Release Date | Media ID   | Media ID           | Country                | Media ID        | **Deleted**        |
-| Studio       | Poster url | Part File          | Directors              | Studio          | Duration           |
-| Summary      | Sort title | Part File Combined | Duration               | Summary         | Poster url         |
-| Title        | Summary    | Part File Path     | Last Viewed at         | Title           | Release Date       |
-| Year         | Title      | Summary            | Release Date           | Year            | Updated            |
-|              | Updated    | Title              | Roles                  |                 | Writers            |
+| Artist       | Added      | Added              | All of Level 1 +       | Audience Rating | All of Level 1 +   |
+| Key          | Genre      | Duration           | Audience Rating        | Content Rating  | Added              |
+| Rating       | Key        | Key                | Content Rating         | Key             | **Deleted**        |
+| Release Date | Poster url | Part File          | Country                | Studio          | Duration           |
+| Studio       | Sort title | Part File Combined | Directors              | Summary         | Poster url         |
+| Summary      | Summary    | Part File Path     | Duration               | Title           | Release Date       |
+| Title        | Title      | Summary            | Last Viewed at         | Year            | Updated            |
+| Year         | Updated    | Title              | Release Date           |                 | Writers            |
+|              |            |                    | Roles                  |                 |                    |
 |              |            |                    | Tagline                |                 |                    |
 |              |            |                    | User Rating            |                 |                    |
 |              |            |                    | View Count             |                 |                    |
