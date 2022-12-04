@@ -21,7 +21,7 @@ We hope you enjoy using WebTools-NG :)
 
 ***
 
-Windows version of WebTools-NG is shown here, but all versions are similar:  
+Windows version of WebTools-NG is shown here, but all versions appear similar:  
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/WebTools-NG.png)
 
 ***
