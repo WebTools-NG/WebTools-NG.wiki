@@ -41,5 +41,5 @@ We welcome anyone that wishes to translate WebTools-NG into a new language, add 
 
 ***
 
-[[Back|ViewState]] | [[Next|Global Settings]]
+[[Back|Plex.tv]] | [[Next|Global Settings]]
 
