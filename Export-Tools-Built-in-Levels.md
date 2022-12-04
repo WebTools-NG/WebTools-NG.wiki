@@ -36,8 +36,8 @@ You may use these built-in levels to export your media data.
 | [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) |
 |              |            |                    | **Suggested Naming** | **Find Missing Episodes** |            |
 
-**Suggested Naming** = This is a special level that will output a list of suggested naming for your Movies.
-**Find Missing Episodes** = This is a special level used to Find Missing Episodes in your TV Show library.
+**Suggested Naming** = This is a special level that will output a list of suggested naming for your Movies.  
+**Find Missing Episodes** = This is a special level used to Find Missing Episodes in your TV Show library.  
 **Deleted** = When an item is deleted, but "Empty Trash" has not completed.
 
 ***
