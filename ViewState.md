@@ -22,4 +22,4 @@ Also note, that things like Play History will show the time the item was transfe
 
 ***
 
-[[Back|PlexSettings]] | [[Next|Language]]
+[[Back|PlexSettings]] | [[Next|Plex.tv]]
