@@ -22,7 +22,7 @@ You may use these built-in levels to export your media data.
 | **Level 2** | **Level 2** | **Level 2** | **Level 2** | **Level 2** | **Level 2** |
 | Media ID     | Added      | Added              | All of Level 1 +       | Audience Rating | All of Level 1 +   |
 | Rating       | Genre      | Duration           | Audience Rating        | Content Rating  | Added              |
-| Release Date | Media ID   | Media ID           | Country                | Media ID        | **_Deleted_**      |
+| Release Date | Media ID   | Media ID           | Country                | Media ID        | **Deleted**      |
 | Studio       | Poster url | Part File          | Directors              | Studio          | Duration           |
 | Summary      | Sort title | Part File Combined | Duration               | Summary         | Poster url         |
 | Title        | Summary    | Part File Path     | Last Viewed at         | Title           | Release Date       |
@@ -32,11 +32,11 @@ You may use these built-in levels to export your media data.
 |              |            |                    | User Rating            |                 |                    |
 |              |            |                    | View Count             |                 |                    |
 |              |            |                    | Writers                |                 |                    |
-| [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) |
-|              |            |                    | **_Suggested Naming_** |                 |                    |
+| [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) |
+|              |            |                    | **Suggested Naming** |                 |                    |
 
-**_Suggested Naming_** = This is a special level that will output a list of suggested naming for your Movies.  
-**_Deleted_** = When an item is deleted, but "Empty Trash" has not completed.
+**Suggested Naming** = This is a special level that will output a list of suggested naming for your Movies.  
+**Deleted** = When an item is deleted, but "Empty Trash" has not completed.
 
 ***
 
@@ -44,7 +44,7 @@ You may use these built-in levels to export your media data.
 
 You may use these built-in levels to export your playlist data.
 
-| Playlists Audio | Playlists Photo | Playlists Video | - | Playlist Info | Library Info |
+| Playlists Audio | Playlists Photo | Playlists Video | - | _Playlist Info_ | _Library Info_ |
 | :---: | :---: | :---: | :---: | :---: |:---: |
 | **Level 1** | **Level 1** | **Level 1** | - | **_Level All_** | **_Level All_** |
 | Added               | Added               | Added               | - | Added          | Agent              |
@@ -67,7 +67,7 @@ You may use these built-in levels to export your playlist data.
 | Part File Combined  | Year                | Tagline             | - |                | Type               |
 | Part File Path      |                     | Title               | - |                | Updated            |
 | Title               |                     | Year                | - |                |                    |
-| [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Playlists) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Playlists) | [_Level All_](https://github.com/WebTools-NG/WebTools-NG/wiki/Playlists) | - | **_Note_** | **_Note_** |
+| [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | [Level All](https://github.com/WebTools-NG/WebTools-NG/wiki/Fields) | - | **_Note_** | **_Note_** |
 
 **_Note_** = This export can not be customized
 
