@@ -30,7 +30,7 @@ From the `Select Media Library` drop down menu, select which library you wish to
 
 From the `Export Level` drop down menu, select the Export Level you wish to use.
 
-**Note:** _If you select `Suggest Naming` (as shown below), this will scrape the database you selected under **Default Id for suggested folder and filename for movies** in ExportTools Settings (icon, top right of page), for the filenames instead of the actual filenames you have used for your files. It is good practice to name your files the way they are suggested for the best chance of matching your files automatically._
+**Note:** _If you select `Suggest Naming` (as shown below), this will scrape the database you selected under **Default Id for suggested folder and filename for movies** in [[ExportTools Settings|ExportToolsSettings]] (icon, top right of page), for the filenames instead of the actual filenames you have used for your files. It is good practice to name your files the way they are suggested for the best chance of matching your files automatically._
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LevelSelect4.png)
 
