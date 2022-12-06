@@ -43,7 +43,7 @@ Close the dialogue to return to the Media list.
 
 ***
 
-You may also click on `Title` at the top of the Media list Title column to show the filter dialogue.
+You may also click on `Title` at the top of the Media list Title column to show the filter dialogue. Click on `Title` again to close the dialogue. 
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/MediaFilter.png)
 
