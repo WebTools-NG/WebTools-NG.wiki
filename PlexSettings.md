@@ -16,8 +16,6 @@ Before doing anything else, select which server you wish to work with from the s
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect.png)
 
-**Note:** _Some modules may not work as expected when selecting a server other than your own._
-
 ***
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings01c.png)
