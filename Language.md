@@ -26,12 +26,12 @@ We welcome anyone that wishes to translate WebTools-NG into a new language, add 
 ### First of all, to answer some questions:
 
 * **Where do I sign up?**
-  * You may sign up at POEdit translation site [here](https://poeditor.com/join/project?hash=yFjdfkDfup)
+  * You may sign up at <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="16" height="16" /> POEditor translation site [here](https://poeditor.com/join/project?hash=yFjdfkDfup)
 * **Where can I ask questions regarding my translation work?**
   * You may sign up for our Slack forum [here](https://join.slack.com/t/webtools-ng/shared_invite/zt-h4opzgkh-Ge_AA86xuxqoORnDxD3AwA)
 * **What's in it for me?**
   * You help your fellow countrymen use WebTools-NG more comfortably
-  * Your POEdit sign up name will be listed on the `About Us` page in WebTools-NG
+  * Your POEditor sign up name will be listed on the `About Us` page in WebTools-NG
 * **Any catches?**
   * Yes ;)
   * If after 14 days, you have not made any translations or otherwise contributed, you will be deleted, so only active translators will receive any credit
