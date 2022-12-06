@@ -14,8 +14,6 @@ Before you do anything else, make sure you have selected a server to work with. 
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect.png)
 
-**Note:** _Some modules may not work as expected when selecting a server other than your own._
-
 ***
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/04%20-%20Library%20Mapping-b.png)
