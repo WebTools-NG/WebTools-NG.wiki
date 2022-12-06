@@ -38,12 +38,6 @@ Also, be sure to check the Global Settings > [[Export Settings|ExportSettings]] 
 
 Visit the [[ExportTools|Export]] page for more details.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex-tv.png" width="32" height="32" /> Plex.tv module
-
-This module will show some details about those who share your Plex Media Server/s. There are no other settings or requirements to use this module.
-
-Visit the [[Plex.tv|Plex.tv]] page for more details.
-
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server module
 
 This module consists of a number of sub modules. You may select the sub-module you wish to use below the Plex Media Server option.
@@ -56,6 +50,12 @@ The currently available modules include:
 * [[View State Copy|ViewState]]
 
 Visit the [[Plex Media Server|PMS]] page for more details.
+
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex-tv.png" width="32" height="32" /> Plex.tv module
+
+This module will show some details about those who share your Plex Media Server/s. There are no other settings or requirements to use this module.
+
+Visit the [[Plex.tv|Plex.tv]] page for more details.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="32" height="32" /> Module Settings
 
