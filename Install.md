@@ -71,7 +71,7 @@ To find your Plex Token, see this page: [Finding a Plex authentication token](ht
 
 After installing WebTools-NG on your PC/Laptop, you may use the following method to open and log into your Plex account automatically.
 
-If you simply run the executable by double clicking on it, you'll be prompted for your plex.tv credentials, but as an alternative, you may open the program from the commandline/terminal and append the following to the command. This will open WebTools-NG without needing to enter a password.
+If you simply run the executable by double clicking on it, you'll be prompted for your plex.tv credentials, but as an alternative, you may open the program from the commandline/terminal and append the following to the command. This will open WebTools-NG without needing to enter a password or 2FA code.
 
 `X-Plex-Token=(Your_Plex_Token_Here)`
 
