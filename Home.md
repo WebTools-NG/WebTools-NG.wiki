@@ -17,7 +17,7 @@ Simply install WebTools-NG on your PC/Laptop. Open WebTools-NG and sign into you
 
 The menu on the right of this page, will allow you to explore WebTools-NG and all of it's functions and features.
 
-We hope you enjoy using WebTools-NG :)
+We hope you enjoy using WebTools-NG ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Smiley.png)
 
 ***
 
