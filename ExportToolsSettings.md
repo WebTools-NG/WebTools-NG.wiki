@@ -36,6 +36,8 @@ You may click on the Settings button in the top right corner of the ExportTools 
    * This option allows you to ignore the TV Show Specials when using 'Find Missing Episodes'
 * **Default Id for suggested folder and filename for movies**
    * This drop down menu will allow you to select which online database to use when suggesting file/folder names for your movies.
+* **Return to ExportTools**  
+This button will return you to the ExportTools module page.
 
 ***
 
