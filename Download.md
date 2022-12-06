@@ -61,6 +61,8 @@ Click on the Show Queue button to view your list of download items.
 
 * **Start Queue**  
 Click on this button to commence downloading of the item/s in your download queue
+* **Stop Queue**
+Click on this button to stop the downloading of your download queue
 * **Back to download**  
 Return to the Download module page, where you may continue to select items to download
 * **Up/Down Triangle buttons**  
