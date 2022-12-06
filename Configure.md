@@ -83,7 +83,7 @@ When opening the WebTools-NG program from the commandline, you may append the fo
 
 `X-Plex-Token=(Your_Plex_Token_Here)`
 
-to the command and that will open WebTools-NG without needing to enter a password.
+to the command and that will open WebTools-NG without needing to enter a password or 2FA code.
 
 **For Windows:** **E.G.** `Drive:\Path\WebTools-NG.exe X-Plex-Token=(Your_Plex_Token_Here)`
 
