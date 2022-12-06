@@ -68,7 +68,7 @@ Return to the Download module page, where you may continue to select items to do
 * **Up/Down Triangle buttons**  
 Clicking on a triangle, up or down, at the top of each column, will sort the list by that column in ascending or descending order
 * **Up and Down Arrow buttons**  
-You may click on these buttons to re-order your download queue
+You may click on these buttons to re-order the items in your download queue
 * **Garbage Can button**  
 Click on this button to remove the item from the queue
 * **i button**  
