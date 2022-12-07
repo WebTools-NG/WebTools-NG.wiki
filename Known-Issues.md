@@ -25,6 +25,11 @@ Here we list all known issues with WebTools-NG.
   * See the [[Hints & Tips & Videos|Tips]] page for details on importing a .csv file into Microsoft Excel.  
 See the [Hints & Tips & Videos](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) page for details on setting the Default Column Separator for Microsoft Excel in Windows 10.
 
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Download.png" width="32" height="32" /> Download module
+
+* **Stalled progress**
+  * After entering the Download module page, you may be faced with a stalled progress bar and an endless spinning circle. See the [[Troubleshooting|Troubleshooting]] page for some tips on resolving this issue.
+
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools
 
 * **Exporting to .xlsx**
