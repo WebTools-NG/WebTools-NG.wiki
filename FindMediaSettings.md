@@ -2,7 +2,7 @@
 
 You may click on the settings button in the top right corner of the Find Media page and adjust the following settings.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-03b.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-03c.png)
 
 * **Note: \* Click here for general settings regarding export \***
    * This link will take you to the Global Settings > [[Export Settings|ExportSettings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the Find Media Settings page.
