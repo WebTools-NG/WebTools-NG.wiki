@@ -2,7 +2,7 @@
 
 Here, you configure various settings regarding the export of your data.
 
-If you have not configured the `Select Export Directory`, you will be presented with a friendly warning message:
+If you have not configured the `Select Export Directory` setting, you will be presented with a friendly warning message:
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/NoDownloadFolder-01.png)
 
