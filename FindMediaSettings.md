@@ -14,7 +14,7 @@ You may click on the settings button in the top right corner of the Find Media p
    * This option allows you to enter a list of folder paths, separated by a comma, that should be skipped when comparing  your local directories and the Plex Media Server database.
 * **Ignore Hidden file/directories on Linux/Mac**
    * This option lets WebTools-NG ignore hidden system files and folders on Linux and Mac operating systems.
-* **Reset to module standard**
+* **Reset to module defaults**
    * Clicking on this button will reset the values on the settings page only, to their defaults. This does not effect any other settings within WebTools-NG.
 * **Save & Return**
    * Clicking on this button will save any changes you have made and will then return you to the Find Media module page.
