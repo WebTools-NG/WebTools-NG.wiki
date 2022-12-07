@@ -19,6 +19,8 @@ You may click on the settings button in the top right corner of the Find Media p
 * **Save & Return**
    * Clicking on this button will save any changes you have made and will then return you to the Find Media module page.
 
+**Note:** _After making any changes to the settings here, please close and restart WebTools-NG, thanks._
+
 ***
 
 Do NOT forget to configure the Export settings on the Global Settings -> [[Export Settings|ExportSettings]] page.  
