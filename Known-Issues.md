@@ -29,6 +29,7 @@ See the [Hints & Tips & Videos](https://github.com/WebTools-NG/WebTools-NG/wiki/
 
 * **Stalled progress**
   * After entering the Download module page, you may be faced with a stalled progress bar and an endless spinning circle. See the [[Troubleshooting|Troubleshooting]] page for some tips on resolving this issue.
+  * You should also exercise some patience, as this may only be a temporary situation.
 
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools
 
