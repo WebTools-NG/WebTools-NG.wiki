@@ -4,9 +4,9 @@ You may click on the settings button in the top right corner of the Find Media p
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-03b.png)
 
-* **Note: Click here for general settings regarding export**
+* **Note: \* Click here for general settings regarding export \***
    * This link will take you to the Global Settings > [[Export Settings|ExportSettings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the Find Media Settings page.
-* **Note: Click here for general settings regarding Library Mapping**
+* **Note: \* Click here for general settings regarding Library Mapping \***
    * This link will take you to the Global Settings > [[Library Mapping|LibraryMap]] page so you may change the Library Mapping settings there. The `Return` button on the Library Mapping page will return you to the Find Media Settings page.
 * **Comma separated file extensions to look for**
    * This option allows you to set the specific file extensions to look for when comparing your local folder/directory with your Plex Media Server database.
