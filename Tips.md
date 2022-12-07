@@ -1,10 +1,16 @@
 # ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Hints & Tips & Videos
 
-### To find missing files from your Plex Media Server libraries or your file system, use the [[Find Media|FindMedia]] module.
+The first thing you should always do, is make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect-01.png)
 
 ***
 
-### To find missing episodes from your Plex Media Server TV Show libraries, use the [[Find Missing Episodes|FindMissingEpisodes]] feature of the ExportTools module.
+To find missing files from your Plex Media Server libraries or your file system, use the [[Find Media|FindMedia]] module.
+
+***
+
+To find missing episodes from your Plex Media Server TV Show libraries, use the [[Find Missing Episodes|FindMissingEpisodes]] feature of the ExportTools module.
 
 ***
 
