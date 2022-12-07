@@ -30,10 +30,6 @@ This is handy for diagnosing problems with your Plex library or if you simply wa
 
 It may show missing files, mis-identified files or any number of other data that may be useful in checking the health of your Plex library and it's media.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex-tv.png" width="32" height="32" /> Plex.tv module
-
-The Plex.tv module allows you to discover some details about the people you share your server/s with.
-
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server module
 The Plex Media Server module is a landing page for several sub-modules including:
 
@@ -43,6 +39,10 @@ The Plex Media Server module is a landing page for several sub-modules including
 * [[View State Copy|ViewState]]
 
 You may select the sub-module you wish to use from the menu on the left of the window, below the Plex Media Server module.
+
+## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex-tv.png" width="32" height="32" /> Plex.TV module
+
+The Plex.TV module allows you to discover some details about the people you share your server/s with.
 
 ***
 
