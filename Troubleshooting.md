@@ -27,6 +27,8 @@ You may also try adjusting the `Timeout when downloading` setting on the [[Downl
 Last but least, close WebTools-NG and then reopen the program. Fingers crossed, the transfer will proceed as expected.
 
 If any of the methods above fail, then you should check your network connection. Always try rebooting the modem/router and all devices connected to it, including any wireless connections, first.
+
+You should also exercise some patience, as this may only be a temporary situation.
  
 ## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Microsoft%20Excel.png" width="32" height="32" /> Microsoft Excel
 
