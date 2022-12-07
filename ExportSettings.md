@@ -1,8 +1,12 @@
 # <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Export Settings
 
+Here, you configure various settings regarding the export of your data.
+
 If you have not configured the `Select Export Directory`, you will be presented with a friendly warning message:
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/NoDownloadFolder.png)
+
+The message will no longer display once you have configured the `Select Export Directory` setting.
 
 ***
 
