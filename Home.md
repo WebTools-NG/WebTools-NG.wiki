@@ -22,7 +22,7 @@ We hope you enjoy using WebTools-NG ![](https://github.com/WebTools-NG/WebTools-
 ***
 
 Windows version of WebTools-NG is shown here, but all versions appear similar:  
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/WebTools-NG-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/WebTools-NG-02.png)
 
 ***
 
