@@ -25,8 +25,8 @@ You may click on the settings button in the top right corner of the Find Media p
 
 ***
 
-Do NOT forget to configure the Export settings on the Global Settings -> [[Export Settings|ExportSettings]] page.  
-Do NOT forget to configure the Library Mapping settings on the Global Settings -> [[Library Mapping|LibraryMap]] page.
+Please do NOT forget to configure the Export settings on the Global Settings -> [[Export Settings|ExportSettings]] page.  
+Please do NOT forget to configure the Library Mapping settings on the Global Settings -> [[Library Mapping|LibraryMap]] page.
 
 ***
 
