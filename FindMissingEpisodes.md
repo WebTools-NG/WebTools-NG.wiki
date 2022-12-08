@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools - Find Missing Episodes
+# ExportTools - Find Missing Episodes
 
 **Note:** _From v1.1.0 onwards, you are now able to find missing TV Show episodes using ExportTools._
 
