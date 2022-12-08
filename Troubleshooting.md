@@ -20,7 +20,7 @@ Before you proceed, make sure you have selected a server to work with. Most oper
 
 After entering the Download module page, you may be faced with a progress bar that stops advancing with an endless spinning arrow. When faced with this situation, sometimes it is advantageous to click on another module link in the menu and then return to the Download module.
 
-You may also try adjusting the `Timeout when downloading` setting on the [[Download Settings|DownloadSettings]] page.
+You may also try adjusting the `Timeout when downloading` setting on the [[Download Settings|Download Settings]] page.
 
 Last but least, close WebTools-NG and then reopen the program. Fingers crossed, the transfer will proceed as expected.
 
