@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Language%20Settings%20Logo.png" width="32" height="32" /> Language
+# Language
 
 On the language tab, you are able to select your preferred language from the drop down menu located at the top of the panel.
 
