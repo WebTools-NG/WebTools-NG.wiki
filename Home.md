@@ -34,4 +34,4 @@ WebTools-NG may be configured to use many different languages, thanks to the man
 
 ***
 
-[[Next|About]]
+[[Next|About WebTools_NG]]
