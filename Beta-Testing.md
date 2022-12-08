@@ -1,6 +1,6 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Beta Testing
+# Beta Testing
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Beta.png" width="32" height="32" /> Beta testing program
+## Beta testing program
 
 Yes, we do have a Beta testing program, and that's your chance to not only try out the bleeding edge of WebTools-NG, but also help us help the Plex community as a whole.
 Besides that, you as a Beta tester also engage directly with the developers of WebTools-NG, so if something is on your mind regarding WebTools-NG, then this is indeed the place to be.
