@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> Export Tools - All Built-in Levels
+# ExportTools - All Built-in Levels
 
 ## Built-in Levels for Media
 
