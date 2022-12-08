@@ -1,16 +1,14 @@
-# ExportTools module
-
 The ExportTools module allows you to export any or all of the information about your media into an .xlsx and/or .csv file.
 
-To customise the data output by ExportTools, click on ExportTools, then [[Custom Levels|CustomLevels]] (displayed under the ExportTools menu item), to create any Custom Levels you may wish to use to export your media information with.
+To customise the data output by ExportTools, click on ExportTools, then [[Custom Levels|Custom Levels]] (displayed under the ExportTools menu item), to create any Custom Levels you may wish to use to export your media information with.
 
 See the [[Hints & Tips & Videos|Tips]] page for more details on creating a Custom Level etc...
 
 ***
 
-Please check the [[ExportTools module Settings|ExportToolsSettings]] and the Global-Settings > [[Export Settings|ExportSettings]] page and make sure you have configured them correctly.
+Please check the [[ExportTools module Settings|ExportTools Settings]] and the Global-Settings > [[Export Settings|Export Settings]] page and make sure you have configured them correctly.
 
-To use ExportTools to Find Missing Episodes, see the [[Find Missing Episodes|FindMissingEpisodes]] page.
+To use ExportTools to Find Missing Episodes, see the [[Find Missing Episodes|Find Missing Episodes]] page.
 
 ***
 
@@ -30,7 +28,7 @@ From the `Select Media Library` drop down menu, select which library you wish to
 
 From the `Export Level` drop down menu, select the Export Level you wish to use.
 
-**Note:** _If you select `Suggest Naming` (as shown below), this will scrape the database you selected under **Default Id for suggested folder and filename for movies** in [[ExportTools Settings|ExportToolsSettings]] (icon, top right of page), for the filenames instead of the actual filenames you have used for your files. It is good practice to name your files the way they are suggested for the best chance of matching your files automatically._
+**Note:** _If you select `Suggest Naming` (as shown below), this will scrape the database you selected under **Default Id for suggested folder and filename for movies** in [[ExportTools Settings|ExportTools Settings]] (icon, top right of page), for the filenames instead of the actual filenames you have used for your files. It is good practice to name your files the way they are suggested for the best chance of matching your files automatically._
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LevelSelect4.png)
 
@@ -56,4 +54,4 @@ _If you select the `Sub Type` to be Playlists, then you are not able to select a
 
 ***
 
-[[Back|DownloadSettings]] | [[Next|ExportToolsSettings]]
+[[Back|Download Settings]] | [[Next|ExportTools Settings]]
