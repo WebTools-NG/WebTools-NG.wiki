@@ -1,5 +1,3 @@
-# Plex.TV module
-
 The Plex.TV module allows you to identify anyone you have shared your Plex Media Server/s with.
 
 Simply select the users name from the `Select User` drop down menu and you will be presented with the details of that user.
