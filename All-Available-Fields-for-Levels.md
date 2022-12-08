@@ -1,5 +1,3 @@
-# ExportTools - Available Fields for Levels
-
 ### These are the fields that the ExportTools module handles for Audio, Movies, Photo and TV
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png) ..... This means the field is NOT available for the type of export  
