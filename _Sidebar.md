@@ -2,7 +2,7 @@
 * [[Home|Home]]
 * [[About WebTools-NG|About WebTools NG]]
 * [[Installing WebTools-NG|Installing WebTools NG]]
-* [[Configure WebTools-NG|Configure WebTools_NG]]
+* [[Configure WebTools-NG|Configure WebTools NG]]
 
 ### Menus
 * [[File Menu|File Menu]]
