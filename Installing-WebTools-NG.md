@@ -123,4 +123,4 @@ To find your Plex Token, see this page: [Finding a Plex authentication token](ht
 
 ***
 
-[[Back|About WebTools_NG]] | [[Next|Configure WebTools_NG]]
+[[Back|About WebTools NG]] | [[Next|Configure WebTools NG]]
