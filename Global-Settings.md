@@ -11,7 +11,7 @@ On the Global Settings tab, you are able to select from a number of settings gro
 * **[[PMS Settings|PMS Settings]]**
    * This area allows you to set the settings for the Plex Media Server module.
 
-* **[[Library Mapping|Library Map]]**
+* **[[Library Mapping|Library Mapping]]**
    * This area allows you to set the local directory/folder list for your Libraries.
 
 * **Factory Reset**
