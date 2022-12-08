@@ -24,13 +24,13 @@ You may click on the settings button in the top right corner of the Find Media p
 ***
 
 Please do NOT forget to configure the Export settings on the Global Settings -> [[Export Settings|Export Settings]] page.  
-Please do NOT forget to configure the Library Mapping settings on the Global Settings -> [[Library Mapping|Library Map]] page.
+Please do NOT forget to configure the Library Mapping settings on the Global Settings -> [[Library Mapping|Library Mapping]] page.
 
 ***
 
-See the [[Hints & Tips & Videos|Tips]] page for details on creating a custom level and exporting Art & Posters from a Movies library.  
-See the [[Hints & Tips & Videos|Tips]] page for details on importing a .csv file into Microsoft Excel.  
-See the [[Hints & Tips & Videos|Tips]] page for details on setting the Default Column Separator for Microsoft Excel in Windows 10.
+See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for details on creating a custom level and exporting Art & Posters from a Movies library.  
+See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for details on importing a .csv file into Microsoft Excel.  
+See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for details on setting the Default Column Separator for Microsoft Excel in Windows 10.
 
 ***
 
