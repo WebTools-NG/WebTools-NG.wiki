@@ -1,4 +1,5 @@
-# ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) About WebTools-NG
+# About WebTools-NG
+
 
 **WebTools-NG** is a standalone program for desktop PC's and Laptops running **Windows**, **Linux** or **Mac**.
 
@@ -18,19 +19,20 @@ WebTools-NG contains several handy modules that will assist you in maintaining a
 
 The Tool modules that are currently available in WebTools-NG include the following:
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Download.png" width="32" height="32" /> Download module
+## Download module
+
 The Download module allows you to download media from any server that is shared with you, without transcoding the file/s at all.
 
 The server owner MUST grant you download rights and you will need to have an active Plex Pass in order to use this module.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="32" height="32" /> ExportTools module
+## ExportTools module
 ExportTools allows you to output a .csv and/or .xlsx file that contains a full list of your selected Plex library contents.
 
 This is handy for diagnosing problems with your Plex library or if you simply want to see what information Plex holds about your media.
 
 It may show missing files, mis-identified files or any number of other data that may be useful in checking the health of your Plex library and it's media.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="32" height="32" /> Plex Media Server module
+## Plex Media Server module
 The Plex Media Server module is a landing page for several sub-modules including:
 
 * [[Butler Scheduled Tasks|ButlerTasks]]
@@ -40,7 +42,7 @@ The Plex Media Server module is a landing page for several sub-modules including
 
 You may select the sub-module you wish to use from the menu on the left of the window, below the Plex Media Server module.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex-tv.png" width="32" height="32" /> Plex.TV module
+## Plex.TV module
 
 The Plex.TV module allows you to discover some details about the people you share your server/s with.
 
