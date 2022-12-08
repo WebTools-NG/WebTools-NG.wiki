@@ -7,7 +7,7 @@ Simply select the users name from the `Select User` drop down menu and you will 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex.TV/Plex-tvSettings-e.png)
 
 * **Note: \* Click here for general settings regarding export \***  
-  * Click on this link to take you to the Gloabl Settings > [[Export Settings|ExportSettings]] page
+  * Click on this link to take you to the Gloabl Settings > [[Export Settings|Export Settings]] page
 * **Export user to CSV**
   * Click on this button to save the users details to a .csv/.xlsx file
 * **Export all users to CSV**
@@ -21,4 +21,4 @@ See the [[Hints & Tips & Videos|Tips]] page for details on setting the Default C
 
 ***
 
-[[Back|ViewState]] | [[Next|Language]]
+[[Back|View State Copy]] | [[Next|Language]]
