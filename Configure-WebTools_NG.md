@@ -40,10 +40,10 @@ This module consists of a number of sub modules. You may select the sub-module y
 
 The currently available modules include:
 
-* [[Butler Scheduled Tasks|ButlerTasks]]
-* [[Find Media|FindMedia]]
-* [[Server Settings|PlexSettings]] (For advanced users only!)
-* [[View State Copy|ViewState]]
+* [[Butler Scheduled Tasks|Butler Tasks]]
+* [[Find Media|Find Media]]
+* [[Server Settings|Plex Settings]] (For advanced users only!)
+* [[View State Copy|View State Copy]]
 
 Visit the [[Plex Media Server|PMS]] page for more details.
 
@@ -51,7 +51,7 @@ Visit the [[Plex Media Server|PMS]] page for more details.
 
 This module will show some details about those who share your Plex Media Server/s. There are no other settings or requirements to use this module.
 
-Visit the [[Plex.tv|Plex.tv]] page for more details.
+Visit the [[Plex.tv|Plex.TV]] page for more details.
 
 ## Module Settings
 
@@ -66,10 +66,10 @@ Roll your mouse pointer over this icon or tap on the icon, for some information 
 On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially if/when you need to troubleshoot WebTools-NG.
 
 Other Settings found in Global Settings include:  
-* [[General Settings|GeneralSettings]]
-* [[Export Settings|ExportSettings]]
-* [[PMS Settings|PMSSettings]]  
-* [[Library Mapping|LibraryMap]]
+* [[General Settings|General Settings]]
+* [[Export Settings|Export Settings]]
+* [[PMS Settings|PMS Settings]]  
+* [[Library Mapping|Library Map]]
 
 Visit the [[Global Settings|Global Settings]] page for more details.
 
