@@ -21,7 +21,7 @@ To create a custom level of your very own, follow the steps below:
    * When you are done selecting the custom fields and you have your Custom Level selected in the `Custom Level` drop down menu, click on the `Save Level` button.
 * **ExportTools**
    * Click on the ExportTools button on the top left of the window and then, `Select Export Type`, `Select Sub Type`, `Select Media Library` and select your custom level from the `Export Level` drop down menu and click on the `Export Media` button.
-   * You should now have an .xlsx and/or .csv file in your selected output directory (configured in [[Global Settings|Global-Settings]] > [[Export Settings|ExportSettings]]), that is filled only with your custom fields.
+   * You should now have an .xlsx and/or .csv file in your selected output directory (configured in [[Global Settings|Global Settings]] > [[Export Settings|ExportTool Settings]]), that is filled only with your custom fields.
 
 ***
 
@@ -47,4 +47,4 @@ See the [[Hints & Tips & Videos|Tips]] page for details on importing a .csv file
 
 ***
 
-[[Back|ExportToolsSettings]] | [[Next|FindMissingEpisodes]] 
+[[Back|ExportTools Settings]] | [[Next|Find Missing Episodes]] 
