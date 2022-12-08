@@ -1,5 +1,3 @@
-# Language
-
 On the language tab, you are able to select your preferred language from the drop down menu located at the top of the panel.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/LanguageMenuDropDown.png)
@@ -41,5 +39,5 @@ We welcome anyone that wishes to translate WebTools-NG into a new language, add 
 
 ***
 
-[[Back|Plex.tv]] | [[Next|Global Settings]]
+[[Back|Plex.TV]] | [[Next|Global Settings]]
 
