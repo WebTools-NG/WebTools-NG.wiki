@@ -1,5 +1,3 @@
-# View Menu
-
 The View Menu contains a number of options to control the WebTools-NG window display size and allow you to refresh/reload the window.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ViewMenu.png)
