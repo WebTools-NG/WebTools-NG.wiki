@@ -1,3 +1,7 @@
+Custom Levels are used to provide you with a means of customizing the output of your data. You may include or exclude any of the various fields in your .csv/.xlsx file.
+
+See [[All Available Fields for Levels|All Available Fields for Levels]] for a list of available fields for the type of export you intend to output. 
+
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/CustomLevels6.png)
 
 To create a custom level of your very own, follow the steps below:
