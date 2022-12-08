@@ -14,7 +14,7 @@
 * [[Download|Download]]
     * [[Download Settings|DownloadSettings]]
 * [[ExportTools|Export]]
-    * [[ExportTools Settings|ExportToolsSettings]]
+    * [[ExportTools Settings|ExportTools Settings]]
     * [[Custom Levels|CustomLevels]]
       * [[All Built-in Levels|ExportTools-Built-in-Levels]]
       * [[All Available Fields for Levels|Fields]]
