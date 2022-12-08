@@ -16,7 +16,7 @@ To create a custom level of your very own, follow the steps below:
    * Click and hold the left mouse button on your selected field and drag it to the `Custom fields` box on the right.
    * Repeat for all of the fields that you wish to include in your custom level.
    * You may left click on a field in the `Custom fields` box and drag it back to the `Available fields` box to remove an unwanted field.
-   * When selecting the `Export Posters` or `Export Art` fields, please make sure you have configured the poster or art dimensions on the [ExportTools settings](https://github.com/WebTools-NG/WebTools-NG/wiki/Export#head1234) page.
+   * When selecting the `Export Posters` or `Export Art` fields, please make sure you have configured the poster or art dimensions on the [[ExportTools Settings|ExportTools Settings]] page.
 * **Save Level**
    * When you are done selecting the custom fields and you have your Custom Level selected in the `Custom Level` drop down menu, click on the `Save Level` button.
 * **ExportTools**
