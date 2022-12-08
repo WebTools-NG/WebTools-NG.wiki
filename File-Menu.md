@@ -1,5 +1,3 @@
-# File Menu
-
 In the File Menu, you will find two important options.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/FileMenu.png)
