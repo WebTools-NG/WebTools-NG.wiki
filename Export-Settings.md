@@ -41,7 +41,7 @@ See the [[Hints & Tips & Videos|Tips]] page for details on importing a .csv file
 
 ***
 
-[[Back|GeneralSettings]] | [[Next|PMSSettings]]
+[[Back|General Settings]] | [[Next|PMS Settings]]
 
 
 
