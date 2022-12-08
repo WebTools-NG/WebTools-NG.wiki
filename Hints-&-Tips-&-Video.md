@@ -1,16 +1,14 @@
-# Hints & Tips & Videos
-
 The first thing you should always do, is make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect-01.png)
 
 ***
 
-### To find missing files from your Plex Media Server libraries or your file system, use the [[Find Media|FindMedia]] module.
+### To find missing files from your Plex Media Server libraries or your file system, use the [[Find Media|Find Media]] module.
 
 ***
 
-### To find missing episodes from your Plex Media Server TV Show libraries, use the [[Find Missing Episodes|FindMissingEpisodes]] feature of the ExportTools module.
+### To find missing episodes from your Plex Media Server TV Show libraries, use the [[Find Missing Episodes|Find Missing Episodes]] feature of the ExportTools module.
 
 ***
 
@@ -104,7 +102,7 @@ This may also work for Open Office etc. (not tested).
    * In the `Region` dialogue, click on the `Additional Settings` button (bottom right of the dialogue).
    * Type a new separator in the `List separator:` box. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
    * Click `OK` twice and close the `Control Panel`.
-   * Open WebTools-NG and click on Global Settings > [[Export Settings|ExportSettings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
+   * Open WebTools-NG and click on Global Settings > [[Export Settings|Export Settings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
 
 **Alternative way to get to the Region settings in Windows 10:**
    * Click on `Start Menu` button
@@ -117,8 +115,8 @@ This may also work for Open Office etc. (not tested).
    * Type a new separator in the `List separator:` box. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
    * Click on OK.
    * Close all open windows.
-   * Open WebTools-NG and click on Global Settings > [[Export Settings|ExportSettings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
+   * Open WebTools-NG and click on Global Settings > [[Export Settings|Export Settings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
 
 ***
 
-[[Back|Global-Settings]] | [[Next|Troubleshooting]]
+[[Back|Global Settings]] | [[Next|Troubleshooting]]
