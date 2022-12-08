@@ -38,5 +38,5 @@ This is an ongoing list of questions we get frequently.
 
 ***
 
-[[Back|Known Issues]] | [[Next|Translator]]
+[[Back|Known Issues]] | [[Next|Translating WebTools NG]]
 
