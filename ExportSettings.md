@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Export Settings
+# Export Settings
 
 Here, you configure various settings regarding the export of your data.
 
