@@ -57,7 +57,7 @@ Visit the [[Plex.tv|Plex.tv]] page for more details.
 
 ## Module Settings
 
-Look for this icon in the top right corner of a module page. You may click on this icon to adjust various settings for the module in question. You should always check the settings before using any module.
+Look for the settings icon in the top right corner of a module page. You may click on this icon to adjust various settings for the module in question. You should always check the settings before using any module.
 
 ## Tool Tips
 
