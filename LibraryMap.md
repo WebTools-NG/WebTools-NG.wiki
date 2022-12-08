@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> Library Mapping
+# Library Mapping
 
 Library Mapping allows you to select the library you wish to work with when using the Find Media module and allows WebTools-NG to read the configured folder/directory path directly from your Plex Media Server device.
 
