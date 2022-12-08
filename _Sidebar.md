@@ -12,7 +12,7 @@
 
 ### Tools
 * [[Download|Download]]
-    * [[Download Settings|DownloadSettings]]
+    * [[Download Settings|Download Settings]]
 * [[ExportTools|Export]]
     * [[ExportTools Settings|ExportTools Settings]]
     * [[Custom Levels|Custom Levels]]
