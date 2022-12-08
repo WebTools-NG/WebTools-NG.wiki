@@ -30,4 +30,4 @@ The changes made to your library paths should be retained for any subsequent use
 
 ***
 
-[[Back|PMS Settings]] | [[Next|Tips]]
+[[Back|PMS Settings]] | [[Next|Hints, Tips and Videos]]
