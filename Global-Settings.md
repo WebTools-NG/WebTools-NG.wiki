@@ -7,7 +7,7 @@ On the Global Settings tab, you are able to select from a number of settings gro
 * **[[General Settings|GeneralSettings]]**
    * This area allows you to set the global settings for the WebTools-NG program.
 
-* **[[Export Settings|ExportSettings]]**
+* **[[Export Settings|Export Settings]]**
    * This area allows you to set the settings for all modules that produce an export file.
 
 * **[[PMS Settings|PMSSettings]]**
