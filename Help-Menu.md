@@ -1,8 +1,8 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Help Menu
+# Help Menu
 
 This menu contains a number of options for reaching out and getting help with WebTools-NG.
 
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/HelpMenu5.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/HelpMenu5.png)
 
 * **Forums**
    * This option will take you to the WebTools-NG page on the Plex forums.
