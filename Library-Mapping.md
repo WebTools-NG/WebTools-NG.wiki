@@ -1,5 +1,3 @@
-# Library Mapping
-
 Library Mapping allows you to select the library you wish to work with when using the Find Media module and allows WebTools-NG to read the configured folder/directory path directly from your Plex Media Server device.
 
 The local file/directory path will then be compared to the Plex Media Server database in order to locate any missing files that may exist between the local folder/directory and the PMS database.
@@ -32,4 +30,4 @@ The changes made to your library paths should be retained for any subsequent use
 
 ***
 
-[[Back|PMSSettings]] | [[Next|Tips]]
+[[Back|PMS Settings]] | [[Next|Tips]]
