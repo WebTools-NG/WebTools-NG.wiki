@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="48" height="48" /> Plex Media Server - Server Settings module
+# Plex Media Server - Server Settings module
 
 ### Warning: _use of this module is advised for advanced users only!_
 
