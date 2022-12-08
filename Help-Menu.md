@@ -1,5 +1,3 @@
-# Help Menu
-
 This menu contains a number of options for reaching out and getting help with WebTools-NG.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/HelpMenu5.png)
