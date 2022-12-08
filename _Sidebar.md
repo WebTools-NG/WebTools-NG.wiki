@@ -32,7 +32,7 @@
 * [[Language|Language]]
 * [[Global Settings|Global Settings]]
     * [[General Settings|GeneralSettings]]
-    * [[Export Settings|ExportSettings]]
+    * [[Export Settings|Export Settings]]
     * [[PMS Settings|PMSSettings]]
     * [[Library Mapping|LibraryMap]]
 
