@@ -32,7 +32,7 @@ The ExportTools module has a number of important settings that you should select
 
 Also, be sure to check the Global Settings > [[Export Settings|Export Settings]] page, for further settings.
 
-Visit the [[ExportTools|Export]] page for more details.
+Visit the [[ExportTools|ExportTools]] page for more details.
 
 ## Plex Media Server module
 
@@ -40,12 +40,12 @@ This module consists of a number of sub modules. You may select the sub-module y
 
 The currently available modules include:
 
-* [[Butler Scheduled Tasks|Butler Tasks]]
+* [[Butler Scheduled Tasks|Butler Scheduled Tasks]]
 * [[Find Media|Find Media]]
-* [[Server Settings|Plex Settings]] (For advanced users only!)
+* [[Server Settings|Server Settings]] (For advanced users only!)
 * [[View State Copy|View State Copy]]
 
-Visit the [[Plex Media Server|PMS]] page for more details.
+Visit the [[Plex Media Server|Plex Media server]] page for more details.
 
 ## Plex.tv module
 
@@ -69,7 +69,7 @@ Other Settings found in Global Settings include:
 * [[General Settings|General Settings]]
 * [[Export Settings|Export Settings]]
 * [[PMS Settings|PMS Settings]]  
-* [[Library Mapping|Library Map]]
+* [[Library Mapping|Library Mapping]]
 
 Visit the [[Global Settings|Global Settings]] page for more details.
 
@@ -91,4 +91,4 @@ If you have the time, please consider signing up for [[Beta Testing|Beta Testing
 
 ***
 
-[[Back|Installing WebTools_NG]] | [[Next|File Menu]]
+[[Back|Installing WebTools NG]] | [[Next|File Menu]]
