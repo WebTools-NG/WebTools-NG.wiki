@@ -30,4 +30,4 @@ Check the .csv and/or .xlsx file to see the list of missing files.
 
 ***
 
-[[Back|Butler Scheduled Tasks]] | [[Next|Find Media Settings]] 
+[[Back|Butler Scheduled Tasks]] | [[Next|Server Settings]] 
