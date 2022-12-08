@@ -1,5 +1,3 @@
-# Plex Media Server - View State Copy module
-
 To access the module, click on Plex Media Server, then click on `View State Copy` below it.
 
 Before doing anything else, select which server you wish to work with from the server selector drop down menu.
@@ -20,4 +18,4 @@ Also note, that things like Play History will show the time the item was transfe
 
 ***
 
-[[Back|PlexSettings]] | [[Next|Plex.tv]]
+[[Back|Server Settings]] | [[Next|Plex.TV]]
