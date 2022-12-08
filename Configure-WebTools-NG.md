@@ -51,7 +51,7 @@ Visit the [[Plex Media Server|Plex Media server]] page for more details.
 
 This module will show some details about those who share your Plex Media Server/s. There are no other settings or requirements to use this module.
 
-Visit the [[Plex.tv|Plex.TV]] page for more details.
+Visit the [[Plex.TV|Plex.TV]] page for more details.
 
 ## Module Settings
 
