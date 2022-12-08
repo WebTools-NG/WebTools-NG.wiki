@@ -31,7 +31,7 @@
 ### Options
 * [[Language|Language]]
 * [[Global Settings|Global Settings]]
-    * [[General Settings|GeneralSettings]]
+    * [[General Settings|General Settings]]
     * [[Export Settings|Export Settings]]
     * [[PMS Settings|PMSSettings]]
     * [[Library Mapping|LibraryMap]]
