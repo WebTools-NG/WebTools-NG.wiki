@@ -34,7 +34,7 @@
     * [[General Settings|General Settings]]
     * [[Export Settings|Export Settings]]
     * [[PMS Settings|PMS Settings]]
-    * [[Library Mapping|LibraryMap]]
+    * [[Library Mapping|Library Mapping]]
 
 ### Help
 * [[Hints & Tips & Videos|Tips]]
