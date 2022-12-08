@@ -23,7 +23,7 @@ In order to use the Find Missing Episodes function, you need to make the selecti
 
 After making the above selections, click on the Export Media button. The status of the export will be displayed in the Status: box shown above.
 
-A .csv and/or .xlsx file will be output to the export folder you specified in Global Settings > [[Export Settings|ExportSettings]].
+A .csv and/or .xlsx file will be output to the export folder you specified in Global Settings > [[Export Settings|Export Settings]].
 
 The .csv and/or .xlsx file/s will contain a list of the TV Shows in your library along with various information held by your Plex Media Server and information held at the TMDB and/or TVDB for each of the series you have in your library.
 
