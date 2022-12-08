@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="48" height="48" /> Plex Media Server - Server Settings List
+# Plex Media Server - Server Settings List
 
 This page outlines the various settings in Plex Media Server and their use.
 
