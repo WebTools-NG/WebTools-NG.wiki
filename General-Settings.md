@@ -1,6 +1,8 @@
 The General Settings page allows you to set various parameters that control the WebTools-NG program.
 The various settings are explained below.
 
+***
+
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/01%20-%20General%20Settings-d.png)
 
 * **What file log level to use (Change only if asked by the devs)**
