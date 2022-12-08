@@ -1,10 +1,10 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools - Settings
+# ExportTools - Settings
 
 ***
 To access the module settings, click on ExportTools, then click on Settings below it.
 ***
 
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ExportSettings10.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ExportSettings10.png)
 
 * **Delimiter for multiple info in same field**
    * Choose the delimiter you wish to use to separate the information in the same column within the .xlsx or .csv file. This should be different from the column delimiter, otherwise some strange sorting may occur in MS Excel etc.
