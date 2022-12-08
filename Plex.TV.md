@@ -2,6 +2,8 @@ The Plex.TV module allows you to identify anyone you have shared your Plex Media
 
 Simply select the users name from the `Select User` drop down menu and you will be presented with the details of that user.
 
+***
+
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex.TV/Plex-tvSettings-e.png)
 
 * **Note: \* Click here for general settings regarding export \***  
