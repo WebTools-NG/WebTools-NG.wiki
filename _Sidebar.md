@@ -20,7 +20,7 @@
       * [[All Available Fields for Levels|All Available Fields for Levels]]
       * [[All Available Fields for Playlists|All Available Fields For Playlists]]
     * [[Find Missing Episodes|Find Missing Episodes]]
-* [[Plex Media Server|PMS]]
+* [[Plex Media Server|Plex Media Server]]
     * [[Butler Scheduled Tasks|Butler Tasks]]
     * [[Find Media|FindMedia]]
       * [[Find Media Settings|FindMediaSettings]]
