@@ -57,4 +57,4 @@ _You may use a workaround to log you in automatically without entering your pass
 
 ***
 
-[[Back|Home]] | [[Next|Install]]
+[[Back|Home]] | [[Next|Installing WebTools_NG]]
