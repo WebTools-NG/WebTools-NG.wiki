@@ -48,7 +48,7 @@ See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for details on se
   * The Library selection will output the definitions of your Libraries and NOT their contents.
 
 * **Outputting Posters and/or Art**
-  * If you choose to output Art and/or Posters, make sure you select at least the Title field to export as well. Also, in [[ExportTools|Export]] Settings, make sure you enter the width and height separated by an asterix `*` like so: **400*600**.
+  * If you choose to output Art and/or Posters, make sure you select at least the Title field to export as well. Also, in [[ExportTools Settings|ExportTools Settings]], make sure you enter the width and height separated by an asterix `*` like so: **400*600**.
 
   * When exporting Art and/or Posters, do note that the art and/or posters may not be in the specified resolution. This may be due to the way Plex exports the images. The resolution may depend on the image resolution of the images that your Plex Media Server has stored and the image resolution you have specified in the settings.
 
