@@ -27,4 +27,4 @@
 
 ***
 
-[[Back|Export Settings]] | [[Next|Library Map]]
+[[Back|Export Settings]] | [[Next|Library Mapping]]
