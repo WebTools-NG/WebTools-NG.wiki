@@ -1,5 +1,3 @@
-# Translating WebTools-NG
-
 We do indeed welcome anyone who wishes to translate WebTools-NG into a new language, add missing translations or correct translation mistakes.
 
 Any assistance you provide will be greatly appreciated and acknowledged.
@@ -31,4 +29,4 @@ Any assistance you provide will be greatly appreciated and acknowledged.
 
 ***
 
-[[Back|FAQ]] | [[Next|About-Us]]
+[[Back|Frequently Asked Questions]] | [[Next|About Us]]
