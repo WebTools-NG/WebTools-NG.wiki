@@ -1,5 +1,3 @@
-# Export Settings
-
 Here, you configure various settings regarding the export of your data.
 
 If you have not configured the `Select Export Directory` setting, you will be presented with a friendly warning message:
