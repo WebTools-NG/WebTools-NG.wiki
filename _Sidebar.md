@@ -16,7 +16,7 @@
 * [[ExportTools|Export]]
     * [[ExportTools Settings|ExportToolsSettings]]
     * [[Custom Levels|CustomLevels]]
-      * [[All Built-in Levels|Export-Tools-Built-in-Levels]]
+      * [[All Built-in Levels|ExportTools-Built-in-Levels]]
       * [[All Available Fields for Levels|Fields]]
       * [[All Available Fields for Playlists|Playlists]]
     * [[Find Missing Episodes|FindMissingEpisodes]]
