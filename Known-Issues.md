@@ -20,8 +20,8 @@ Here we list all known issues with WebTools-NG.
   * When importing a .csv file into Microsoft Excel you may observe empty fields or poorly formatted results. This is generally, NOT caused by the .csv output file from ExportTools. If you check the raw .csv file using a text editor, you may notice all data is present and correct, without any formatting. The issue lies with Microsoft Excel. We highly recommend that you use Libre Office Calc instead of Microsoft Excel, it is a free download and the results are much better.  
 
   * If you do find missing data from the raw .csv file, then please submit a [[Github Issue|https://github.com/WebTools-NG/WebTools-NG/issues]] report, thanks.  
-  * See the [[Hints and Tips and Videos|Hints and Tips and Videos]] page for details on importing a .csv file into Microsoft Excel.  
-See the [[Hints and Tips and Videos|Hints and Tips and Videos]] page for details on setting the Default Column Separator for Microsoft Excel in Windows 10.
+  * See the [[Hints and Tips and Video|Hints and Tips and Video]] page for details on importing a .csv file into Microsoft Excel.  
+See the [[Hints and Tips and Video|Hints and Tips and Video]] page for details on setting the Default Column Separator for Microsoft Excel in Windows 10.
 
 ## Download module
 
