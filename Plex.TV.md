@@ -15,9 +15,9 @@ Simply select the users name from the `Select User` drop down menu and you will 
 
 ***
 
-See the [[Hints & Tips & Videos|Tips]] page for details on creating a custom level and exporting Art & Posters from a Movies library.  
-See the [[Hints & Tips & Videos|Tips]] page for details on importing a .csv file into Microsoft Excel.  
-See the [[Hints & Tips & Videos|Tips]] page for details on setting the Default Column Separator for Microsoft Excel in Windows 10.
+See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for details on creating a custom level and exporting Art & Posters from a Movies library.  
+See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for details on importing a .csv file into Microsoft Excel.  
+See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for details on setting the Default Column Separator for Microsoft Excel in Windows 10.
 
 ***
 
