@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global%20Icon%20II.png" width="32" height="32" /> General Settings
+# General Settings
 
 The General Settings page allows you to set various parameters that control the WebTools-NG program.
 The various settings are explained below.
