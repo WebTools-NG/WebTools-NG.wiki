@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="48" height="48" /> ExportTools module
+# ExportTools module
 
 The ExportTools module allows you to export any or all of the information about your media into an .xlsx and/or .csv file.
 
