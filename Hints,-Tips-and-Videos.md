@@ -12,7 +12,7 @@ The first thing you should always do, is make sure you have selected a server to
 
 ***
 
-### To create a Custom Level and to Export Art & Posters from a Movies library.
+### Create a Custom Level and Export Art & Posters from a Movies library.
 
 * This is a short video outlining the steps needed to create a Custom Level and to Export Art & Posters from a Movies library
 * Click on the image below to view the video
@@ -22,7 +22,7 @@ alt="WebTools-NG Export Art & Posters" width="400" height="275" border="10" /></
 
 ***
 
-### To edit a Custom Level.
+### Edit a Custom Level.
 
 * Another short video outlining how to edit a Custom Level
 * Click on the image below to view the video
