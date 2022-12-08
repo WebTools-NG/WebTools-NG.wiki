@@ -1,5 +1,3 @@
-# ExportTools - Custom Levels
-
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/CustomLevels6.png)
 
 To create a custom level of your very own, follow the steps below:
