@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="48" height="48" /> Plex Media Server - Butler Scheduled Tasks module
+# Plex Media Server - Butler Scheduled Tasks module
 
 To access the module, click on Plex Media Server, then click on `Butler scheduled tasks` below it.
 
@@ -10,7 +10,7 @@ Before you proceed, make sure you have selected a server to work with. Most oper
 
 ***
 
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/ButlerTasks-b.png" />
+<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/ButlerTasks-b.png" />
 
 The Butler Scheduled Tasks module allows you to run any Butler tasks when you feel they need to be run.
 
