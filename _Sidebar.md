@@ -41,7 +41,7 @@
 * [[Troubleshooting|Troubleshooting]]
 * [[WebTools-NG Forum|WebTools NG Forum]]
 * [[Known Issues|Known-Issues]]
-* [[FAQ (Frequently Asked Questions)|FAQ]]
+* [[Frequently Asked Questions|Frequently Asked Questions]]
 
 ### Translate
 * [[Translate|Translator]]
