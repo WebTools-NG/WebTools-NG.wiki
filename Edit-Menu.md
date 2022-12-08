@@ -1,5 +1,3 @@
-# Edit Menu
-
 This menu has a variety of regular options found in most modern programs.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/EditMenu.png)
