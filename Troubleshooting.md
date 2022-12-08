@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Troubleshooting
+# Troubleshooting
 
 If you are creating a [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues) report or you want to troubleshoot some problem with WebTools-NG, logs are the way to go and they are mandatory, where appropriate, if you are creating a [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues) report.
 
@@ -14,7 +14,7 @@ To get decent logs, you need to reconfigure WebTools-NG, so after launch, go to 
 
 **Note:** _Remember to switch the **Log level to use (Change only if asked by the devs)** level back to **info**, since higher levels may have an impact on performance._
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Download.png" width="32" height="32" /> Download
+## Download
 
 Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
@@ -30,7 +30,7 @@ If any of the methods above fail, then you should check your network connection.
 
 You should also exercise some patience, as this may only be a temporary situation.
  
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Microsoft%20Excel.png" width="32" height="32" /> Microsoft Excel
+## Microsoft Excel
 
 If importing a .csv file into Microsoft Excel and you find blank/missing fields or the text formatting is messed up, open the .csv file using a plain text editor and confirm the data is actually missing before submitting a Github Issue report, thanks. We highly recommend you use Libre Office instead, it is free.
 
@@ -39,7 +39,7 @@ If importing a .csv file into Microsoft Excel and you find blank/missing fields 
 See the [Hints & Tips & Videos](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) page for details on importing a .csv file into Microsoft Excel.  
 See the [Hints & Tips & Videos](https://github.com/WebTools-NG/WebTools-NG/wiki/Tips) page for details on setting the Default Column Separator for Microsoft Excel in Windows 10.
 
-## <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Beta.png" width="32" height="32" /> Beta Testing
+## Beta Testing
 
 If you have the time, please consider signing up for [[Beta Testing|Beta Testing]]
 
