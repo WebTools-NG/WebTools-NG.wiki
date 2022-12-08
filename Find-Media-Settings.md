@@ -5,7 +5,7 @@ You may click on the settings button in the top right corner of the Find Media p
 * **Note: \* Click here for general settings regarding export \***
    * This link will take you to the Global Settings > [[Export Settings|Export Settings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the Find Media Settings page.
 * **Note: \* Click here for general settings regarding Library Mapping \***
-   * This link will take you to the Global Settings > [[Library Mapping|Library Map]] page so you may change the Library Mapping settings there. The `Return` button on the Library Mapping page will return you to the Find Media Settings page.
+   * This link will take you to the Global Settings > [[Library Mapping|Library Mapping]] page so you may change the Library Mapping settings there. The `Return` button on the Library Mapping page will return you to the Find Media Settings page.
 * **Comma separated file extensions to look for**
    * This option allows you to set the specific file extensions to look for when comparing your local folder/directory with your Plex Media Server database.
 * **Comma separated list of directories to skip**
