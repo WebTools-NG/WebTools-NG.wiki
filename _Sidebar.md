@@ -26,7 +26,7 @@
       * [[Find Media Settings|FindMediaSettings]]
     * [[Server Settings|PlexSettings]]
     * [[View State Copy|ViewState]] 
-* [[Plex.TV|Plex.tv]]
+* [[Plex.TV|Plex.TV]]
 
 ### Options
 * [[Language|Language]]
