@@ -1,5 +1,3 @@
-# PMS Settings
-
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/03%20-%20PMS%20Settings-b.png)
 
 * **Timeout when requesting info from PMS in sec**
@@ -29,4 +27,4 @@
 
 ***
 
-[[Back|ExportSettings]] | [[Next|LibraryMap]]
+[[Back|Export Settings]] | [[Next|Library Map]]
