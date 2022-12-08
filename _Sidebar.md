@@ -18,7 +18,7 @@
     * [[Custom Levels|Custom Levels]]
       * [[All Built in Levels|All Built in Levels]]
       * [[All Available Fields for Levels|All Available Fields for Levels]]
-      * [[All Available Fields for Playlists|Playlists]]
+      * [[All Available Fields for Playlists|All Available Fields For Playlists]]
     * [[Find Missing Episodes|Find Missing Episodes]]
 * [[Plex Media Server|PMS]]
     * [[Butler Scheduled Tasks|Butler Tasks]]
