@@ -1,6 +1,6 @@
 ## WebTools-NG for Plex Media Server
 * [[Home|Home]]
-* [[About WebTools-NG|About WebTools_NG]]
+* [[About WebTools-NG|About WebTools NG]]
 * [[Installing WebTools-NG|Installing WebTools_NG]]
 * [[Configure WebTools-NG|Configure WebTools_NG]]
 
