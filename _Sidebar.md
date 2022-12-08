@@ -39,7 +39,7 @@
 ### Help
 * [[Hints and Tips and Video|Hints and Tips and Video]]
 * [[Troubleshooting|Troubleshooting]]
-* [[WebTools NG Forum|WebTools NG Forum]]
+* [[WebTools-NG Forum|WebTools NG Forum]]
 * [[Known Issues|Known-Issues]]
 * [[FAQ (Frequently Asked Questions)|FAQ]]
 
