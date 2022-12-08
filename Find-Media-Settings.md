@@ -1,13 +1,11 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="48" height="48" /> Plex Media Server - Find Media module Settings <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="48" height="48" />
-
 You may click on the settings button in the top right corner of the Find Media page and adjust the following settings.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-03c.png)
 
 * **Note: \* Click here for general settings regarding export \***
-   * This link will take you to the Global Settings > [[Export Settings|ExportSettings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the Find Media Settings page.
+   * This link will take you to the Global Settings > [[Export Settings|Export Settings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the Find Media Settings page.
 * **Note: \* Click here for general settings regarding Library Mapping \***
-   * This link will take you to the Global Settings > [[Library Mapping|LibraryMap]] page so you may change the Library Mapping settings there. The `Return` button on the Library Mapping page will return you to the Find Media Settings page.
+   * This link will take you to the Global Settings > [[Library Mapping|Library Map]] page so you may change the Library Mapping settings there. The `Return` button on the Library Mapping page will return you to the Find Media Settings page.
 * **Comma separated file extensions to look for**
    * This option allows you to set the specific file extensions to look for when comparing your local folder/directory with your Plex Media Server database.
 * **Comma separated list of directories to skip**
@@ -25,8 +23,8 @@ You may click on the settings button in the top right corner of the Find Media p
 
 ***
 
-Please do NOT forget to configure the Export settings on the Global Settings -> [[Export Settings|ExportSettings]] page.  
-Please do NOT forget to configure the Library Mapping settings on the Global Settings -> [[Library Mapping|LibraryMap]] page.
+Please do NOT forget to configure the Export settings on the Global Settings -> [[Export Settings|Export Settings]] page.  
+Please do NOT forget to configure the Library Mapping settings on the Global Settings -> [[Library Mapping|Library Map]] page.
 
 ***
 
@@ -36,4 +34,4 @@ See the [[Hints & Tips & Videos|Tips]] page for details on setting the Default C
 
 ***
 
-[[Back|FindMedia]]
+[[Back|Find Media]]
