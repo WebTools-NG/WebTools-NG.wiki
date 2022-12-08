@@ -8,7 +8,7 @@ This module is the landing page for several sub-modules.
 
 As detailed above, you may select one of the sub-modules from the menu on the left of the window, below the Plex Media Server option, which will allow you to use any of the following sub-modules:
 
-* [[Butler Scheduled Tasks|ButlerTasks]]
+* [[Butler Scheduled Tasks|Butler Tasks]]
 * [[Find Media|FindMedia]]
 * [[Server Settings|PlexSettings]] (For Advanced Users Only!)
 * [[View State Copy|ViewState]]
@@ -17,4 +17,4 @@ Please see the above pages for more details regarding each of the sub modules.
 
 ***
 
-[[Back|FindMissingEpisodes]] | [[Next|ButlerTasks]]
+[[Back|FindMissingEpisodes]] | [[Next|Butler Tasks]]
