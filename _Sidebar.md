@@ -37,7 +37,7 @@
     * [[Library Mapping|Library Mapping]]
 
 ### Help
-* [[Hints & Tips & Video|Hints & Tips & Video]]
+* [[Hints and Tips and Video|Hints and Tips and Video]]
 * [[Troubleshooting|Troubleshooting]]
 * [[WebTools-NG Forum|WebTools-NG Forum]]
 * [[Known Issues|Known-Issues]]
