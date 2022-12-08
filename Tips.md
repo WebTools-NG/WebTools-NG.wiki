@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Hints & Tips & Videos
+# Hints & Tips & Videos
 
 The first thing you should always do, is make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
