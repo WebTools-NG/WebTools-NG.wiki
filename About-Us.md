@@ -1,5 +1,3 @@
-# About Us
-
 About who?
 
 Oh, Us ... hmmm ... not much to say here, move along ... lol
@@ -65,4 +63,4 @@ From everyone here, thank you for using WebTools-NG. We hope you enjoy it and fi
 
 ***
 
-[[Back|Translator]] | [[Next|Contact]]
+[[Back|Translating WebTools NG]] | [[Next|Contact]]
