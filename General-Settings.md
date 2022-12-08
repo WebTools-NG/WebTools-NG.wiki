@@ -1,5 +1,3 @@
-# General Settings
-
 The General Settings page allows you to set various parameters that control the WebTools-NG program.
 The various settings are explained below.
 
@@ -18,4 +16,4 @@ The various settings are explained below.
 
 ***
 
-[[Back|Global-Settings]] | [[Next|ExportSettings]]
+[[Back|Global Settings]] | [[Next|Export Settings]]
