@@ -24,7 +24,7 @@
     * [[Butler Scheduled Tasks|Butler Scheduled Tasks]]
     * [[Find Media|Find Media]]
       * [[Find Media Settings|Find Media Settings]]
-    * [[Server Settings|PlexSettings]]
+    * [[Server Settings|Server Settings]]
     * [[View State Copy|ViewState]] 
 * [[Plex.TV|Plex.TV]]
 
