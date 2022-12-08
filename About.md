@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) About WebTools-NG
+# ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) About WebTools-NG
 
 **WebTools-NG** is a standalone program for desktop PC's and Laptops running **Windows**, **Linux** or **Mac**.
 
