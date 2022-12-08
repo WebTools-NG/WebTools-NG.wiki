@@ -1,5 +1,3 @@
-# Plex Media Server - Butler Scheduled Tasks module
-
 To access the module, click on Plex Media Server, then click on `Butler scheduled tasks` below it.
 
 Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
@@ -20,5 +18,5 @@ You may simply select any task you wish to run from the drop down menu and then 
 
 ***
 
-[[Back|PMS]] | [[Next|FindMedia]]
+[[Back|Plex Media Server]] | [[Next|Find Media]]
 
