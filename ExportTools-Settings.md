@@ -1,5 +1,3 @@
-# ExportTools module Settings
-
 You may click on the Settings button in the top right corner of the ExportTools page in order to adjust the following settings:
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-03h.png)
