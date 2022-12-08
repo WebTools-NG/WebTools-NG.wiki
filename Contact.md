@@ -1,5 +1,3 @@
-# Contact
-
 To report any issues with WebTools-NG or this Wiki, please add an issue report [here](https://github.com/WebTools-NG/WebTools-NG/issues)
 
 To contact dane22 please go [here](https://forums.plex.tv/u/dane22/summary)
