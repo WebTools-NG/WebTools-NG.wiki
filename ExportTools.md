@@ -2,7 +2,7 @@ The ExportTools module allows you to export any or all of the information about 
 
 To customise the data output by ExportTools, click on ExportTools, then [[Custom Levels|Custom Levels]] (displayed under the ExportTools menu item), to create any Custom Levels you may wish to use to export your media information with.
 
-See the [[Hints and Tips and Videos|Hints and Tips and Videos]] page for more details on creating a Custom Level etc...
+See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for more details on creating a Custom Level etc...
 
 ***
 
