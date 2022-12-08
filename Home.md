@@ -1,6 +1,6 @@
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Welcome to the WebTools-NG Help Wiki!
+# ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-48-NG.png) Welcome to the WebTools-NG Help Wiki!
 
-# ![Logo](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WTNGLogo01.png)
+# ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WTNGLogo01.png)
 
 [![GitHub issues](https://img.shields.io/github/issues/WebTools-NG/WebTools-NG.svg?style=flat)](https://github.com/WebTools-NG/WebTools-NG/issues)
 [![Release](https://img.shields.io/github/release/WebTools-NG/WebTools-NG.svg?style=flat)](https://github.com/WebTools-NG/WebTools-NG/releases/latest)
@@ -17,7 +17,7 @@ Simply install WebTools-NG on your PC/Laptop. Open WebTools-NG and sign into you
 
 The menu on the right of this page, will allow you to explore WebTools-NG and all of it's functions and features.
 
-We hope you enjoy using WebTools-NG ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Smiley-01.png)
+We hope you enjoy using WebTools-NG ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Smiley01.png)
 
 ***
 
