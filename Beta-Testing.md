@@ -1,5 +1,3 @@
-# Beta Testing
-
 ## Beta testing program
 
 Yes, we do have a Beta testing program, and that's your chance to not only try out the bleeding edge of WebTools-NG, but also help us help the Plex community as a whole.
