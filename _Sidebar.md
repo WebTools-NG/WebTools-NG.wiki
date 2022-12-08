@@ -33,7 +33,7 @@
 * [[Global Settings|Global Settings]]
     * [[General Settings|General Settings]]
     * [[Export Settings|Export Settings]]
-    * [[PMS Settings|PMSSettings]]
+    * [[PMS Settings|PMS Settings]]
     * [[Library Mapping|LibraryMap]]
 
 ### Help
