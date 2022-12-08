@@ -1,6 +1,4 @@
-# ExportTools - All Built-in Levels
-
-## Built-in Levels for Media
+## Built in Levels for Media
 
 You may use these built-in levels to export your media data.
 
@@ -42,7 +40,7 @@ You may use these built-in levels to export your media data.
 
 ***
 
-## Built-in Levels for Playlists
+## Built in Levels for Playlists
 
 You may use these built-in levels to export your playlist data.
 
@@ -80,4 +78,4 @@ You may use these built-in levels to export your playlist data.
 
 ***
 
-[[Back|CustomLevels]]
+[[Back|Custom Levels]]
