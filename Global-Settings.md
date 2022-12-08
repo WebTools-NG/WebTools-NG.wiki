@@ -1,4 +1,8 @@
-On the Global Settings tab, you are able to select from a number of settings groups.
+On the Global Settings tab, you are able to select from a number of settings groups. It is important that you configure these settings in order to get the most out of WebTools-NG.
+
+Setting up General Settings is also important for troubleshooting any problems you may have with WebTools-NG.
+
+***
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSettings4.png)
 
