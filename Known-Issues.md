@@ -1,6 +1,3 @@
-# Known Issues
-
-
 Here we list all known issues with WebTools-NG.
 
 ## General
