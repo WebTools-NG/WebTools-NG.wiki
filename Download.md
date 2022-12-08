@@ -87,4 +87,4 @@ Return to the Download module page, where you may continue to select items to do
 
 ***
 
-[[Back|Help-Menu]] | [[Next|DownloadSettings]]
+[[Back|Help-Menu]] | [[Next|Download Settings]]
