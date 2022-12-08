@@ -1,4 +1,4 @@
-This module is the landing page for several sub-modules. You may select each of the available sub-modules from the menu on the left of the WebTools-NG window.
+This module is the landing page for several sub-modules. You may select each of the available sub-modules from the side menu on the left of the WebTools-NG window.
 
 ***
 
