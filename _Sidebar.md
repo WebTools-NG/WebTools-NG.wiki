@@ -43,8 +43,8 @@
 * [[Known Issues|Known-Issues]]
 * [[Frequently Asked Questions (FAQ)|Frequently Asked Questions]]
 
-### Translate
-* [[Translate|Translator]]
+### Translating
+* [[Translating WebTools NG|Translating WebTools NG]]
 
 ### About Us
 * [[About Us|About Us]]
@@ -56,7 +56,7 @@
 * [[Licenses|Licenses]]
 
 ### Beta Testing
-* [[Beta Testing|Beta-Testing]]
+* [[Beta Testing|Beta Testing]]
 
 ### Changelog
 * [[Changelog|https://github.com/WebTools-NG/WebTools-NG/blob/master/CHANGELOG.md]]
