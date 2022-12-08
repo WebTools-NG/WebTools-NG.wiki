@@ -32,10 +32,10 @@ It may show missing files, mis-identified files or any number of other data that
 ## Plex Media Server module
 The Plex Media Server module is a landing page for several sub-modules including:
 
-* [[Butler Scheduled Tasks|ButlerTasks]]
-* [[Find Media|FindMedia]]
-* [[Server Settings|PlexSettings]] (For advanced users only!)
-* [[View State Copy|ViewState]]
+* [[Butler Scheduled Tasks|Butler Scheduled Tasks]]
+* [[Find Media|Find Media]]
+* [[Server Settings|Server Settings]] (For advanced users only!)
+* [[View State Copy|View State Copy]]
 
 You may select the sub-module you wish to use from the menu on the left of the window, below the Plex Media Server module.
 
@@ -57,4 +57,4 @@ _You may use a workaround to log you in automatically without entering your pass
 
 ***
 
-[[Back|Home]] | [[Next|Installing WebTools_NG]]
+[[Back|Home]] | [[Next|Installing WebTools NG]]
