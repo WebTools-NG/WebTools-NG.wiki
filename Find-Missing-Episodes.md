@@ -1,5 +1,3 @@
-# ExportTools - Find Missing Episodes
-
 **Note:** _From v1.1.0 onwards, you are now able to find missing TV Show episodes using ExportTools._
 
 _There are some prerequisites though:_
