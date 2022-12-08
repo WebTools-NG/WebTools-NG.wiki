@@ -21,11 +21,11 @@ To create a custom level of your very own, follow the steps below:
    * When you are done selecting the custom fields and you have your Custom Level selected in the `Custom Level` drop down menu, click on the `Save Level` button.
 * **ExportTools**
    * Click on the ExportTools button on the top left of the window and then, `Select Export Type`, `Select Sub Type`, `Select Media Library` and select your custom level from the `Export Level` drop down menu and click on the `Export Media` button.
-   * You should now have an .xlsx and/or .csv file in your selected output directory (configured in [[Global Settings|Global Settings]] > [[Export Settings|ExportTool Settings]]), that is filled only with your custom fields.
+   * You should now have an .xlsx and/or .csv file in your selected output directory (configured in [[Global Settings|Global Settings]] > [[Export Settings|Export Settings]]), that is filled only with your custom fields.
 
 ***
 
-**Note:** _When selecting the Export Posters or Export Art fields, please make sure you have configured the poster or art dimensions on the ExportTools settings page. See [[ExportTools Settings|Export]]. Also, make sure your Custom Level includes at least the Title as well as Export Art and/or Export Posters._
+**Note:** _When selecting the Export Posters or Export Art fields, please make sure you have configured the poster or art dimensions on the ExportTools settings page. See [[ExportTools Settings|ExportTools settings]]. Also, make sure your Custom Level includes at least the Title as well as Export Art and/or Export Posters._
 
 **Note:** _When adding Export Art, Export Posters, Export Show Art, Export Season Posters or Export Show Posters to a Custom Level, these items will **always** be sorted to the bottom of the list. You may sort any of the fields above these items, but not below them. The field order will resort to these items being at the bottom of the list upon saving the Custom Level. Thanks go to [kiwichick888](https://github.com/kiwichick888) for reminding us of this :)_
 
@@ -35,15 +35,15 @@ To create a custom level of your very own, follow the steps below:
 
 ***
 
-* [[All Built-in Levels|ExportTools Built in Levels]]
-* [[All Available Fields for Levels|Fields]]
-* [[All Available Fields for Playlists|Playlists]]
+* [[All Built in Levels|All Built in Levels]]
+* [[All Available Fields for Levels|All Available Fields for Levels]]
+* [[All Available Fields for Playlists|All Available Fields for Playlists]]
 
 ***
 
-See the [[Hints & Tips & Videos|Tips]] page for details on creating a custom level and exporting Art & Posters from a Movies library.  
-See the [[Hints & Tips & Videos|Tips]] page to set the default column separator for Microsoft Excel in Windows 10.  
-See the [[Hints & Tips & Videos|Tips]] page for details on importing a .csv file into Microsoft Excel.
+See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for details on creating a custom level and exporting Art & Posters from a Movies library.  
+See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page to set the default column separator for Microsoft Excel in Windows 10.  
+See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for details on importing a .csv file into Microsoft Excel.
 
 ***
 
