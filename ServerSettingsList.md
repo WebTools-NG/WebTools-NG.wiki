@@ -12,15 +12,15 @@ Choose a Settings Group to view all of the available settings for that group.
 
 ### Settings Groups:
 
-[[butler|butler]]  
-[[channels|channels]]  
-[[dlna|dlna]]  
-[[extras|extras]]  
-[[general|general]]  
-[[library|library]]  
-[[network|network]]  
-[[transcoder|transcoder]]  
-[[undefined|undefined]]
+[[Butler|Butler]]  
+[[Channels|Channels]]  
+[[DLNA|DLNA]]  
+[[Extras|Extras]]  
+[[General|General]]  
+[[Library|Library]]  
+[[Network|Network]]  
+[[Transcoder|Transcoder]]  
+[[Undefined|Undefined]]
 
 
 ***
