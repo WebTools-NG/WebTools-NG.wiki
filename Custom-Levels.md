@@ -35,7 +35,7 @@ To create a custom level of your very own, follow the steps below:
 
 ***
 
-* [[All Built-in Levels|Export-Tools-Built-in-Levels]]
+* [[All Built-in Levels|ExportTools Built in Levels]]
 * [[All Available Fields for Levels|Fields]]
 * [[All Available Fields for Playlists|Playlists]]
 
