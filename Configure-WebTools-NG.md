@@ -59,7 +59,7 @@ Look for the settings icon in the top right corner of a module page. You may cli
 
 ## Tool Tips
 
-Roll your mouse pointer over this icon or tap on the icon, for some information related to the function in question.
+Roll your mouse pointer over the question mark icon or tap on the icon, for some information related to the function in question.
 
 ## Global Settings
 
