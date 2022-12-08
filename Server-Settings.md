@@ -1,12 +1,10 @@
-# Plex Media Server - Server Settings module
-
 ### Warning: _use of this module is advised for advanced users only!_
 
 If you are unsure what these settings do, then please leave them alone, as you may easily misconfigure your Plex Media Server and render it inoperable.
 
 For more information regarding these settings, please visit the [Plex Advanced/Hidden server settings](https://support.plex.tv/articles/201105343-advanced-hidden-server-settings/) page or ask on the [Plex Forums](https://forums.plex.tv/) if you wish to know more about these hidden/advanced settings.
 
-For a list of all the Groups and Server Settings, see the [[Server Settings List | ServerSettingsList]].
+For a list of all the Groups and Server Settings, see the [[Server Settings List| Server Settings List]].
 
 To access the module, click on Plex Media Server, then click on `Server Settings` below it.
 
@@ -59,4 +57,4 @@ See the [[Hints & Tips & Videos|Tips]] page for details on setting the Default C
 
 ***
 
-[[Back|FindMedia]] | [[Next|ViewState]]
+[[Back|Find Media]] | [[Next|View State Copy]]
