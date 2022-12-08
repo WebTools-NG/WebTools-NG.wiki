@@ -21,7 +21,7 @@
       * [[All Available Fields for Playlists|All Available Fields For Playlists]]
     * [[Find Missing Episodes|Find Missing Episodes]]
 * [[Plex Media Server|Plex Media Server]]
-    * [[Butler Scheduled Tasks|Butler Tasks]]
+    * [[Butler Scheduled Tasks|Butler Scheduled Tasks]]
     * [[Find Media|FindMedia]]
       * [[Find Media Settings|FindMediaSettings]]
     * [[Server Settings|PlexSettings]]
