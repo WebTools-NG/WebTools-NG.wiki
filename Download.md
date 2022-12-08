@@ -1,4 +1,4 @@
-# <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Download.png" width="48" height="48" /> Download module
+# Download module
 
 The Download module allows you to download the original video files directly from any Plex Media Server that is shared with you, without needing to transcode the file at all. You are also able to download any corresponding subtitles or other local assets. You may then add these files to your own Plex Media Server for playback on any of your own devices.
 
