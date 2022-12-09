@@ -22,7 +22,7 @@ The Wiki was tossed together by Andy M (aka [trumpy81](https://github.com/trumpy
 
 Please see the `About Us` page in the WebTools-NG program itself for a list of the Beta testers and Translators currently contributing to the development of WebTools-NG. We thank you all greatly!
 
-Language translations are provided by our friends @ [POEditor](https://poeditor.com) and the many volunteers that selflessly assist us.
+Language translations are provided by our friends <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="16" height="16" /> [POEditor](https://poeditor.com) and the many volunteers that selflessly assist us.
 
 ***
 
