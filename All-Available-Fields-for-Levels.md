@@ -252,7 +252,7 @@ Year                                    |![](https://github.com/WebTools-NG/WebT
 
 **Note:** _The following fields are available as indicated, but do be aware that these fields are program triggers and they do NOT output anything to the .csv and/or .xlsx files._
 
-_All image files will be output into folders as defined in [[ExportTools Settings|ExportToolsSettings]] and Global Settings > [[Export Settings|ExportSettings]] > `Select Export Directory`._
+_All image files will be output into folders as defined in [[ExportTools Settings|ExportTools Settings]] and Global Settings > [[Export Settings|Export Settings]] > `Select Export Directory`._
 
 | **Fields** | **Movie** | **TV Show** | **TV Episode** | **Audio Album** | **Audio Artist** | **Audio Track** | **Photo** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
