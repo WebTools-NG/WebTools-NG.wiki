@@ -1,4 +1,4 @@
-This is an ongoing list of questions we get frequently.
+This is an ongoing list of questions we get asked frequently.
 
 ***
 
