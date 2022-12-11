@@ -28,6 +28,7 @@ If you want to participate in the beta program for WebTools-NG, then it does inv
     * Italian
     * Polish
     * Portuguese (BR)
+    * Russian
     * Spanish
     * Swedish
 
