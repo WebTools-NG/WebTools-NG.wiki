@@ -4,7 +4,7 @@ To access the module, click on Plex Media Server, then click on `Butler schedule
 
 Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerSelect-01.png)
 
 ***
 
