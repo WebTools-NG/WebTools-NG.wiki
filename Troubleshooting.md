@@ -16,7 +16,7 @@ To get decent logs, you need to reconfigure WebTools-NG, so after launch, go to 
 
 Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ServerSelect-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerSelect-01.png)
 
 After entering the Download module page, you may be faced with a progress bar that stops advancing with an endless spinning arrow. When faced with this situation, sometimes it is advantageous to click on another module link in the menu and then return to the Download module.
 
