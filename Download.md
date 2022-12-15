@@ -85,4 +85,31 @@ Return to the Download module page, where you may continue to select items to do
 
 ***
 
+When viewing the queue, at any time, you may click on the ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/info-button.png) Information button and view the information about that file.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/info-panel.png)
+
+**File:**  
+This will tell you the media file name
+
+**Size:**  
+The first number shown is the file size in bytes. The second number in parentesis, is the number in megabytes or gigabytes.
+
+**Server:**  
+This is the internal id number of the server where the file resides. This number may be useful when trying to diagnose issues with a particular server.
+
+**Library:**  
+This tells you which library the file is located in.
+
+**Uri:**  
+This tells you where Plex finds the file on the server.
+
+**Target File:**  
+This tells where the file will be saved on your system.
+
+**Errors:**
+This will alert you to any errors that you may encounter. We hope that will be none, but this is the internet after all.
+
+***
+
 [[Back|Help-Menu]] | [[Next|Download Settings]]
