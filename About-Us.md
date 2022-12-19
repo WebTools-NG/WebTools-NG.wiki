@@ -1,20 +1,11 @@
-About who?
+WebTools-NG was brought to you by:
 
-Oh, Us ... hmmm ... not much to say here, move along ... lol
-
-***
-
-Oh OK ... WebTools-NG was brought to you by:
-
-Him --> Tommy (aka [dane22](https://forums.plex.tv/u/dane22/summary)), a Plex community member (now employee) ([ukdtom](https://github.com/ukdtom) on GitHub)
-
-and 
-
-Him too --> Casper (aka [CPSO](https://forums.plex.tv/u/CPSO/summary)), a Plex community member ([CPSO](https://github.com/CPSO) on GitHub)
+Tommy (aka [dane22](https://forums.plex.tv/u/dane22/summary)), a Plex community member (now employee) ([ukdtom](https://github.com/ukdtom) on GitHub)  
+Casper (aka [CPSO](https://forums.plex.tv/u/CPSO/summary)), a Plex community member ([CPSO](https://github.com/CPSO) on GitHub)
 
 ***
 
-The Wiki was tossed together by Andy M (aka [trumpy81](https://github.com/trumpy81) on GitHub)
+The Wiki and [website](https://webtools-ng.github.io/manual/index.html) were tossed together by Andy M (aka [trumpy81](https://github.com/trumpy81) on GitHub)
 
 ***
 
