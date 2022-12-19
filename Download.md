@@ -6,7 +6,7 @@ You may stop/resume a download at any time, if needed. Simply click on Show Queu
 
 **Note:** _Server owners may impose a bandwidth limit in `Plex Settings > Remote Access > Internet upload speed`, but be aware that this may also effect the server owner's ability to stream media remotely._
 
-**Note:** _We recommend that you discuss the subject of bandwidth with the server owner/s before setting the `Maximum bandwidth to use` on the [[Download Settings|Download Settings]] page. If you are unable to discuss the matter, then please set the `Maximum bandwidth to use` to the lowest setting, thanks._
+**Note:** _We recommend that you discuss the subject of bandwidth with the server owner/s before setting the `Maximum bandwidth to use` on the [[Download Settings|Download Settings]] page. If you are unable to discuss the matter, then please set the `Maximum bandwidth to use` to the lowest appropriate setting, thanks._
 
 ***
 
