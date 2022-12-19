@@ -1,4 +1,4 @@
-**Note:** _From v1.1.0 onwards, you are now able to find missing TV Show episodes using ExportTools._
+**Note:** _From v1.1.0 onwards, you are now able to find missing TV Show episodes using ExportTools.._
 
 _There are some prerequisites though:_
 1. _Your TV Show library must have been created with or converted to use the new `Plex TV Series` agents._
