@@ -1,4 +1,4 @@
-To access the module, click on Plex Media Server, then click on `Butler scheduled tasks` below it.
+To access the module, click on Plex Media Server, then click on `Butler scheduled tasks` below it..
 
 ***
 
