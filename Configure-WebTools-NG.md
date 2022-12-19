@@ -10,7 +10,7 @@ A friendly reminder may appear in the lower right corner of the window, when sel
 
 ***
 
-Some of the various features and settings are outlined below:
+Some of the various features and settings contained within WebTools-NG are outlined below:
 
 ## Home
 
