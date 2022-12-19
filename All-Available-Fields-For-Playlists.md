@@ -1,7 +1,7 @@
 ### These are the playlist fields that the ExportTools module handles
  
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/AvailableNOT.png) ..... This means the field is NOT available for the type of export  
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png) ..... This means the field is available for the type of export.
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Available.png) ..... This means the field is available for the type of export
 
 | Fields | Audio | Photo | Video |
 | :--- | :---: | :---: | :---: |
