@@ -40,7 +40,7 @@ The process will be similar on other distributions of Linux, such as Mint, Debia
 
 ### User tab
 
-When you first open WebTools-NG, you will be greeted by the login dialogue:
+When you first open WebTools-NG, you will be greeted by the login dialogue, User tab:
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/Login01.png)
 
