@@ -43,9 +43,6 @@
 * [[Known Issues|Known-Issues]]
 * [[Frequently Asked Questions (FAQ)|Frequently Asked Questions]]
 
-### Translating
-* [[Translating WebTools NG|Translating WebTools NG]]
-
 ### About Us
 * [[About Us|About Us]]
 
