@@ -20,21 +20,21 @@ Language translations are provided by our friends <img src="https://github.com/W
 **Special thanks go to the following:**
 
 <a href="https://plex.tv/">
-    <img alt="Plex" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex_logo_2022-03.png" width="75">
+    <img alt="Plex" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex_logo_2022-03.png" width="50">
 </a>
 <br>
 <a href="https://plex.tv/">Plex, for providing the best multimedia server EVER!</a><br>
 You may download Plex Media Server <a href="https://www.plex.tv/en-au/media-server-downloads">Here</a><br>
 <br>
 <a href="https://poeditor.com/">
-    <img alt="POEditor" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="75">
+    <img alt="POEditor" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="50">
 </a>
 <br>
 <a href="https://poeditor.com/">POEditor, for providing translations for free, since we are a non profit Open Source project.</a><br>
 You may sign up to POEditor <a href="https://poeditor.com/join/project?hash=yFjdfkDfup">Here</a><br>
 <br>
 <a href="https://www.themoviedb.org/">
-    <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/TMDB-Full.png" width="75">
+    <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/TMDB-Full.png" width="50">
 </a>
 <br>
 <a href="https://www.themoviedb.org/">The Movie Database, for providing a very useful API for free, since we are a non profit Open Source project.</a><br>
@@ -42,7 +42,7 @@ Please consider signing up to the TMDB <a href="https://www.themoviedb.org/signu
 <br>
 <br>
 <a href="https://www.thetvdb.com/">
-    <img alt="TVDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/TVDB%20Logo.png" width="75">
+    <img alt="TVDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/TVDB%20Logo.png" width="50">
 </a>
 <br>
 <a href="https://www.thetvdb.com/">The TV Database, for providing a very useful API for free, since we are a non profit Open Source project.</a><br>   
