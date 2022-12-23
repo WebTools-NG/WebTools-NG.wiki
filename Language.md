@@ -39,7 +39,7 @@ Any assistance you provide will be greatly appreciated and acknowledged.
 
 ***
 
-<a href="https://poeditor.com/"><img alt="POEditor" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="50"></a>&nbsp;Thanks go to <a href="https://poeditor.com/">POEditor</a>, for providing translations for free, since we are a non profit, Open Source project.
+<a href="https://poeditor.com/"><img alt="POEditor" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="50"></a>&nbsp;&nbsp;Thanks go to <a href="https://poeditor.com/">POEditor</a>, for providing translations for free, since we are a non profit, Open Source project.
 
 ***
 
