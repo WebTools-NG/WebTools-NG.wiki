@@ -12,6 +12,8 @@ To get decent logs, you need to reconfigure WebTools-NG, so after launch, go to 
 
 **Note:** _Remember to switch the **Log level to use (Change only if asked by the devs)** level back to **info**, since higher levels may have an impact on performance._
 
+To report any issues with the website or this wiki, please add a [Website Issue Report](https://github.com/WebTools-NG/manual/issues), thanks.
+
 ## Download
 
 Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
