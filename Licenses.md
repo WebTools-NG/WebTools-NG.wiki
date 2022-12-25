@@ -4,4 +4,4 @@ You may read about this license, [here](https://github.com/WebTools-NG/WebTools-
 
 ***
 
-[[Back|Contact]] | [[Next|Beta Testing]]
+[[Back|Contact Us]] | [[Next|Beta Testing]]
