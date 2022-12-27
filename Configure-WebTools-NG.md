@@ -61,6 +61,12 @@ Look for the settings icon in the top right corner of a module page. You may cli
 
 Roll your mouse pointer over the question mark icon or tap on the icon, for some information related to the function in question.
 
+## Language
+
+The Language tab allows you to download the latest translation of WebTools-NG, in your language. If your language is not available, then please consider translating your language for WebTools-NG.
+
+Visit the [[Language|Language]] page for more details.
+
 ## Global Settings
 
 On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially if/when you need to troubleshoot WebTools-NG.
