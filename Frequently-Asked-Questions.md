@@ -9,7 +9,6 @@ This is an ongoing list of questions we get asked frequently.
 * **Why do I need to sign-in to plex.tv?**
   * You need to sign-in so we can gather a list of the servers you own from https://plex.tv
 * **Why can't I use Google or other authentication to sign-in?**
-  * Because we are stupid ;)
   * We made it work with plex.tv authentication, but [need help](https://github.com/WebTools-NG/WebTools-NG/issues/310) with the rest
 * **Where are my local settings stored?**
   * In WebTools-NG, you'll find a top menu that allows you to open the log directory.
