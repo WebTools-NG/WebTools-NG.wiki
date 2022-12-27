@@ -32,7 +32,7 @@ This is an ongoing list of questions we get asked frequently.
 
 ### Commandline execution (Automation)
   * Currently, this is not supported
-    * See [Automation](https://github.com/WebTools-NG/WebTools-NG/issues/370) for progress on this
+    * See [GitHub Issue #370](https://github.com/WebTools-NG/WebTools-NG/issues/370) for any progress regarding Automation
 
 
 ***
