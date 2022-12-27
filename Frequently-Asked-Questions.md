@@ -5,7 +5,7 @@ This is an ongoing list of questions we get asked frequently.
 ### WebTools-NG
 
 * **What is WebTools-NG?**
-  * See [here](About)
+  * See the [[About WebTools-NG|About WebTools NG]] page for more details
 * **Why do I need to sign-in to plex.tv?**
   * You need to sign-in so we can gather a list of the servers you own from https://plex.tv
 * **Why can't I use Google or other authentication to sign-in?**
