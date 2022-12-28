@@ -55,5 +55,8 @@
 ### Beta Testing
 * [[Beta Testing|Beta Testing]]
 
+### Disclaimer
+* [[Disclaimer|Disclaimer]]
+
 ### Changelog
 * [[Changelog|https://github.com/WebTools-NG/WebTools-NG/blob/master/CHANGELOG.md]]
