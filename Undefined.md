@@ -456,4 +456,4 @@ For more information regarding these settings, please visit the [Plex Advanced/H
 
 ***
 
-[[Back|ServerSettingsList]]
+[[Back|Server Settings List]]
