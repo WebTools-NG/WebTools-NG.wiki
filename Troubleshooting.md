@@ -8,7 +8,7 @@ To get decent logs, you need to reconfigure WebTools-NG, so after launch, go to 
 * Reproduce the issue
 * Right after reproducing your issue, go to the top menu and select **File > Open Log Directory**
   * select all of the log files and add them to a zip archive file 
-  * upload the zip archive to your [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues) report, Forum Thread or wherever you raised the issue.
+  * upload the zip archive to your [Github Issue Report](https://github.com/WebTools-NG/WebTools-NG/issues), Forum Thread or wherever you raised the issue.
 
 **Note:** _Remember to switch the **Log level to use (Change only if asked by the devs)** level back to **info**, since higher levels may have an impact on performance._
 
