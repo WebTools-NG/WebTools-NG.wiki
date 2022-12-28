@@ -1,5 +1,10 @@
 You may click on the settings button in the top right corner of the Find Media page and adjust the following settings.
 
+Please do NOT forget to configure the Export settings on the Global Settings -> [[Export Settings|Export Settings]] page.  
+Please do NOT forget to configure the Library Mapping settings on the Global Settings -> [[Library Mapping|Library Mapping]] page.
+
+***
+
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-03c.png)
 
 * **Note: \* Click here for general settings regarding export \***
@@ -20,11 +25,6 @@ You may click on the settings button in the top right corner of the Find Media p
 ***
 
 **Note:** _After making any changes to the settings here, please close and restart WebTools-NG, thanks._
-
-***
-
-Please do NOT forget to configure the Export settings on the Global Settings -> [[Export Settings|Export Settings]] page.  
-Please do NOT forget to configure the Library Mapping settings on the Global Settings -> [[Library Mapping|Library Mapping]] page.
 
 ***
 
