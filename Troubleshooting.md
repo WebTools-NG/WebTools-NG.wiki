@@ -1,4 +1,4 @@
-If you are creating a [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues) report or you want to troubleshoot some problem with WebTools-NG, logs are the way to go and they are mandatory, where appropriate, if you are creating a [Github Issue](https://github.com/WebTools-NG/WebTools-NG/issues) report.
+If you are creating a [Github Issue Report](https://github.com/WebTools-NG/WebTools-NG/issues) or you want to troubleshoot some problem with WebTools-NG, logs are the way to go and they are mandatory, where appropriate, if you are creating a [Github Issue Report](https://github.com/WebTools-NG/WebTools-NG/issues).
 
 To get decent logs, you need to reconfigure WebTools-NG, so after launch, go to Global Settings > [[General Settings|General Settings]] and do the following:
 
