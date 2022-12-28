@@ -52,11 +52,11 @@
 ### Licenses
 * [[Licenses|Licenses]]
 
-### Beta Testing
-* [[Beta Testing|Beta Testing]]
-
 ### Disclaimer
 * [[Disclaimer|Disclaimer]]
+
+### Beta Testing
+* [[Beta Testing|Beta Testing]]
 
 ### Changelog
 * [[Changelog|https://github.com/WebTools-NG/WebTools-NG/blob/master/CHANGELOG.md]]
