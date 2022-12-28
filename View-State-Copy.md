@@ -8,7 +8,7 @@ Before doing anything else, select which server you wish to work with from the s
 
 ***
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/viewstatecopy/ViewStateCopy-b.png" />
+<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/viewstatecopy/ViewStateCopy-c.png" />
 
 After selecting the server to use, select the user to copy from, in the `Select User to copy from` drop down menu and select the user to copy to, from the `Select User to copy to` drop down menu.
 
