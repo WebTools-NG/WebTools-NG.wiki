@@ -20,13 +20,13 @@ Click on the Home icon to return to the WebTools-NG Welcome page at any time.
 
 You may expand or collapse the sidebar menu by clicking on the double arrow icon on the bottom left of the window.
 
-## Download module
+## Download
 
 The Download module has a number of settings for you to set. Please discuss the subject of bandwidth with the server owners that share with you, before setting a bandwidth limit. If you are unable to discuss the matter, then please be respectful and set the bandwidth limit to the bare minimum, thanks.
 
 Visit the [[Download|Download]] page for more details.
 
-## ExportTools module
+## ExportTools
 
 The ExportTools module has a number of important settings that you should select. Click on the Settings icon <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="20" height="20" /> in the top right corner of the page.
 
@@ -34,7 +34,7 @@ Also, be sure to check the Global Settings > [[Export Settings|Export Settings]]
 
 Visit the [[ExportTools|ExportTools]] page for more details.
 
-## Plex Media Server module
+## Plex Media Server
 
 This module consists of a number of sub modules. You may select the sub-module you wish to use below the Plex Media Server option.
 
@@ -47,7 +47,7 @@ The currently available modules include:
 
 Visit the [[Plex Media Server|Plex Media server]] page for more details.
 
-## Plex.tv module
+## Plex.TV
 
 This module will show some details about those who share your Plex Media Server/s. There are no other settings or requirements to use this module.
 
