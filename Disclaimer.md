@@ -12,7 +12,7 @@ If you have any concerns regarding the content of this Wiki, please contact [Web
 
 Furthermore, WebTools-NG is in no way affiliated with Plex Inc. or any of it's affiliates. WebTools-NG is an independent software development of the developers of WebTools-NG.
 
-WebTools-NG will not be liable for any false, inaccurate, inappropriate or incomplete information presented on this website or within the WebTools-NG application.
+WebTools-NG will not be liable for any false, inaccurate, inappropriate or incomplete information presented on this Wiki or within the WebTools-NG application.
 
 Any reliance you place on this information or the application is entirely at your own risk.
 
