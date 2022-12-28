@@ -97,9 +97,11 @@ This may also work for Open Office etc. (not tested).
    * Click on `View by:` and select large or small icons
    * Click on `Region`.
    * In the `Region` dialogue, click on the `Additional Settings` button (bottom right of the dialogue).
-   * Type a new separator in the `List separator:` box. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
+   * Type a new separator in the `List separator:` box. **The | Pipe Character is the recommended separator.**
    * Click `OK` twice and close the `Control Panel`.
    * Open WebTools-NG and click on Global Settings > [[Export Settings|Export Settings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
+
+**Note:** _If any character other than the pipe | character is used for the List separator, and that character is contained within a Plex description field, it may cause the output file to be scrambled when opened in MS Excel, Libre Office, etc..._
 
 **Alternative way to get to the Region settings in Windows 10:**
    * Click on `Start Menu` button
@@ -109,7 +111,7 @@ This may also work for Open Office etc. (not tested).
    * Click on `Additional date, time & regional settings` (top right of window)
    * Click on `Change date, time or number formats` (under Region)
    * Click on `Additional settings` (bottom right of dialogue)
-   * Type a new separator in the `List separator:` box. **The | Pipe Character is the recommended separator.** _If any other character is used and is contained within the description field, it may cause the output file to be scrambled._
+   * Type a new separator in the `List separator:` box. **The | Pipe Character is the recommended separator.**
    * Click on OK.
    * Close all open windows.
    * Open WebTools-NG and click on Global Settings > [[Export Settings|Export Settings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
