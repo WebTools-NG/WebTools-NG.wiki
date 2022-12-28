@@ -18,6 +18,9 @@ Before entering this module, make sure you have selected a server to work with. 
 
 Click on the `Select Media Library` drop down menu and select the library you wish to work with. The following information will appear showing the configured `PMS` database location and the current location on your `Workstation` or Server device.
 
+* **Return**
+   * Click on the Return button to return you to the Global Settings page.
+
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/05%20-%20Library%20Mapping%20dialogue-a.png)
 
 To change the folder/directory path, click on the address shown under `PMS` or `Workstation` in order to change it.
@@ -27,6 +30,9 @@ This may require you to enter the UNC (\\\Device Name\path\path) address for you
 This may also depend on your PC/Laptop OS.
 
 The changes made to your library paths should be retained for any subsequent use, but do check that the paths are correct if you have any issues using Find Media.
+
+* **Return**
+   * Click on the Return button to return you to the Global Settings page.
 
 ***
 
