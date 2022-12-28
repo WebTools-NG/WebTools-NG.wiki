@@ -114,6 +114,8 @@ This may also work for Open Office etc. (not tested).
    * Close all open windows.
    * Open WebTools-NG and click on Global Settings > [[Export Settings|Export Settings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
 
+**Note:** _If any character other than the pipe | character is used for the List separator, and that character is contained within a Plex description field, it may cause the output file to be scrambled when opened in MS Excel, Libre Office, etc..._
+
 ***
 
 [[Back|Global Settings]] | [[Next|Troubleshooting]]
