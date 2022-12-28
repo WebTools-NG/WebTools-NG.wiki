@@ -18,7 +18,7 @@ This is an ongoing list of questions we get asked frequently.
 * **Is this safe?**
   * We hope/think so, since everything is done using Plex authentication
 * **I can only select my own servers?**
-  * This is by design, since WebTools-NG is an admin tool for the Plex Media Server Owner, however, you may now select a server that has been shared with you from the Server selector drop down menu.
+  * This is by design, since WebTools-NG is an admin tool for the Plex Media Server Owner, however, you may now select a server that has been shared with you from the Server selector drop down menu in the Download module.
 
 ***
 
