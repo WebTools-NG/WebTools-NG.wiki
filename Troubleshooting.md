@@ -16,7 +16,7 @@ To report any issues with the website or this wiki, please add a [Website Issue 
 
 ## Download
 
-Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
+Make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerSelect-01.png)
 
