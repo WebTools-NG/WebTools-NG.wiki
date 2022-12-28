@@ -41,7 +41,7 @@ See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for details on se
 
 ## Beta Testing
 
-If you have the time, please consider signing up for [[Beta Testing|Beta Testing]]
+If you have the time, please consider signing up for [[Beta Testing|Beta Testing]].
 
 ***
 
