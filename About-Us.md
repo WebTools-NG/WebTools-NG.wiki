@@ -1,4 +1,4 @@
-WebTools-NG was brought to you by:
+WebTools-NG is brought to you by:
 
 Tommy (aka [dane22](https://forums.plex.tv/u/dane22/summary)), a Plex community member ([ukdtom](https://github.com/ukdtom) on GitHub)  
 Casper (aka [CPSO](https://forums.plex.tv/u/CPSO/summary)), a Plex community member ([CPSO](https://github.com/CPSO) on GitHub)
