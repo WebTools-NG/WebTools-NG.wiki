@@ -107,7 +107,7 @@ This tells you where Plex finds the file on the server.
 **Target File:**  
 This tells where the file will be saved on your system.
 
-**Errors:**
+**Errors:**  
 This will alert you to any errors that you may encounter. We hope that will be none, but this is the internet after all.
 
 ***
