@@ -1,6 +1,11 @@
 Custom Levels are used to provide you with a means of customizing the output of your data. You may include or exclude any of the various fields in your .csv/.xlsx file.
 
-See [[All Built in Levels|All Built in Levels]], [[All Available Fields for Levels|All Available Fields for Levels]] or [[All Available Fields for Playlists|All Available Fields for Playlists]] for a list of available fields for the type of export you intend to output.
+See the following links for details regarding all of the available fields for Custom Levels.  
+* [[All Available Fields for Levels|All Available Fields for Levels]]
+* [[All Available Fields for Playlists|All Available Fields for Playlists]]
+
+See the link below for all available levels for the ExportTools module.
+* [[All Built in Levels|All Built in Levels]]
 
 ***
 
@@ -38,12 +43,6 @@ To create a custom level of your very own, follow the steps below:
 **Note:** _When exporting Art and/or Posters, do note that the art and/or posters may not be in the specified resolution. This is due to the way Plex exports the images. The resolution may depend on the image resolution and aspect ratio of the images that your Plex Media Server has stored and the image resolution and aspect ratio you have specified in the settings._
 
 **Note:** _If you choose to output the `Sort Title` field, then be aware it may not be populated, because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools._
-
-***
-
-* [[All Built in Levels|All Built in Levels]]
-* [[All Available Fields for Levels|All Available Fields for Levels]]
-* [[All Available Fields for Playlists|All Available Fields for Playlists]]
 
 ***
 
