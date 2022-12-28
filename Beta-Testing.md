@@ -56,4 +56,4 @@ Thank You! 👍
 
 ***
 
-[[Back|Licenses]] | [[Next|Disclaimer]]
+[[Back|Disclaimer]]
