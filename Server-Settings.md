@@ -59,4 +59,4 @@ See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for details on se
 
 ***
 
-[[Back|Find Media]] | [[Next|View State Copy]]
+[[Back|Find Media Settings]] | [[Next|View State Copy]]
