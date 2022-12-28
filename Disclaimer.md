@@ -19,4 +19,4 @@ Any reliance you place on this information or the application is entirely at you
 The Developers - WebTools-NG
 
 ***
-[[Back|Beta Testing]]
+[[Back|Licenses]] | [[Next|Beta Testing]]
