@@ -12,7 +12,7 @@ To access the module, click on Plex Media Server, then click on `Server Settings
 
 ***
 
-Before doing anything else, select which server you wish to work with from the server selector drop down menu.
+Before entering this module, select which server you wish to work with from the server selector drop down menu.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerSelect-01.png)
 
