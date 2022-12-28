@@ -6,10 +6,10 @@ Here we list all known issues with WebTools-NG.
   * An active Internet Connection is required in order for WebTools-NG to communicate with your Plex Media Server/s via https://plex.tv. Your Plex Media Server does NOT need to be configured for Remote Access at all, but an active Internet connection is required and your Plex Media Server needs to be online and properly authenticated with plex.tv.
 
 * **Switch Language**
-  * When switching language, the top menu is not updated to the new language until after a restart of the WebTools-NG application [#32](https://github.com/WebTools-NG/WebTools-NG/issues/32)
+  * When switching language, the top menu is not updated to the new language until after a restart of the WebTools-NG application [GitHub Issue #32](https://github.com/WebTools-NG/WebTools-NG/issues/32)
 
 * **Column Separator**
-  * ExportTools Settings. If any character is used as a column separator and that character is contained within the Plex description for a Movie or TV Show, it may cause the ExportTools output file to become scrambled. We recommend that you only use the **|** Pipe character as the separator. [#183](https://github.com/WebTools-NG/WebTools-NG/issues/183)
+  * ExportTools Settings. If any character is used as a column separator and that character is contained within the Plex description for a Movie or TV Show, it may cause the ExportTools output file to become scrambled. We recommend that you only use the **|** Pipe character as the separator. [GitHub Issue #183](https://github.com/WebTools-NG/WebTools-NG/issues/183)
 
 * **Automatic Login**
   * When logging in automatically by using your Plex Token, especially when using a script/batch file, the login may fail due to a change in your Plex token. Plex will change the Plex Token under some circumstances and that may render your old token unusable. Please check that your Plex Token is up to date before creating an Issue report, thanks.
@@ -34,7 +34,7 @@ See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for details on se
 * **Exporting to .xlsx**
   * When exporting to XLSX, and the library is very large, there's a possibility that it may never finish
   * This is due to the way we currently handle XLSX, where everything is held in memory
-    * See: https://github.com/WebTools-NG/WebTools-NG/issues/331
+    * See: [GitHub Issue 331](https://github.com/WebTools-NG/WebTools-NG/issues/331)
     * **Note:** _exporting to a CSV file is fine, so if exporting very large libraries, use only CSV for now_  
     **Note:** _Exporting as XLSX is currently disabled_
 
