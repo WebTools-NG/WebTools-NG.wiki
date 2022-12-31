@@ -1,4 +1,4 @@
-The ExportTools module allows you to export any or all of the information about your media into an .csv and/or .xlsx file.
+The ExportTools module allows you to export any or all of the information about your media into a .csv and/or .xlsx file.
 
 ***
 
@@ -34,7 +34,7 @@ From the `Export Level` drop down menu, select the Export Level you wish to use.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LevelSelect4.png)
 
-After you have made all of the necessary selections, then you may click on the `Export Media` button to output your selections to an .csv and/or .xlsx file.
+After you have made all of the necessary selections, then you may click on the `Export Media` button to output your selections to a .csv and/or .xlsx file.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-ExportMedia.png)
 
