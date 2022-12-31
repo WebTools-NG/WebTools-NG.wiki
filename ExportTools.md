@@ -1,4 +1,4 @@
-The ExportTools module allows you to export any or all of the information about your media into an .xlsx and/or .csv file.
+The ExportTools module allows you to export any or all of the information about your media into an .csv and/or .xlsx file.
 
 ***
 
@@ -34,7 +34,7 @@ From the `Export Level` drop down menu, select the Export Level you wish to use.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LevelSelect4.png)
 
-After you have made all of the necessary selections, then you may click on the `Export Media` button to output your selections to an .xlsx and/or .csv file.
+After you have made all of the necessary selections, then you may click on the `Export Media` button to output your selections to an .csv and/or .xlsx file.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-ExportMedia.png)
 
@@ -46,7 +46,7 @@ After clicking on the Export Media button, you may be presented with the followi
 
 ***
 
-**Note:** _If you choose `Select Export Type` to be Playlists and the `Sub Type` to be Audio, the `Select Media Library` drop down menu will contain a list of your existing Audio playlists. Select a playlist and the contents of that playlist will be output to the .xlsx and/or .csv file. The same applies if you select the Sub Type to be Video._
+**Note:** _If you choose `Select Export Type` to be Playlists and the `Sub Type` to be Audio, the `Select Media Library` drop down menu will contain a list of your existing Audio playlists. Select a playlist and the contents of that playlist will be output to the .csv and/or .xlsx file. The same applies if you select the Sub Type to be Video._
 
 _If you select the `Sub Type` to be Playlists, then you are not able to select anything in the `Select Media Library` drop down menu and the output will be a complete list of all of your existing playlists, but not their contents._
 
