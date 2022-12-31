@@ -2,7 +2,7 @@
 
 _There are some prerequisites though:_
 1. _Your TV Show library must have been created with or converted to use the new `Plex TV Series` agents._
-2. _If your TV Show library was converted to the new `Plex TV Series` agents, then you MUST run Refresh Metadata for the entire TV Show library._
+2. _If your TV Show library was converted to the new `Plex TV Series` agents, then you `MUST` run Refresh Metadata for the entire TV Show library._
 
 **Note:** _From v1.1.1 onwards, both the TMDB and the TVDB are used for lookup purposes._
 
