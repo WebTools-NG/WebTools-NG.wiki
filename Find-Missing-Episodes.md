@@ -34,7 +34,7 @@ _Right click on the image and select `Open Image in New Tab` for a better view o
 You may use this information to help correct any misnamed/disordered episodes in your PMS TV Show library and/or to Find Missing Episodes in your TV Show library.
 
 Under the Missing column, you may notice:
-   * `OK`. This means that your episode count matches the online databases, so no missing episodes.
+   * `OK`. This means that your episode count matches the online databases, so you probably have no missing episodes.
    * `Episode mismatch`. This will usually indicate missing episodes from your TV Show. Check the [TVDB](https://www.thetvdb.com/) and/or [TMDB](https://www.themoviedb.org/?language=en) listings for the show to determine which episodes are missing from your library.
    * `Guid problem found, please refresh metadata, or sort order not avail at cloud provider`.
       * This may indicate that 'Refresh Metadata' is required for the TV Show.
