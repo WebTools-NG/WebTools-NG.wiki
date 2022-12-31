@@ -14,21 +14,21 @@ Some of the various features and settings contained within WebTools-NG are outli
 
 ## Home
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Home01.png" width="20"> Click on the Home icon to return to the WebTools-NG Welcome page at any time.
+Click on the Home icon to return to the WebTools-NG Welcome page at any time.
 
 ## Sidebar Menu
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SidebarMenuSM.png" width="20"> You may expand or collapse the sidebar menu by clicking on the double arrow icon on the bottom left of the window.
+You may expand or collapse the sidebar menu by clicking on the double arrow icon on the bottom left of the window.
 
 ## Download
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Download.png" width="20"> The Download module has a number of settings for you to set. Please discuss the subject of bandwidth with the server owners that share with you, before setting a bandwidth limit. If you are unable to discuss the matter, then please be respectful and set the bandwidth limit to the bare minimum, thanks.
+The Download module has a number of settings for you to set. Please discuss the subject of bandwidth with the server owners that share with you, before setting a bandwidth limit. If you are unable to discuss the matter, then please be respectful and set the bandwidth limit to the bare minimum, thanks.
 
 Visit the [[Download|Download]] page for more details.
 
 ## ExportTools
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ET-256.png" width="20"> The ExportTools module has a number of important settings that you should select. Click on the Settings icon <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="20" height="20" /> in the top right corner of the page.
+The ExportTools module has a number of important settings that you should select. Click on the Settings icon <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="20" height="20" /> in the top right corner of the page.
 
 Also, be sure to check the Global Settings > [[Export Settings|Export Settings]] page, for further settings.
 
@@ -36,7 +36,7 @@ Visit the [[ExportTools|ExportTools]] page for more details.
 
 ## Plex Media Server
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/PlexLogo.png" width="20"> This module consists of a number of sub modules. You may select the sub-module you wish to use below the Plex Media Server option.
+This module consists of a number of sub modules. You may select the sub-module you wish to use below the Plex Media Server option.
 
 The currently available modules include:
 
@@ -49,27 +49,27 @@ Visit the [[Plex Media Server|Plex Media server]] page for more details.
 
 ## Plex.TV
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex-tv.png" width="20"> This module will show some details about those who share your Plex Media Server/s. There are no other settings or requirements to use this module.
+This module will show some details about those who share your Plex Media Server/s. There are no other settings or requirements to use this module.
 
 Visit the [[Plex.TV|Plex.TV]] page for more details.
 
 ## Module Settings
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="20"> Look for the settings icon in the top right corner of a module page. You may click on this icon to adjust various settings for the module in question. You should always check the settings before using any module.
+Look for the settings icon in the top right corner of a module page. You may click on this icon to adjust various settings for the module in question. You should always check the settings before using any module.
 
 ## Tool Tips
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/ToolTip-a.png" width="20"> Roll your mouse pointer over the question mark icon or tap on the icon, for some information related to the function in question.
+Roll your mouse pointer over the question mark icon or tap on the icon, for some information related to the function in question.
 
 ## Language
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Language Settings Logo.png" width="20"> The Language tab allows you to download the latest translation of WebTools-NG, in your language. If your language is not available, then please consider translating your language for WebTools-NG.
+The Language tab allows you to download the latest translation of WebTools-NG, in your language. If your language is not available, then please consider translating your language for WebTools-NG.
 
 Visit the [[Language|Language]] page for more details.
 
 ## Global Settings
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Global Icon II.png" width="20"> On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially if/when you need to troubleshoot WebTools-NG.
+On the Global Settings tab, you are able to set various parameters. These parameters should be configured, especially if/when you need to troubleshoot WebTools-NG.
 
 Other Settings found in Global Settings include:  
 * [[General Settings|General Settings]]
@@ -81,7 +81,7 @@ Visit the [[Global Settings|Global Settings]] page for more details.
 
 ## Additional Settings
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WebTools-24-NG.png" width="20"> When opening the WebTools-NG program from the commandline, you may append the following:
+When opening the WebTools-NG program from the commandline, you may append the following:
 
 `X-Plex-Token=(Your_Plex_Token_Here)`
 
@@ -93,7 +93,7 @@ To find your Plex Token, see this page: [Finding a Plex authentication token](ht
 
 ## Beta Testing
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Beta.png" width="20"> If you have the time, please consider signing up for [[Beta Testing|Beta Testing]]
+If you have the time, please consider signing up for [[Beta Testing|Beta Testing]]
 
 ***
 
