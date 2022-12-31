@@ -14,7 +14,7 @@ To use ExportTools to Find Missing Episodes, see the [[Find Missing Episodes|Fin
 
 ***
 
-To customise the data output by ExportTools, click on ExportTools, then [[Custom Levels|Custom Levels]] (displayed under the ExportTools menu item), to create any Custom Levels you may wish to use to export your media information with.
+To customise the data output by ExportTools, click on ExportTools, then [[Custom Levels|Custom Levels]] (displayed under the ExportTools menu item), to create any Custom Levels you may wish to use, to export your media information with.
 
 See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for a video and more details on creating a Custom Level etc...
 
