@@ -1,5 +1,13 @@
 The ExportTools module allows you to export any or all of the information about your media into an .xlsx and/or .csv file.
 
+***
+
+Before entering this module, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerSelect-01.png)
+
+***
+
 To customise the data output by ExportTools, click on ExportTools, then [[Custom Levels|Custom Levels]] (displayed under the ExportTools menu item), to create any Custom Levels you may wish to use to export your media information with.
 
 See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for more details on creating a Custom Level etc...
@@ -9,12 +17,6 @@ See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for more details 
 Please check the [[ExportTools module Settings|ExportTools Settings]] and the Global-Settings > [[Export Settings|Export Settings]] page and make sure you have configured them correctly.
 
 To use ExportTools to Find Missing Episodes, see the [[Find Missing Episodes|Find Missing Episodes]] page.
-
-***
-
-Before you proceed, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
-
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerSelect-01.png)
 
 ***
 
