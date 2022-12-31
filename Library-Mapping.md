@@ -4,13 +4,13 @@ The local file/directory path will then be compared to the Plex Media Server dat
 
 ***
 
-**Note:** _In order to use this settings module, you must be local to your Plex Media Server media storage device._
-
-***
-
 Before entering this module, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerSelect-01.png)
+
+***
+
+**Note:** _In order to use this settings module, you must be local to your Plex Media Server media storage device._
 
 ***
 
