@@ -2,7 +2,11 @@
 
 ***
 
-Before entering this module, select which server you wish to work with from the server selector drop down menu.
+To access the module, click on Plex Media Server, then click on `Server Settings` below it.
+
+***
+
+**Note:** _You must select a server to use before you enter the Server Settings module. If you fail to do so, then the `Select Settings Group` may not be populated. Exit the Server Settings module, select a Server from the drop down menu at the top of the window and then re-enter the Server Settings module._
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerSelect-01.png)
 
@@ -14,8 +18,6 @@ For more information regarding these settings, please visit the [Plex Advanced/H
 
 For a full list of all the Groups and Server Settings, see the [[Server Settings List| Server Settings List]].
 
-To access the module, click on Plex Media Server, then click on `Server Settings` below it.
-
 ***
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings01c.png)
@@ -24,9 +26,7 @@ Next, select which filter settings you wish to use, `Show only hidden settings`,
 
 ***
 
-**Note:** _You must select a server to use before you enter the Server Settings module. If you fail to do so, then the `Select Settings Group` may not be populated. Exit the Server Settings module, select a Server from the drop down menu at the top of the window and then re-enter the Server Settings module._
-
-Then click on the Select Settings Group drop down menu and scroll through the list of settings groups.
+Then click on the `Select Settings Group` drop down menu and scroll through the list of settings groups.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings02a.png)
 
