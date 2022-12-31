@@ -22,7 +22,7 @@ For a full list of all the Groups and Server Settings, see the [[Server Settings
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings01c.png)
 
-Next, select which filter settings you wish to use, `Show only hidden settings`, `Show only advanced settings` or `Show all settings`.
+Select which filter settings you wish to use, `Show only hidden settings`, `Show only advanced settings` or `Show all settings`.
 
 ***
 
