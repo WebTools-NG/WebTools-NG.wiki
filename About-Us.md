@@ -52,7 +52,7 @@ Please consider signing up to the <a href="https://www.themoviedb.org/signup">TM
 
 ***
 
-From everyone here, thank you for using WebTools-NG. We hope you enjoy it and find it useful and please recommend the program to your friends, and once again, thank you for using and/or contributing to WebTools-NG. :)
+From everyone here, thank you for using WebTools-NG. We hope you enjoy it and find it useful and please recommend the program to your friends, and once again, thank you for using and/or contributing to WebTools-NG. <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Smiley01.png" width="18" />
 
 ***
 
