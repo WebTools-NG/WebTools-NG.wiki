@@ -51,7 +51,7 @@ In the filter dialogue drop down menu, you may select to `include` or `exclude` 
 
 You may also add multiple filters by clicking on the `And` button. After clicking on `And`, enter the text you wish to include/exclude and press enter, the media list will then display items according to all of your search/filter criteria.
 
-When your filtered search is done, open the filter dialogue again and click on the `Clear` button to remove all filters and return you to the complete Media list.
+When your filtered search is done, click on `Title` to open the filter dialogue again and click on the `Clear` button to remove all filters. Click on `Title` to close the filter dialogue and return you to the complete Media list.
 
 ***
 
