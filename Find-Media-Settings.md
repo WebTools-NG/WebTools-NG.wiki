@@ -24,7 +24,7 @@ Please do NOT forget to configure the Library Mapping settings on the Global Set
 
 ***
 
-**Note:** _After making any changes to the settings here, please close and restart WebTools-NG, thanks._
+**Note: _After making any changes to the settings here, please close and restart WebTools-NG, thanks._**
 
 ***
 
