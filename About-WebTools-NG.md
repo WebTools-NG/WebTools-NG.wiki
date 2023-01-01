@@ -1,6 +1,6 @@
 **WebTools-NG** is a standalone program for desktop PC's and Laptops running **Windows**, **Linux** or **Mac**.
 
-WebTools-NG is intended to help maintain a Plex Media Server and keep it and your media in working order, working just the way you want it to.
+WebTools-NG is intended to help maintain a Plex Media Server and keep it and your media in working order, working just the way it should.
 
 There are many features and functions of WebTools-NG that will help keep your media organised, making Plex Media Server run more efficiently, allowing you to enjoy all that your media has to offer.
 
