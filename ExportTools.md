@@ -50,8 +50,6 @@ After clicking on the Export Media button, you may be presented with the followi
 
 _If you select the `Sub Type` to be Playlists, then you are not able to select anything in the `Select Media Library` drop down menu and the output will be a complete list of all of your existing playlists, but not their contents._
 
-**Note:** _If you choose to output the `Sort Title` field, then be aware it may not be populated, because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools._
-
 **Note:** _If you select Library in the `Select Export Type` menu and then select `Libraries` in the `Select Sub Type` menu, there will be no selections available in the `Select Media Library` or `Export Level` menus, as the Library selection will output the definitions of your Libraries and NOT their contents._
 
 ***
