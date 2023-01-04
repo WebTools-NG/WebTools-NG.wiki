@@ -34,6 +34,12 @@ Click on the show Queue button to view your current download queue
 **Note:** _The progress bar, shown under the `Select server` and `Select Media Library` drop down menus, will display the progress of reading the Server, Library and Media lists. The progress bar will be displayed in yellow and show the overall progress while WebTools-NG is reading the lists. The Media list will not be fully populated until the progress bar turns completely green (as shown above)._ 
 
 ***
+
+An example of the progress bar in action, after entering the Download module:
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/DownloadProgress.png)
+
+***
   
 Click on any item in the Media list to select an item. A dialogue will appear that will allow you to select that item and it's subtitle/s or local assets for download. The item/s will be added to the queue as soon as you click on their checkbox.
 
