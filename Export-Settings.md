@@ -25,13 +25,19 @@ The message will no longer display once you have configured the `Select Export D
 * **What to use if a field cannot be found**
    * This option allows you to set the character/s you wish to use when a field is blank, or cannot be found.
 * **Delimiter between columns in CSV file (Use 9 for TAB)**
-   * This option allows you to set the column separator so that Excel/Open Office etc. is able to distinguish the columns within the .csv file. It is recommended that you use the pipe character `|` as the separator.
+   * This option allows you to set the column separator so that Excel/Open Office etc. is able to distinguish the columns within the .csv file.
 * **Replace Return character with**
    * This option allows you to set the word or characters used to replace the hidden Return (Line Feed/Line End) characters within the .csv file. `<Return>` is the recommended default.
 * **Replace NewLine character with**
    * This option allows you to set the word or characters used to replace the hidden NewLine (Line Feed/Line End) characters within the .csv file. `<Newline>` is the recommended default.
 * **Return**
    * Click on the `Return` button to return you to the Global Settings page.
+
+***
+
+Note: We recommend using the pipe | character as the Delimiter between columns in a .csv file, since we have never seen this character used in a Movie, TV Show or Episode title or in any description of these items, making it the ideal character to use as a column separator.
+
+On the otherhand, we can demonstarte plenty of titles and descriptions, that include a comma, dash, semi colon or colon and we have seen the odd tab character used in error also. The use of any of these characters as the column separator will cause the column count to be inaccurate when opening the .csv output file in Excel etc. The result is a very messed up display of the data.
 
 ***
 
