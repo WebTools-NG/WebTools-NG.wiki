@@ -37,7 +37,7 @@ The message will no longer display once you have configured the `Select Export D
 
 **Note:** _We recommend using the pipe `|` character as the `Delimiter between columns in a .csv file`, since we have never seen this character used in a Movie, TV Show or Episode title or in any description of these items, making it the ideal character to use as a column separator._
 
-_On the otherhand, we can demonstarte plenty of titles and descriptions, that include a comma, dash, semi colon or colon and we have seen the odd tab character used in error also. The use of any of these characters as the column separator will cause the column count to be inaccurate when opening the .csv output file in Excel etc. The result is a very messed up display of the data._
+_On the otherhand, we can demonstrate plenty of titles and descriptions, that include a comma, dash, semi colon or colon and we have seen the odd tab character used in error also. The use of any of these characters as the column separator will cause the column count to be inaccurate when opening the .csv output file in Excel etc. The result is a very messed up display of the data._
 
 ***
 
