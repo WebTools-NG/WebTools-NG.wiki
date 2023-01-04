@@ -20,7 +20,7 @@ The PMS (Plex Media Server) Settings page allows you to set some important limit
    * This defines the number of Tracks to grab each time WebTools-NG makes a call to the server for the list of files to process.
 * **Amount of photos (Default: 30)**
    * This defines the number of Photos to grab each time WebTools-NG makes a call to the server for the list of files to process.
-* **Amount of playlists (Default: 30)**
+* **Amount of playlist (Default: 30)**
    * This defines the number of items in a Playlist to grab each time WebTools-NG makes a call to the server for the list of files to process.
 * **Amount of libraries (Default: 30)**
    * This defines the number of Libraries to grab each time WebTools-NG makes a call to the server for the list of files to process.
