@@ -22,7 +22,7 @@ You may expand or collapse the sidebar menu by clicking on the double arrow icon
 
 ## Download
 
-The Download module has a number of settings for you to set. Please discuss the subject of bandwidth with the server owners that share with you, before setting a bandwidth limit. If you are unable to discuss the matter, then please be respectful and set the bandwidth limit to the bare minimum, thanks.
+The Download module has a number of settings for you to set. Please discuss the subject of bandwidth with the server owners that share with you, before setting a bandwidth limit. If you are unable to discuss the matter, then please be respectful and set the bandwidth limit to the lowest suitable setting, thanks.
 
 Visit the [[Download|Download]] page for more details.
 
