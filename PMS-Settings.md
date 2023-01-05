@@ -23,7 +23,7 @@ The PMS (Plex Media Server) Settings page allows you to set some important limit
 * **Playlist content data (Default: 30)**
    * This defines the number of Playlist content data items to grab each time WebTools-NG makes a call to the server.
 * **Library data (Default: 30)**
-   * This defines the number of Libraries to grab each time WebTools-NG makes a call to the server for the list of files to process.
+   * This defines the number of Libraries to grab each time WebTools-NG makes a call to the server.
 * **Playlists data (Default: 30)**
    * This defines the number of Playlists data items to grab each time WebTools-NG makes a call to the server.
 * **Return**  
