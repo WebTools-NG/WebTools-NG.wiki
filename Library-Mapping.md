@@ -14,7 +14,7 @@ Before entering the `Find Media` module, make sure you have selected a server to
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/04%20-%20Library%20Mapping-b.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/04%20-%20Library%20Mapping-c.png)
 
 Click on the `Select Media Library` drop down menu and select the library you wish to work with. The following information will appear showing the configured `PMS` database location and the current location on your `Workstation` or Server device.
 
