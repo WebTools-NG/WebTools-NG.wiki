@@ -4,7 +4,7 @@ The PMS (Plex Media Server) Settings page allows you to set some important limit
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/03%20-%20PMS%20Settings-b.png)
 
-* **Timeout when requesting info from PMS in sec**
+* **Timeout when requesting data from PMS in sec**
    * This option will increase or decrease the timeout when communicating with your server. You may need to set this to a higher value if you have a slow server device, such as a NAS, otherwise the default value should suffice.
 * **Movie data (Default: 30)**
    * This defines the number of Movie data items to grab each time WebTools-NG makes a call to the server.
