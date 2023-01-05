@@ -16,7 +16,7 @@ Please check the [[Find Media Settings|Find Media Settings]] <img src="https://g
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-01b.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/FindMedia/FindMedia-01c.png)
 
 Click on the `Select Media Library` drop down menu and select the library you wish to work with.
 
