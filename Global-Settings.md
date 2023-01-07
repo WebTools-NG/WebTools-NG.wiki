@@ -4,7 +4,7 @@ Setting up General Settings is also important for troubleshooting any problems y
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/GlobalSettings4.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/global-settings-01.png)
 
 * **[[General Settings|General Settings]]**
    * This area allows you to set the global settings for the WebTools-NG program.
