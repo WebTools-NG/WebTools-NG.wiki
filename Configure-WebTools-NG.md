@@ -28,7 +28,7 @@ Visit the [[Download|Download]] page for more details.
 
 ## ExportTools
 
-The ExportTools module has a number of important settings that you should set. Click on the Settings icon <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="20" height="20" /> in the top right corner of the page.
+The ExportTools module has a number of important settings that you should set. Click on the Settings icon <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/settings-button.png" width="20" height="20" /> in the top right corner of the page.
 
 Also, be sure to check the Global Settings > [[Export Settings|Export Settings]] page, for further settings.
 
