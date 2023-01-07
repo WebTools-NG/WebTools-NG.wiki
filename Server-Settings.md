@@ -22,7 +22,7 @@ For a full list of all the Groups and Server Settings, see the [[Server Settings
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings01c.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/serversettings/server-settings-01.png)
 
 Select which filter settings you wish to use, `Show only hidden settings`, `Show only advanced settings` or `Show all settings`.
 
@@ -30,14 +30,14 @@ Select which filter settings you wish to use, `Show only hidden settings`, `Show
 
 Then click on the `Select Settings Group` drop down menu and scroll through the list of settings groups.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings02a.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/serversettings/server-settings-02.png)
 
 Click on a settings group to select that group of settings.
 
 ***
 A list of settings should be displayed. Click on the name of a setting to open that setting's edit dialogue where you may enter a new value for the setting.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings03a.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/serversettings/server-settings-03.png)
 
 ***
 
@@ -45,13 +45,13 @@ The edit dialogue allows you to edit and save new settings.
 
 Please exercise caution here. If you do not know what the setting will do, then leave it alone and consult the [Plex Advanced/Hidden server settings](https://support.plex.tv/articles/201105343-advanced-hidden-server-settings/) page or ask on the [Plex Forums](https://forums.plex.tv/), what this setting will do.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings04d.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/serversettings/server-settings-04.png)
 
 After entering a new value, click on Save.
 
 You may also click on the `Export selected group settings to CSV` button to save the selected group settings to a .csv file or click on the `Export all settings to CSV` button to save all settings to a .csv file.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/PlexSettings05e.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/serversettings/server-settings-05.png)
 
 ***
 
