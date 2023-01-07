@@ -2,13 +2,13 @@ Here, you configure various settings regarding the export of your data.
 
 If you have not configured the `Select Export Directory` setting, you will be presented with a friendly reminder:
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/NoDownloadFolder-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/no-download-folder-01.png)
 
 The message will no longer display once you have configured the `Select Export Directory` setting.
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/02%20-%20ExportTools%20Settings-d.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/02-exporttools-settings-01.png)
 
 * **Select Export Directory**
    * This option will allow you to select a folder for any output files to be stored in. A WebTools-NG folder will be created in your desired location and inside of the WebTools-NG folder, a module folder will be created, EG: ExportTools.
