@@ -14,7 +14,7 @@ After selecting the server to use, select the user to copy from, in the `Select 
 
 You may elect to enable the `Generate a report` option before clicking on the `Copy` button to initiate the transfer of the view state from one user to another.
 
-It should be noted, that both users must be a part of the same server.
+**Note:** _both users must be a part of the same server._
 
 Also note, that things like Play History will show the time the item was transferred into the database, and not the time it was actually watched. Due to this, media in progress might show in "Continue Watching" hub for a short period for the target user.
 
