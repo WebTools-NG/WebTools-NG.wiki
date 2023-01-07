@@ -40,7 +40,7 @@ alt="WebTools-NG Edit Custom Levels" width="400" height="275" border="10" /></a>
 ***
 ### Find Missing Episodes output sample
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissing-Output-06.png)  
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/find-missing-output-01.png)  
 _Right click on the image and select `Open Image in New Tab` for a better view of the image._
 
 Under the Missing column, you may notice:
@@ -54,7 +54,7 @@ Under the Missing column, you may notice:
 
 ### What do the numbers mean?
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/Seasons.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/seasons.png)
 
    * After opening the .csv output from `Find Missing Episodes`, some of you may have been wondering what the numbers mean in the column shown above.
    * The first number in single quotes **' '**, after the curly bracket { indicates the number of the season and the following number after the colon : indicates the number of episodes in that season. E.G. `{'1':40,` This shows Season 1 with 40 episodes. The comma , separates each season and episode count.
