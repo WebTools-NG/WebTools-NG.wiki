@@ -18,7 +18,7 @@ You may stop/resume a download any time, if needed. Simply click on Show Queue >
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/Download-04.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/download-01.png)
 
 ***
 
@@ -37,13 +37,13 @@ Click on the show Queue button to view your current download queue
 
 An example of the progress bar in action, after entering the Download module:
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/DownloadProgress.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/download-progress.png)
 
 ***
   
 Click on any item in the Media list to select an item. A dialogue will appear that will allow you to select that item and it's subtitle/s or local assets for download. The item/s will be added to the queue as soon as you click on their checkbox.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/MediaSelect-04.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/media-select-01.png)
 
 Close the dialogue to return to the Media list.
 
@@ -51,7 +51,7 @@ Close the dialogue to return to the Media list.
 
 You may also click on `Title` at the top of the Media list Title column to show the filter dialogue. Click on `Title` again to close the dialogue. 
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/MediaFilter.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/media-filter.png)
 
 In the filter dialogue drop down menu, you may select to `include` or `exclude` the text you enter into the dialogue. After entering your search/filter text, press enter to initiate the search/filtering.
 
@@ -63,7 +63,7 @@ When your filtered search is done, click on `Title` to open the filter dialogue 
 
 Click on the Show Queue button to view your list of download items.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/ShowQueue.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/show-queue-01.png)
 
 * **Start Queue**  
 Click on this button to commence downloading of the item/s in your download queue
@@ -84,7 +84,7 @@ This will display the overall progress of your downloads
 
 After starting a download, you should see something like this:
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/Downloading.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/downloading.png)
 
 * **Stop Queue**  
 Click on this button to stop the downloading of the item/s in your download queue
