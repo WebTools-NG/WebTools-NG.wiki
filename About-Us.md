@@ -36,7 +36,7 @@ You may download <a href="https://www.plex.tv/en-au/media-server-downloads">Plex
 Please sign up to <a href="https://poeditor.com/join/project?hash=yFjdfkDfup">POEditor</a> and translate WebTools-NG into your language.<br>
 <br>
 <a href="https://www.themoviedb.org/">
-    <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/TMDB-Full.png" width="50">
+    <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/tmdb-full.png" width="50">
 </a>
 <br>
 <a href="https://www.themoviedb.org/">The Movie Database</a>, for providing a very useful API for free, since we are a non profit Open Source project.</a><br>
@@ -44,7 +44,7 @@ Please consider signing up to the <a href="https://www.themoviedb.org/signup">TM
 <br>
 <br>
 <a href="https://www.thetvdb.com/">
-    <img alt="TVDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/TVDB%20Logo.png" width="50">
+    <img alt="TVDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/tvdb-logo.png" width="50">
 </a>
 <br>
 <a href="https://www.thetvdb.com/">The TV Database</a>, for providing a very useful API for free, since we are a non profit Open Source project.</a><br>   
@@ -52,7 +52,7 @@ Please consider signing up to the <a href="https://www.themoviedb.org/signup">TM
 
 ***
 
-From everyone here, thank you for using WebTools-NG. We hope you enjoy it and find it useful and please recommend the program to your friends, and once again, thank you for using and/or contributing to WebTools-NG. <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Smiley01.png" width="18" />
+From everyone here, thank you for using WebTools-NG. We hope you enjoy it and find it useful and please recommend the program to your friends, and once again, thank you for using and/or contributing to WebTools-NG. <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/smiley-01.png" width="18" />
 
 ***
 
