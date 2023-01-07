@@ -32,17 +32,17 @@ From the `Export Level` drop down menu, select the Export Level you wish to use.
 
 **Note:** _If you select `Suggest Naming` (as shown below), this will scrape the database you selected under **Default Id for suggested folder and filename for movies** in [[ExportTools Settings|ExportTools Settings]] (icon, top right of page), for the filenames instead of the actual filenames you have used for your files. It is good practice to name your files the way they are suggested for the best chance of matching your files automatically._
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LevelSelect4.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/et-level-select-01.png)
 
 After you have made all of the necessary selections, then you may click on the `Export Media` button to output your selections to a .csv and/or .xlsx file.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/et-level-select-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/et-exportmedia-01.png)
 
 The Status: box will display the progress of the output.
 
 After clicking on the Export Media button, you may be presented with the following dialogue. This dialogue allows you to select the range of items you would like to export.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/et-exportmedia-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/et-exportmedia-01a.png)
 
 ***
 
