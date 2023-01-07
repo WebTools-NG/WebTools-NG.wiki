@@ -2,7 +2,7 @@ This module is the landing page for several sub-modules. You may select each of 
 
 ***
 
-<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plexsettings/plex-media-server-01.png">
+<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/serversettings/plex-media-server-01.png">
 
 As detailed above, you may select one of the sub-modules from the menu on the left of the window, below the Plex Media Server option, which will allow you to use any of the following sub-modules:
 
