@@ -6,7 +6,7 @@ The local file/directory path will then be compared to the Plex Media Server dat
 
 Before entering the `Find Media` module, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerSelect-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/server-select-01.png)
 
 ***
 
