@@ -4,7 +4,7 @@ Simply select the users name from the `Select User` drop down menu and you will 
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/Plex.TV/Plex-tvSettings-e.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/plex-tv/plex-tv-01.png)
 
 * **Note: \* Click here for general settings regarding export \***  
   * Click on this link to take you to the Gloabl Settings > [[Export Settings|Export Settings]] page
