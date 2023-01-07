@@ -3,7 +3,7 @@ The various settings are explained below.
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/01%20-%20General%20Settings-d.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/01-general-settings-01.png)
 
 * **What file log level to use (Change only if asked by the devs)**
    * The default setting is info. You should change it to verbose or any other setting only when asked to do so.
