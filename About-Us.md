@@ -22,7 +22,7 @@ Language translations are provided by our friends at <img src="https://github.co
 **Special thanks go to the following:**
 
 <a href="https://plex.tv/">
-    <img alt="Plex" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/Plex_logo_2022-03.png" width="50">
+    <img alt="Plex" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/plex-logo-2022-03.png" width="50">
 </a>
 <br>
 <a href="https://plex.tv/">Plex</a>, for providing the best multimedia server EVER!</a><br>
