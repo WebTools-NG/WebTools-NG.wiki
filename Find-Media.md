@@ -8,11 +8,11 @@ The Find Media module allows you to scan your local folders and compare the list
 
 Before entering this module, make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerSelect-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/server-select-01.png)
 
 ***
 
-Please check the [[Find Media Settings|Find Media Settings]] <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/SettingsButton.png" width="20" height="20" /> page and the Global Settings > [[Library Mapping|Library Mapping]] page to make sure all settings are correct.
+Please check the [[Find Media Settings|Find Media Settings]] <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/settings-button.png" width="20" height="20" /> page and the Global Settings > [[Library Mapping|Library Mapping]] page to make sure all settings are correct.
 
 ***
 
