@@ -2,7 +2,7 @@ You may click on the Settings button in the top right corner of the Download mod
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/DownloadSettings-02.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/download/download-settings-01.png)
 
 ***
 
