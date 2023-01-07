@@ -22,11 +22,11 @@ See the [[Hints, Tips and Videos|Hints, Tips and Videos]] page for videos and mo
 
 To use the ExportTools module, make a selection from the `Select Export Type` drop down menu, select the type of library or playlist you wish to export. Then, from the `Select Sub Type` drop down menu, select the library sub type to use.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ETSettings-01b.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/et-settings-01a.png)
 
 From the `Select Media Library` drop down menu, select which library you wish to output from.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-LibrarySelect-a.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/et-libraryselect-01.png)
 
 From the `Export Level` drop down menu, select the Export Level you wish to use.
 
@@ -36,13 +36,13 @@ From the `Export Level` drop down menu, select the Export Level you wish to use.
 
 After you have made all of the necessary selections, then you may click on the `Export Media` button to output your selections to a .csv and/or .xlsx file.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-ExportMedia.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/et-level-select-01.png)
 
 The Status: box will display the progress of the output.
 
 After clicking on the Export Media button, you may be presented with the following dialogue. This dialogue allows you to select the range of items you would like to export.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-ExportMedia%2004.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/et-exportmedia-01.png)
 
 ***
 
