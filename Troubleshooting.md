@@ -18,7 +18,7 @@ To report any issues with the website or this wiki, please add a [Website Issue 
 
 Make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerSelect-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/server-select-01.png)
 
 After entering the Download module page, you may be faced with a progress bar that stops advancing with an endless spinning arrow. When faced with this situation, sometimes it is advantageous to click on another module link in the menu and then return to the Download module.
 
