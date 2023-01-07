@@ -1,6 +1,6 @@
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WT-Welcome-02.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/wtng-welcome.png)
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/WTNGLogo01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/wtng-logo.png)
 
 [![GitHub issues](https://img.shields.io/github/issues/WebTools-NG/WebTools-NG.svg?style=flat)](https://github.com/WebTools-NG/WebTools-NG/issues)
 [![Release](https://img.shields.io/github/release/WebTools-NG/WebTools-NG.svg?style=flat)](https://github.com/WebTools-NG/WebTools-NG/releases/latest)
