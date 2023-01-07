@@ -4,8 +4,8 @@ Before entering any module, make sure you have selected a server to work with. M
 
 ***
 
-#### To find missing files from your Plex Media Server libraries or your file system, use the [[Find Media|Find Media]] module.
-#### To find missing episodes from your Plex Media Server TV Show libraries, use the [[Find Missing Episodes|Find Missing Episodes]] feature of the ExportTools module.
+To find missing files from your Plex Media Server libraries or your file system, use the [[Find Media|Find Media]] module.  
+To find missing episodes from your Plex Media Server TV Show libraries, use the [[Find Missing Episodes|Find Missing Episodes]] feature of the ExportTools module.
 
 ***
 
