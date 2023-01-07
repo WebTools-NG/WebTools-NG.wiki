@@ -15,9 +15,9 @@ Before entering ExportTools, make sure you have selected a server to work with. 
 In order to use the Find Missing Episodes function, you need to make the selections shown below:  
 **Note:** _your TV Show Media Library may be named differently_
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissingEpisodes.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/find-missing-episodes.png)
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/ET-ExportMedia.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/et-exportmedia-01.png)
 
 After making the above selections, click on the Export Media button. The status of the export will be displayed in the Status: box shown above.
 
@@ -26,7 +26,7 @@ A .csv and/or .xlsx file will be output to the export folder you specified in Gl
 The .csv and/or .xlsx file/s will contain a list of the TV Shows in your library along with various information held by your Plex Media Server and information held at the TMDB and/or TVDB for each of the series you have in your library.
 
 Here is a sample of the output file:  
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/FindMissing-Output-06.png)  
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/find-missing-output-01.png)  
 _Right click on the image and select `Open Image in New Tab` for a better view of the image._
 
 You may use this information to help correct any misnamed/disordered episodes in your PMS TV Show library and/or to Find Missing Episodes in your TV Show library.
@@ -40,7 +40,7 @@ Under the Missing column, you may notice:
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/Seasons.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/seasons.png)
    * Some of you may have been wondering what the numbers mean in the column shown above.
    * The first number after the curly bracket { indicates the number of the season and the following number after the colon : indicates the number of episodes in that season. E.G. `{'1':40,` This shows Season 1 with 40 episodes. The comma , separates each season and episode count.
    * In the example shown above, there are 4 seasons, each season containing 40 episodes.
