@@ -8,7 +8,7 @@ To access the module, click on Plex Media Server, then click on `Server Settings
 
 **Note:** _You must select a server to use before you enter the Server Settings module. If you fail to do so, then the `Select Settings Group` may not be populated. Exit the Server Settings module, select a Server from the drop down menu and then re-enter the Server Settings module._
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/ServerSelect-01.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/server-select-01.png)
 
 ***
 
