@@ -9,7 +9,7 @@ See the link below for all available levels for the ExportTools module.
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/CustomLevels6.png)
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/custom-levels-01.png)
 
 To create a custom level of your very own, follow the steps below:
 
