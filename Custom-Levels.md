@@ -4,7 +4,7 @@ See the following links for details regarding all of the available fields for Cu
 * [[All Available Fields for Levels|All Available Fields for Levels]]
 * [[All Available Fields for Playlists|All Available Fields for Playlists]]
 
-See the link below for all available levels for the ExportTools module.
+See the link below for all available built-in levels for the ExportTools module.
 * [[All Built in Levels|All Built in Levels]]
 
 ***
