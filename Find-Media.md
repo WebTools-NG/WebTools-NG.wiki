@@ -3,7 +3,7 @@ The Find Media module allows you to scan your local folders and compare the list
 ***
 
 **Note:** _In order to use this module, you must be local to your Plex Media Server media storage device._  
-**Note:** _The Find Media module does NOT list all files in a library, it will only list missing files._
+**Note:** _The Find Media module does NOT list all files in a library, it will only list missing files. To list all files in a library, use [[ExportTools|ExportTools]] instead._
 
 ***
 
