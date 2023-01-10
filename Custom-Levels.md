@@ -36,9 +36,9 @@ To create a custom level of your very own, follow the steps below:
 
 ***
 
-**Note:** _When selecting the Export Posters or Export Art fields, please make sure you have configured the poster or art dimensions on the ExportTools settings page. See [[ExportTools Settings|ExportTools settings]]. Also, make sure your Custom Level includes at least the Title as well as Export Art and/or Export Posters._
+**Note:** _When selecting the `Export Posters` or `Export Art` fields, please make sure you have configured the poster or art dimensions on the ExportTools settings page. See [[ExportTools Settings|ExportTools settings]]. Also, make sure your Custom Level includes at least the Title as well as Export Art and/or Export Posters._
 
-**Note:** _When adding Export Art, Export Posters, Export Show Art, Export Season Posters or Export Show Posters to a Custom Level, these items will **always** be sorted to the bottom of the list. You may sort any of the fields above these items, but not below them. The field order will resort to these items being at the bottom of the list upon saving the Custom Level. Thanks go to [kiwichick888](https://github.com/kiwichick888) for reminding us of this :)_
+**Note:** _When adding `Export Art`, `Export Posters`, `Export Show Art`, `Export Season Posters` or `Export Show Posters` to a Custom Level, these items will **always** be sorted to the bottom of the list. You may sort any of the fields above these items, but not below them. The field order will resort to these items being at the bottom of the list upon saving the Custom Level. Thanks go to [kiwichick888](https://github.com/kiwichick888) for reminding us of this :)_
 
 **Note:** _When exporting Art and/or Posters, do note that the art and/or posters may not be in the specified resolution. This is due to the way Plex exports the images. The resolution may depend on the image resolution and aspect ratio of the images that your Plex Media Server has stored and the image resolution and aspect ratio you have specified in the settings._
 
