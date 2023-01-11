@@ -23,8 +23,8 @@ You may click on the Settings button in the top right corner of the [[ExportTool
    * This option allows you to replace the `Original Title` field with the `Title` field if the `Original Title` field is empty.
 * **Default "Sort Title" to "Title", if empty**
    * This option allows you to replace the `Sort Title` field with the `Title` field if the `Sort Title` field is empty.
-* **For Suggested filename strip extra info from filename so only essential info is kept**
-   * This option allows you to remove unnecessary information from the suggested filename.
+* **Remove unnecessary information from Suggested filename**
+   * This option allows you to remove any unnecessary information from the suggested filename.
 * **When suggesting file or foldername, use original title**
    * This option allows you to replace the suggested title with the original title.
 * **Don't add a timestamp to export file name**
