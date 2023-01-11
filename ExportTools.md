@@ -40,6 +40,8 @@ After you have made all of the necessary selections, then you may click on the `
 
 The Status: box will display the progress of the output.
 
+***
+
 After clicking on the Export Media button, you may be presented with the following dialogue. This dialogue allows you to select the range of items you would like to export.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/et-exportmedia-01a.png)
