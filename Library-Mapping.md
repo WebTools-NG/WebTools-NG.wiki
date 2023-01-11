@@ -32,7 +32,7 @@ This may also depend on your PC/Laptop OS.
 The changes made to your library paths should be retained for any subsequent use, but do check that the paths are correct if you have any issues using Find Media.
 
 * **Return**
-   * Click on the Return button to return you to the Global Settings page.
+   * Click on the Return button to return you to the `Global Settings` page.
 
 ***
 
