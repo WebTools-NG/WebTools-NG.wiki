@@ -44,7 +44,7 @@ Do NOT forget to configure the Select Export Directory settings on the Global Se
 
 ***
 
-See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for details on creating a custom level and exporting Art & Posters from a Movies library.  
+See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page to create a custom level and export Art & Posters from a Movies library.  
 See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page to set the default column separator for Microsoft Excel in Windows 10.  
 See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for details on importing a .csv file into Microsoft Excel.
 
