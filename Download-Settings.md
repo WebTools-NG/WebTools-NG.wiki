@@ -13,7 +13,7 @@ This sets the maximum number of download errors before a warning message is disp
 * **Timeout when downloading**  
 This sets the amount of time WebTools-NG will wait for a server response, before giving up and/or retrying to download.
 
-**Note:** _Please be respectful and do NOT hog your friends bandwidth. Try to set the bandwidth to the bare minimum._  
+**Note:** _Please be respectful and do NOT hog your friends bandwidth. Try to set the bandwidth to the lowest appropriate level, thanks._  
 **Note:** _You may resume a failed download at a later time, simply click on Show Queue > Start Queue and WebTools-NG will resume where it left off._
 
 ***
