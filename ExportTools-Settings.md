@@ -40,7 +40,7 @@ This button will return you to the ExportTools module page.
 
 ***
 
-Do NOT forget to configure the Select Export Directory settings on the Global Settings > [[Export Settings|Export Settings]] page.
+Do NOT forget to configure the `Select Export Directory` settings on the Global Settings > [[Export Settings|Export Settings]] page.
 
 ***
 
