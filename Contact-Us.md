@@ -1,5 +1,4 @@
 To report any issues with WebTools-NG, please add a [WebTools-NG Issue Report](https://github.com/WebTools-NG/WebTools-NG/issues), thanks.  
-To report any issues with the website or this Wiki, please add a [Website Issue Report](https://github.com/WebTools-NG/manual/issues), thanks.
 
 To contact Tommy (dane22) please click on this [forum link](https://forums.plex.tv/u/dane22/summary).
 
