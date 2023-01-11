@@ -31,7 +31,7 @@ Any assistance you provide will be greatly appreciated and acknowledged.
   * You help your fellow countrymen use WebTools-NG more comfortably
   * Your <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="16" height="16" /> POEditor sign up name will be listed on the `About Us` page in WebTools-NG
 * **Any catches?**
-  * Yes ;)
+  * Yes <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/wink.png" width="18px"></a>
   * If after 14 days, you have not made any translations or otherwise contributed, you may be deleted from the list of credits, so only active translators will receive any credit
 * **How do I see my translations in action?**
   * The second you make a change on the translation site, it's active
