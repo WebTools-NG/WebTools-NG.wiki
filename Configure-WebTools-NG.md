@@ -1,4 +1,4 @@
-WebTools-NG requires an active Internet connection in order to communicate with your Plex Media Server via https://plex.tv.
+WebTools-NG requires an active Internet connection in order to communicate with your Plex Media Server/s via https://plex.tv.
 
 ***
 
