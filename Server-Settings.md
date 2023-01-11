@@ -48,6 +48,8 @@ Please exercise caution here. If you do not know what the setting will do, then 
 
 After entering a new value, click on `Save`.
 
+***
+
 You may also click on the `Export selected group settings to CSV` button to save the selected group settings to a .csv file or click on the `Export all settings to CSV` button to save all settings to a .csv file.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/serversettings/server-settings-05.png)
