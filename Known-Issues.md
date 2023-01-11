@@ -24,7 +24,7 @@ Here we list all known issues with WebTools-NG.
 See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for details on importing a .csv file into Microsoft Excel.
 
 
-## Download module
+## Download
 
 * **Stalled progress**
   * After entering the Download module page, you may be faced with a stalled progress bar and an endless spinning circle. See the [[Troubleshooting|Troubleshooting]] page for some tips on resolving this issue.
