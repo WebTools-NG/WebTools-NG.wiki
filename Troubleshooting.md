@@ -36,8 +36,9 @@ If importing a .csv file into Microsoft Excel and you find blank/missing fields 
 
 **Note:** _The .csv file does NOT contain any text formatting. The Text formatting is applied by Microsoft Excel, in this case._
 
-See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for details on importing a .csv file into Microsoft Excel.  
-See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for details on setting the Default Column Separator for Microsoft Excel in Windows 10.
+See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page to set the default column separator for Microsoft Excel in Windows 10.  
+See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for details on importing a .csv file into Microsoft Excel.
+
 
 ## Beta Testing
 
