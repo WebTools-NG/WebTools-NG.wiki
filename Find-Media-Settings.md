@@ -1,7 +1,7 @@
 You may click on the settings button in the top right corner of the Find Media page and adjust the following settings.
 
-Please do NOT forget to configure the Export settings on the Global Settings -> [[Export Settings|Export Settings]] page.  
-Please do NOT forget to configure the Library Mapping settings on the Global Settings -> [[Library Mapping|Library Mapping]] page.
+Please do NOT forget to configure the `Export settings` on the Global Settings -> [[Export Settings|Export Settings]] page.  
+Please do NOT forget to configure the `Library Mapping` settings on the Global Settings -> [[Library Mapping|Library Mapping]] page.
 
 ***
 
