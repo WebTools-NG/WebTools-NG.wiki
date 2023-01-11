@@ -48,7 +48,7 @@ Under the Missing column, you may notice:
    * **Episode mismatch** - This will usually indicate missing episodes from your TV Show. Check the [TVDB](https://www.thetvdb.com/) and/or [TMDB](https://www.themoviedb.org/?language=en) listings for the show to determine which episodes are missing from your library.
    * **Guid problem found, please refresh metadata, or sort order not avail at cloud provider**
       * This may indicate that 'Refresh Metadata' is required for the TV Show.
-      * It may also indicate that you may need to `Edit TV Show > Advanced > Episode Ordering` and change it from 'Library default' to any of the other options, The Movie Database (Aired), The TVDB (Aired), etc...
+      * It may also indicate that you may need to `Edit TV Show > Advanced > Episode Ordering` and change it from `Library default` to any of the other options, The Movie Database (Aired), The TVDB (Aired), etc...
 
 ***
 
