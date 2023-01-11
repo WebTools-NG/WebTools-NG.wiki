@@ -22,7 +22,7 @@ You can download the latest installer package for `Windows/Mac/Linux` from [late
 
 **Note:** _this package is intended for use on desktop PC's/Laptops and is NOT intended to be used on a NAS of any description._
 
-Download the `WebTools-NG.appimage` package from the WebTools-NG Github page using Firefox or any other browser.
+Download the `WebTools-NG.appimage` package from the [WebTools-NG Github](https://github.com/WebTools-NG/WebTools-NG/releases/latest) page using Firefox or any other browser.
 
 Then, navigate to the downloads folder, right click on the package and select Properties. On the Permissions tab, enable `Allow executing file as program`.
 
