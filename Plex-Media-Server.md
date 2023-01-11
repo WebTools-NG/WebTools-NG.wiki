@@ -8,7 +8,7 @@ As detailed above, you may select one of the sub-modules from the menu on the le
 
 * [[Butler Scheduled Tasks|Butler Scheduled Tasks]]
 * [[Find Media|Find Media]]
-* [[Server Settings|Server Settings]] (For Advanced Users Only!)
+* [[Server Settings|Server Settings]] (Advanced Users Only!)
 * [[View State Copy|View State Copy]]
 
 Please see the above pages for more details regarding each of the sub modules.
