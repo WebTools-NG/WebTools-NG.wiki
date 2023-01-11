@@ -87,9 +87,7 @@ You may try re-matching the series in Plex or you may Plex Dance the series. You
 
   * There's a warning, when opening the .dmg file on a Mac, stating it is untrusted
   * This is due to the fact, that the WebTools-NG application is not signed. We sadly, do not the have money to pay an annual fee to Apple just to satisfy this requirement in MacOS.
-  * To work around it, please view this [page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
-  * To avoid this issue, hit the `Donate` button below, so we can gather enough money for an Apple Developer Membership
-
+  * To work around it, please see [Open a Mac app from an unidentified developer](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
 
 ## Docker
 
