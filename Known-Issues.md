@@ -36,7 +36,7 @@ See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for
   * When exporting to XLSX, and the library is very large, there's a possibility that it may never finish
   * This is due to the way we currently handle XLSX, where everything is held in memory
     * See: [GitHub Issue #331](https://github.com/WebTools-NG/WebTools-NG/issues/331)
-    * **Note:** _exporting to a CSV file is fine, so if exporting very large libraries, use only CSV for now_  
+    * **Note:** _Exporting to a CSV file is fine, so if exporting very large libraries, use only CSV for now_  
     **Note:** _Exporting as XLSX is currently disabled_
 
 * **Outputting the Sort Title**
