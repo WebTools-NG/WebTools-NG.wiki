@@ -52,7 +52,7 @@ Enter your Plex Username, Plex Password and if you have enabled 2FA for Plex, en
 
 This is an alternative login method. Use this method instead of the traditional login method found on the User tab.
 
-Click on the Token tab (top left corner of the login dialogue):
+Click on the `Token` tab (top left corner of the login dialogue):
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/login-with-token-01.png)
 
