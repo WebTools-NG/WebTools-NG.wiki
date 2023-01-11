@@ -46,7 +46,7 @@ To create a custom level of your very own, follow the steps below:
 
 ***
 
-See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page to create a custom level and exporting Art & Posters from a Movies library.  
+See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page to create a custom level and export Art & Posters from a Movies library.  
 See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page to set the default column separator for Microsoft Excel in Windows 10.  
 See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for details on importing a .csv file into Microsoft Excel.
 
