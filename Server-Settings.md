@@ -32,9 +32,8 @@ Then click on the `Select Settings Group` drop down menu and select the group of
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/serversettings/server-settings-02.png)
 
-Click on a settings group to select that group of settings.
-
 ***
+
 A list of settings should be displayed. Click on the name of a setting to open that setting's edit dialogue where you may enter a new value for the setting.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/serversettings/server-settings-03.png)
