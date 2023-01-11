@@ -5,9 +5,7 @@ Casper (aka [CPSO](https://forums.plex.tv/u/CPSO/summary)), a Plex community mem
 
 ***
 
-The Wiki and [website](https://webtools-ng.github.io/manual/index.html) were tossed together by Andy M (aka [trumpy81](https://github.com/trumpy81) on GitHub)
-
-The website template was supplied by [Free CSS](https://www.free-css.com/)
+The Wiki was tossed together by Andy M (aka [trumpy81](https://github.com/trumpy81) on GitHub)
 
 ***
 
