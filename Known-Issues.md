@@ -69,7 +69,7 @@ See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for
   * If you encounter something like this in your .csv/.xlsx file:  
 `7455 | Wonders of Life | TVDB Airing | **** ERROR **** | N/A | 5 | 1 | N/A | N/A | N/A | Guid problem found, please refresh metadata, or sort order not avail at cloud provider`  
 Then the issue may be that the show contains more than one database GUID.  
-You may try re-matching the series in Plex or you may Plex Dance the series. You may also try editing the show and set the `Advanced > Episode Ordering` for the show to either the TMDB or TVDB, as required.
+You may try re-matching the series in Plex or you may Plex Dance the series. You may also `Edit TV Show > Advanced > Episode Ordering` for the show to either the TMDB or TVDB, as required.
 * **Note:** _You should always make sure your TV Show files and folders are named correctly._  
 * **Note:** _Not all issues can be corrected due to the many other possible issues with your TV series._
 
