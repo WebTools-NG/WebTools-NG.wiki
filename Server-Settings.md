@@ -28,7 +28,7 @@ Select which filter settings you wish to use, `Show only hidden settings`, `Show
 
 ***
 
-Then click on the `Select Settings Group` drop down menu and scroll through the list of settings groups.
+Then click on the `Select Settings Group` drop down menu and select the group of settings you wish to view.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/serversettings/server-settings-02.png)
 
