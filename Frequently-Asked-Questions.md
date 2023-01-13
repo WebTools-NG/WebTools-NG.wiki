@@ -37,5 +37,5 @@ This is an ongoing list of questions we get asked frequently.
 
 ***
 
-[[Back|Known Issues]] | [[Next|About-US]]
+[[Back|Known Issues]] | [[Next|File Menu]]
 
