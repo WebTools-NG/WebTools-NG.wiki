@@ -29,17 +29,6 @@ alt="WebTools-NG Edit Custom Levels" width="400" height="275" border="10" /></a>
 
 ***
 
-### Locate the WebTools-NG system files
-
-Go to the File Menu > Open Log Directory. In Windows, this will open:  
-`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\logs`.
-
-Go back/up one folder to:  
-`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG`  
-to view all of the WebTools-NG system files.
-
-***
-
 ### How to determine the best fields to use in a Custom Level
 
 * **On the Custom Levels Page:**
@@ -128,6 +117,17 @@ This may also work for Open Office etc. (not tested).
    * Open WebTools-NG and click on Global Settings > [[Export Settings|Export Settings]] and change the `Delimiter between columns in CSV file (Use 9 for TAB)` to use the separator character you chose above.
 
 **Note:** _If any character other than the pipe | character is used for the List separator, and that character is contained within a Plex description field, it may cause the output file to be scrambled when opened in MS Excel, Libre Office, etc..._
+
+***
+
+### Locate the WebTools-NG system files
+
+Go to the File Menu > Open Log Directory. In Windows, this will open:  
+`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\logs`.
+
+Go back/up one folder to:  
+`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG`  
+to view all of the WebTools-NG system files.
 
 ***
 
