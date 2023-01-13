@@ -99,4 +99,4 @@ If you have the time, please consider signing up for [[Beta Testing|Beta Testing
 
 ***
 
-[[Back|Installing WebTools NG]] | [[Next|File Menu]]
+[[Back|Installing WebTools NG]] | [[Next|Download]]
