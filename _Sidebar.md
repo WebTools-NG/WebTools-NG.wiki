@@ -4,13 +4,7 @@
 * [[Installing WebTools-NG|Installing WebTools NG]]
 * [[Configure WebTools-NG|Configure WebTools NG]]
 
-### Menus
-* [[File Menu|File Menu]]
-* [[Edit Menu|Edit Menu]]
-* [[View Menu|View Menu]]
-* [[Help Menu|Help Menu]]
-
-### Tools
+### Tool Modules
 * [[Download|Download]]
     * [[Download Settings|Download Settings]]
 * [[ExportTools|ExportTools]]
@@ -42,6 +36,12 @@
 * [[WebTools-NG Forum|WebTools NG Forum]]
 * [[Known Issues|Known-Issues]]
 * [[Frequently Asked Questions (FAQ)|Frequently Asked Questions]]
+
+### Menus
+* [[File Menu|File Menu]]
+* [[Edit Menu|Edit Menu]]
+* [[View Menu|View Menu]]
+* [[Help Menu|Help Menu]]
 
 ### About Us
 * [[About Us|About Us]]
