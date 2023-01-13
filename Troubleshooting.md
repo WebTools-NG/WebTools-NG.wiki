@@ -12,7 +12,7 @@ To get decent logs, you need to reconfigure WebTools-NG, so after launch, go to 
 
 **Note:** _Remember to switch the **Log level to use (Change only if asked by the devs)** level back to **info**, since higher levels may have an impact on performance._
 
-## WebTools-NG system files
+## WebTools-NG logs & system files
 
 **For Windows**, go to the File Menu > Open Log Directory. This will open `C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\logs`.
 Go back/up one folder to `C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG` to view all of the WebTools-NG system files.
