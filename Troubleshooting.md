@@ -37,6 +37,18 @@ If importing a .csv file into Microsoft Excel and you find blank/missing fields 
 See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page to set the default column separator for Microsoft Excel in Windows 10.  
 See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for details on importing a .csv file into Microsoft Excel.
 
+***
+
+## Locate the WebTools-NG system files
+
+Go to the File Menu > Open Log Directory. In Windows, this will open:  
+`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\logs`.
+
+Go back/up one folder to:  
+`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG`  
+to view all of the WebTools-NG system files.
+
+***
 
 ## Beta Testing
 
