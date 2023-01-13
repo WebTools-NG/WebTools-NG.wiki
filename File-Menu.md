@@ -11,4 +11,4 @@ In the File Menu, you will find two important options.
 
 ***
 
-[[Back|Configure WebTools NG]] | [[Next|Edit Menu]]
+[[Back|Frequently Asked Questions]] | [[Next|Edit Menu]]
