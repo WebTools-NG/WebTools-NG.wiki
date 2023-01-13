@@ -120,15 +120,4 @@ This may also work for Open Office etc. (not tested).
 
 ***
 
-### Locate the WebTools-NG system files
-
-Go to the File Menu > Open Log Directory. In Windows, this will open:  
-`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\logs`.
-
-Go back/up one folder to:  
-`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG`  
-to view all of the WebTools-NG system files.
-
-***
-
 [[Back|Global Settings]] | [[Next|Troubleshooting]]
