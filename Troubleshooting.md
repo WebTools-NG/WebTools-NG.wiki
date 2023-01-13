@@ -39,7 +39,7 @@ See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for
 
 ***
 
-## Locate the WebTools-NG system files
+## WebTools-NG system files
 
 Go to the File Menu > Open Log Directory. In Windows, this will open:  
 `C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\logs`.
