@@ -31,7 +31,12 @@ alt="WebTools-NG Edit Custom Levels" width="400" height="275" border="10" /></a>
 
 ### Locate the WebTools-NG system files
 
-Go to the File Menu > Open Log Directory. In Windows, this will open `C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\logs`. Go back/up one folder to `C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG` to view all of the WebTools-NG system files.`
+Go to the File Menu > Open Log Directory. In Windows, this will open:  
+`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\logs`.
+
+Go back/up one folder to:  
+`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG`  
+to view all of the WebTools-NG system files.
 
 ***
 
