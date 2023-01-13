@@ -17,4 +17,4 @@ The <kbd>Copy</kbd> button will also allow you to copy those details to the clip
 
 ***
 
-[[Back|View Menu]] | [[Next|Download]]
+[[Back|View Menu]] | [[Next|About Us]]
