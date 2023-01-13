@@ -14,7 +14,7 @@ To get decent logs, you need to reconfigure WebTools-NG, so after launch, go to 
 
 ## WebTools-NG system files
 
-In Windows, go to the File Menu > Open Log Directory. This will open `C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\logs`.
+For Windows, go to the File Menu > Open Log Directory. This will open `C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\logs`.
 Go back/up one folder to `C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG` to view all of the WebTools-NG system files.
 
 For Ubuntu Linux, the logs are located at `home/.config/WebTools-NG/logs`. The system files are located at `home/.config/WebTools-NG`.
