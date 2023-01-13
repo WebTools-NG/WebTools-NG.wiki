@@ -12,6 +12,15 @@ To get decent logs, you need to reconfigure WebTools-NG, so after launch, go to 
 
 **Note:** _Remember to switch the **Log level to use (Change only if asked by the devs)** level back to **info**, since higher levels may have an impact on performance._
 
+## WebTools-NG system files
+
+Go to the File Menu > Open Log Directory. In Windows, this will open:  
+`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\logs`.
+
+Go back/up one folder to:  
+`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG`  
+to view all of the WebTools-NG system files.
+
 ## Download
 
 Make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
@@ -36,17 +45,6 @@ If importing a .csv file into Microsoft Excel and you find blank/missing fields 
 
 See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page to set the default column separator for Microsoft Excel in Windows 10.  
 See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for details on importing a .csv file into Microsoft Excel.
-
-***
-
-## WebTools-NG system files
-
-Go to the File Menu > Open Log Directory. In Windows, this will open:  
-`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\logs`.
-
-Go back/up one folder to:  
-`C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG`  
-to view all of the WebTools-NG system files.
 
 ***
 
