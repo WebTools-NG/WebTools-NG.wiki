@@ -120,4 +120,4 @@ This will alert you to any errors that you may encounter. We hope that will be n
 
 ***
 
-[[Back|Help-Menu]] | [[Next|Download Settings]]
+[[Back|Configure WebTools NG]] | [[Next|Download Settings]]
