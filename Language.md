@@ -45,7 +45,7 @@ Any assistance you provide will be greatly appreciated and acknowledged.
   * Then copy the string by holding down <kbd>CTRL</kbd> + <kbd>C</kbd> on your keyboard.
   * Paste the string by holding down <kbd>CTRL</kbd> + <kbd>V</kbd>, into the search box at POEditor and hit enter to search for the string. Then translate the string into your language.
   * You may use Google Translate or similar to help with the translation if needed.
-  * Try not to copy keywords such as `Language` in this case, when searching for the strings to translate.
+  * Try not to copy keywords such as `Language`, in this case, when searching for the strings to translate.
 ***
 
 <a href="https://poeditor.com/"><img alt="POEditor" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="50"></a>&nbsp;&nbsp;Thanks go to <a href="https://poeditor.com/">POEditor</a>, for providing translations for free, since we are a non profit, Open Source project.
