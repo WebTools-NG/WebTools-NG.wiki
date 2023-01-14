@@ -43,7 +43,7 @@ Any assistance you provide will be greatly appreciated and acknowledged.
   * Open WebTools-NG and highlight a string to translate by left clicking the mouse and dragging the pointer across the string to translate. Like so:
   * <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/language-highlight.png">
   * Then copy the string by holding down <kbd>CTRL</kbd> + <kbd>C</kbd> on your keyboard.
-  * Paste the string by holding down <kbd>CTRL</kbd> + <kbd>V</kbd>, into the search box at POEditor and then translate the string into your language.
+  * Paste the string by holding down <kbd>CTRL</kbd> + <kbd>V</kbd>, into the search box at POEditor and hit enter to search for the string. Then translate the string into your language.
   * You may use Google Translate or similar to help with the translation if needed.
   * Try not to copy keywords such as `Language` in this case, when searching for the strings to translate.
 ***
