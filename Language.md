@@ -16,7 +16,7 @@ If that is the case, then perhaps you could contribute to making WebTools-NG bet
 
 [<img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/translator.png">](Translator)
 
-We wish to thank you in advance for helping to make WebTools-NG the best app on the web, besides Plex Media Server of course <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/wink.png" width="18px"></a>
+We wish to thank you in advance for helping to make WebTools-NG the best app on the web, besides Plex Media Server of course <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/wink.png" width="18px">
 
 ## Translating WebTools-NG
 
@@ -39,6 +39,12 @@ Any assistance you provide will be greatly appreciated and acknowledged.
 * **How do I see my translations in action?**
   * The second you make a change on the translation site, it's active
   * To see it in WebTools-NG, go to the [Language](https://github.com/WebTools-NG/WebTools-NG/wiki/Language) page, and click on `Force download`
+* **How do I find a string to translate in POEditor?**
+  * Open WebTools-NG and highlight a string to translate by left clicking the mouse and dragging the pointer across the string to translate. Like so:
+  * <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/language-highlight.png">
+  * Then copy the string with <kbd>CTRL</kbd> + <kbd>C</kbd>
+  * Paste the string into the search box at POEditor and then translate the string into your language.
+  * You may use Google Translate or similar to help with the translation if needed.
 
 ***
 
