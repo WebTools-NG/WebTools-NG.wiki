@@ -42,8 +42,8 @@ Any assistance you provide will be greatly appreciated and acknowledged.
 * **How do I find a string to translate in POEditor?**
   * Open WebTools-NG and highlight a string to translate by left clicking the mouse and dragging the pointer across the string to translate. Like so:
   * <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/language-highlight.png">
-  * Then copy the string with <kbd>CTRL</kbd> + <kbd>C</kbd>
-  * Paste the string into the search box at POEditor and then translate the string into your language.
+  * Then copy the string by holding down <kbd>CTRL</kbd> + <kbd>C</kbd> on your keyboard.
+  * Paste the string by holding down <kbd>CTRL</kbd> + <kbd>V</kbd>, into the search box at POEditor and then translate the string into your language.
   * You may use Google Translate or similar to help with the translation if needed.
 
 ***
