@@ -2,8 +2,11 @@ On the language tab, you are able to select your preferred language from the dro
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/language-menu-drop-down.png)
 
-If the language you are using, is missing some translations, you may click on the Force Download button to force WebTools-NG to re-download your language for you.
-If there are still some translations missing, then we need your help, please sign up as a translator.
+If there are any updates to your chosen language then a friendly reminder may be shown after you log into WebTools-NG.
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/language-warning.png)
+
+If the language you are using has an update or is missing some translations, you may click on the Force Download button to force WebTools-NG to re-download your language for you. If there are still some translations missing, then we need your help, please sign up as a translator.
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/force-download.png)
 
