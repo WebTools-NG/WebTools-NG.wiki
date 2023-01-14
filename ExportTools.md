@@ -18,8 +18,7 @@ To customise the data output by ExportTools, click on ExportTools, then [[Custom
 
 See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for videos and more details on creating a Custom Level etc...
 
-See the link below for all available built-in levels for the ExportTools module.
-* [[All Built in Levels|All Built in Levels]]
+See the [[All Built in Levels|All Built in Levels]] page for all available built-in levels for the ExportTools module.
 
 ***
 
