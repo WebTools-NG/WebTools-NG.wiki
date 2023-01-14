@@ -40,7 +40,7 @@ Any assistance you provide will be greatly appreciated and acknowledged.
   * The second you make a change on the translation site, it's active
   * To see it in WebTools-NG, go to the [Language](https://github.com/WebTools-NG/WebTools-NG/wiki/Language) page, and click on `Force download`
 * **How do I find a string to translate in POEditor?**
-  * Open WebTools-NG and highlight a string to translate by left clicking the mouse and dragging the pointer across the string to translate. Like so:
+  * Open WebTools-NG and highlight a string to translate by left clicking the mouse and dragging the pointer across the string to translate.
   * <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/language-highlight.png">
   * Then copy the string by holding down <kbd>CTRL</kbd> + <kbd>C</kbd> on your keyboard.
   * Paste the string by holding down <kbd>CTRL</kbd> + <kbd>V</kbd>, into the search box at POEditor and hit enter to search for the string. Then translate the string into your language.
