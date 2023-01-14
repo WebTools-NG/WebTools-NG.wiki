@@ -18,6 +18,9 @@ To customise the data output by ExportTools, click on ExportTools, then [[Custom
 
 See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for videos and more details on creating a Custom Level etc...
 
+See the link below for all available built-in levels for the ExportTools module.
+* [[All Built in Levels|All Built in Levels]]
+
 ***
 
 To use the ExportTools module, make a selection from the `Select Export Type` drop down menu, select the type of library or playlist you wish to export. Then, from the `Select Sub Type` drop down menu, select the library sub type to use.
