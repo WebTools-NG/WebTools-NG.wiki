@@ -34,4 +34,38 @@ WebTools-NG may be configured to use many different languages, thanks to the man
 
 ***
 
+
+**Special thanks go to the following:**
+
+<a href="https://plex.tv/">
+    <img alt="Plex" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/plex-logo-2022-03.png" width="50">
+</a>
+<br>
+<a href="https://plex.tv/">Plex</a>, for providing the best multimedia server EVER!</a><br>
+You may download <a href="https://www.plex.tv/en-au/media-server-downloads">Plex Media Server</a> by clicking on the link.<br>
+<br>
+<a href="https://poeditor.com/">
+    <img alt="POEditor" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="50">
+</a>
+<br>
+<a href="https://poeditor.com/">POEditor</a>, for providing translations for free, since we are a non profit Open Source project.</a><br>
+Please sign up to <a href="https://poeditor.com/join/project?hash=yFjdfkDfup">POEditor</a> and translate WebTools-NG into your language.<br>
+<br>
+<a href="https://www.themoviedb.org/">
+    <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/tmdb-full.png" width="50">
+</a>
+<br>
+<a href="https://www.themoviedb.org/">The Movie Database</a>, for providing a very useful API for free, since we are a non profit Open Source project.</a><br>
+Please consider signing up to the <a href="https://www.themoviedb.org/signup">TMDB</a>.
+<br>
+<br>
+<a href="https://www.thetvdb.com/">
+    <img alt="TVDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/tvdb-logo.png" width="50">
+</a>
+<br>
+<a href="https://www.thetvdb.com/">The TV Database</a>, for providing a very useful API for free, since we are a non profit Open Source project.</a><br>   
+ Please consider subscribing to the <a href="https://thetvdb.com/subscribe">TVDB</a>.
+
+***
+
 [[Next|About WebTools NG]]
