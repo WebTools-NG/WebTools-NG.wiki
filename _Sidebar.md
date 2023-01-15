@@ -46,9 +46,6 @@
 ### About Us
 * [[About Us|About Us]]
 
-### Contact Us
-* [[Contact Us|Contact Us]]
-
 ### Licenses
 * [[Licenses|Licenses]]
 
