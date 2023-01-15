@@ -49,9 +49,6 @@
 ### Licenses
 * [[Licenses|Licenses]]
 
-### Disclaimer
-* [[Disclaimer|Disclaimer]]
-
 ### Beta Testing
 * [[Beta Testing|Beta Testing]]
 
