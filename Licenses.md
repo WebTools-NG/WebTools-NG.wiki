@@ -28,4 +28,4 @@ The Developers - WebTools-NG
 
 ***
 
-[[Back|About Us]] | [[Next|Disclaimer]]
+[[Back|About Us]] | [[Next|Beta Testing]]
