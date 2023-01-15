@@ -103,4 +103,4 @@ You may try re-matching the series in Plex or you may Plex Dance the series. You
 
 ***
 
-[[Back|WebTools-NG Forum]] | [[Next|Frequently Asked Questions]]
+[[Back|Troubleshooting]] | [[Next|Frequently Asked Questions]]
