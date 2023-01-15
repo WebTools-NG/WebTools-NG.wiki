@@ -64,4 +64,4 @@ From everyone here, thank you for using WebTools-NG. We hope you enjoy it and fi
 
 ***
 
-[[Back|Help Menu]] | [[Next|Contact Us]]
+[[Back|Help Menu]] | [[Next|Licenses]]
