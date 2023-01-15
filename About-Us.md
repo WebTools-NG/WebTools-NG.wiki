@@ -19,7 +19,7 @@ Language translations are provided by our friends at <img src="https://github.co
 
 To report any issues with WebTools-NG, please add a [WebTools-NG Issue Report](https://github.com/WebTools-NG/WebTools-NG/issues), thanks.
 
-If you have any questions or comments regarding WebTools-NG, we have a forum thread on the [Plex forums](https://forums.plex.tv/t/598539) where you can post your questions, comments or concerns.  
+If you have any questions or comments regarding WebTools-NG, we have a Plex [forum thread](https://forums.plex.tv/t/598539) where you can post your questions, comments or concerns.  
 
 To contact Tommy (dane22) please click on this [forum link](https://forums.plex.tv/u/dane22/summary).
 
