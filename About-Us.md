@@ -15,8 +15,6 @@ Please see the `About Us` page in the WebTools-NG program itself for a list of t
 
 Language translations are provided by our friends at <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="16" height="16" /> [POEditor](https://poeditor.com).
 
-***
-
 ## Contact Us
 
 To report any issues with WebTools-NG, please add a [WebTools-NG Issue Report](https://github.com/WebTools-NG/WebTools-NG/issues), thanks.  
