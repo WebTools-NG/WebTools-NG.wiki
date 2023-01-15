@@ -60,7 +60,7 @@ Enter your Plex Token and then click on `Sign In`. You will then be taken to the
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 
-**Note:** _Entering your Plex Token overrides the need to enter a password and a code to authenticate a 2FA login._
+**Note:** _Entering your Plex Token overrides the need to enter a username, password and a code to authenticate a 2FA login._
 
 
 ***
@@ -69,7 +69,7 @@ To find your Plex Token, see this page: [Finding a Plex authentication token](ht
 
 After installing WebTools-NG on your PC/Laptop, you may use the following method to open and log into your Plex account automatically.
 
-If you simply run the executable by double clicking on it, you'll be prompted for your plex.tv credentials, but as an alternative, you may open the program from the commandline/terminal and append the following to the command. This will open WebTools-NG without needing to enter a password or 2FA code.
+If you simply run the executable by double clicking on it, you'll be prompted for your plex.tv credentials, but as an alternative, you may open the program from the commandline/terminal and append the following to the command. This will open WebTools-NG without needing to enter a username, password or 2FA code.
 
 `X-Plex-Token=(Your_Plex_Token_Here)`
 
@@ -79,7 +79,7 @@ You should use this method with caution, particularly if you add the commands to
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 
-**Note:** _Using this method removes the need to enter a password & code for 2FA logins._
+**Note:** _Using this method removes the need to enter a username, password & code for 2FA logins._
 
 ***
 
@@ -95,7 +95,7 @@ The default installation folder is: `C:\Users\**Your User Name**\AppData\Local\P
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 
-**Note:** _Using this method removes the need to enter a password & code for 2FA logins._
+**Note:** _Using this method removes the need to enter a username, password & code for 2FA logins._
 
 ***
 
@@ -119,7 +119,7 @@ Alternatively, You may do the following on the Mac:
 
 To find your Plex Token, see this page: [Finding a Plex authentication token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 
-**Note:** _Using this method removes the need to enter a password & code for 2FA logins._
+**Note:** _Using this method removes the need to enter a username, password & code for 2FA logins._
 
 ***
 
