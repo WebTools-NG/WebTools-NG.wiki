@@ -4,4 +4,4 @@ You may read about this license at [Mozilla.org](https://www.mozilla.org/en-US/M
 
 ***
 
-[[Back|Contact Us]] | [[Next|Disclaimer]]
+[[Back|About Us]] | [[Next|Disclaimer]]
