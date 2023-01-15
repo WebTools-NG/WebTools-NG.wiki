@@ -56,4 +56,4 @@ If you have the time, please consider signing up for [[Beta Testing|Beta Testing
 
 ***
 
-[[Back|Help (Hints, Tips and Videos)]] | [[Next|WebTools-NG Forum]]
+[[Back|Help (Hints, Tips and Videos)]] | [[Next|Known Issues]]
