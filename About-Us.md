@@ -17,7 +17,7 @@ Language translations are provided by our friends at <img src="https://github.co
 
 ***
 
-### Contact Us
+## Contact Us
 
 To report any issues with WebTools-NG, please add a [WebTools-NG Issue Report](https://github.com/WebTools-NG/WebTools-NG/issues), thanks.  
 
