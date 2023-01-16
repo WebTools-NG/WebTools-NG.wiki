@@ -120,4 +120,4 @@ This may also work for Open Office etc. (not tested).
 
 ***
 
-[[Back|Global Settings]] | [[Next|Troubleshooting]]
+[[Back|Library Mapping]] | [[Next|Troubleshooting]]
