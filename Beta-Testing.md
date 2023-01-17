@@ -56,4 +56,4 @@ Thank You! 👍
 
 ***
 
-[[Back|Licenses]]
+[[Back|Legal]]
