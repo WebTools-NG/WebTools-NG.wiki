@@ -48,8 +48,8 @@
 ### Contact Us
 * [[Contact Us|About Us]]
 
-### Licenses
-* [[Licenses|Licenses]]
+### Legal
+* [[Legal|Legal]]
 
 ### Beta Testing
 * [[Beta Testing|Beta Testing]]
