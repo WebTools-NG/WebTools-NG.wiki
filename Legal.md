@@ -8,7 +8,7 @@ You may read about this license at [Mozilla.org](https://www.mozilla.org/en-US/M
 
 All care is taken in the preparation of the information and published materials on this Wiki. WebTools-NG does not make any representations or give any warranties in regard to the accuracy, reliability, completeness or suitablity for any particular purpose.
 
-This Wiki may contain hypertext links, frames or other references to other parties and their websites. WebTools-NG cannot control the contents of those other sites and make no warranty about the accuracy, timeliness or subject matter of the material located on those websites.
+This Wiki may contain hypertext links, frames or other references to other parties and their websites. WebTools-NG cannot control the content of those other sites and make no warranty about the accuracy, timeliness or subject matter of the material located on those websites.
 
 WebTools-NG do not necessarily approve of, endorse or sponsor any content or material on such websites.
 
