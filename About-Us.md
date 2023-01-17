@@ -9,12 +9,6 @@ The Wiki was tossed together by Andy M (aka [trumpy81](https://github.com/trumpy
 
 ***
 
-**Translators and Beta Testers**
-
-Please see the `About Us` page in the WebTools-NG program itself for a list of the Beta testers and Translators currently contributing to the development of WebTools-NG. We thank you all greatly!
-
-Language translations are provided by our friends at <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="16" height="16" /> [POEditor](https://poeditor.com).
-
 ## Contact Us
 
 To report any issues with WebTools-NG, please add a [WebTools-NG Issue Report](https://github.com/WebTools-NG/WebTools-NG/issues), thanks.
@@ -24,6 +18,15 @@ If you have any questions or comments regarding WebTools-NG, we have a Plex [for
 To contact Tommy (dane22) please click on this [forum link](https://forums.plex.tv/u/dane22/summary).
 
 **Note:** _Tommy is a busy man, so if you need to report an issue with WebTools-NG, please use the issue report link above. For any other enquiries, he's all ears, especially if you want to send him a Beer_ <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/wink.png" width="18" />
+
+***
+
+
+**Translators and Beta Testers**
+
+Please see the `About Us` page in the WebTools-NG program itself for a list of the Beta testers and Translators currently contributing to the development of WebTools-NG. We thank you all greatly!
+
+Language translations are provided by our friends at <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="16" height="16" /> [POEditor](https://poeditor.com).
 
 ***
 
