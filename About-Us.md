@@ -9,7 +9,7 @@ The Wiki was tossed together by Andy M (aka [trumpy81](https://github.com/trumpy
 
 ***
 
-## Contact Us
+### Contact Us
 
 To report any issues with WebTools-NG, please add a [WebTools-NG Issue Report](https://github.com/WebTools-NG/WebTools-NG/issues), thanks.
 
