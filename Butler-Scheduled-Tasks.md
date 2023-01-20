@@ -10,6 +10,8 @@ Before entering this module, make sure you have selected a server to work with. 
 
 <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/serversettings/butler-tasks-01.png" />
 
+***
+
 The Butler Scheduled Tasks module allows you to run any Butler tasks when you feel they need to be run.
 
 You may simply select any task you wish to run from the drop down menu and then click on the `Run selected task` button, the task you selected will then be run immediately.
