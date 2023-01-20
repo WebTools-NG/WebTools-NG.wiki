@@ -6,7 +6,7 @@ This module is the landing page for several sub-modules. You may select each of 
 
 ***
 
-As detailed above, you may select one of the sub-modules from the menu on the left of the window, below the Plex Media Server option, which will allow you to use any of the following sub-modules:
+As detailed above, you may select one of the sub-modules from the sidebar menu on the left of the window, below the Plex Media Server option, which will allow you to use any of the following sub-modules:
 
 * [[Butler Scheduled Tasks|Butler Scheduled Tasks]]
 * [[Find Media|Find Media]]
