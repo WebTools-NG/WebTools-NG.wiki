@@ -10,6 +10,8 @@ Before entering this module, select which server you wish to work with from the 
 
 <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/viewstatecopy/view-state-copy-01.png" />
 
+***
+
 After selecting the server to use, select the user to copy from, in the `Select User to copy from` drop down menu and select the user to copy to, from the `Select User to copy to` drop down menu.
 
 You may elect to enable the `Generate a report` option before clicking on the `Copy` button to initiate the transfer of the view state from one user to another.
