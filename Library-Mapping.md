@@ -29,7 +29,7 @@ The folder path shown under PMS is the folder path held in your Plex Media Serve
 The folder path shown under Workstation is the local filesystem folder path for your Plex Library.
 
 To change the folder path, click on the address shown under `PMS` or `Workstation`.  
-This will allow you to change the Workstation folder path so that it points to the correct location in your filesysytem.
+This will allow you to change the `Workstation` folder path so that it points to the correct location in your filesysytem.
 
 This may require you to enter the UNC (\\\Device Name\path\path) address for your NAS or other device into the file/folder dialogue.
 
