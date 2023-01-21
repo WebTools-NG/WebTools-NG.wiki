@@ -7,6 +7,8 @@ Please do NOT forget to configure the `Library Mapping` settings on the Global S
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/findmedia/find-media-01b.png)
 
+***
+
 * **Note: \* Click here for general settings regarding export \***
    * This link will take you to the Global Settings > [[Export Settings|Export Settings]] page so you may change the global settings there. The `Return` button on the Export Settings page will return you to the Find Media Settings page.
 * **Note: \* Click here for general settings regarding Library Mapping \***
