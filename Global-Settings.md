@@ -26,7 +26,7 @@ Setting up General Settings is also important for troubleshooting any problems y
 
 ***
 
-**Note:** _Resetting WebTools-NG to factory specs. will NOT reset your Plex Media Server settings. You will need to carefully reconfigure your Plex Media Server in the Plex Media Server - [[Server Settings|Server Settings]] module if you wish to reset your Plex Media Server._
+**Note:** _Resetting WebTools-NG to factory specs. will NOT reset your Plex Media Server settings. You will need to carefully reconfigure your Plex Media Server in the Plex Media Server > [[Server Settings|Server Settings]] module if you wish to reset your Plex Media Server._
 
 ***
 
