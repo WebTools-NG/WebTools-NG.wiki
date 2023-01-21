@@ -1,4 +1,4 @@
-To access the module, click on Plex Media Server, then click on `View State Copy` below it.
+To access the module, click on `Plex Media Server` on the sidebar menu, then click on the `View State Copy` menu item below it.
 
 ***
 
