@@ -2,7 +2,7 @@
 
 ***
 
-To access the module, click on Plex Media Server, then click on `Server Settings` below it.
+To access the module, click on `Plex Media Server` on the sidebar menu, then click on the `Server Settings` menu item below it.
 
 ***
 
