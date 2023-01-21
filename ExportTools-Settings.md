@@ -2,6 +2,8 @@ You may click on the Settings button in the top right corner of the [[ExportTool
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/et-settings-01b.png)
 
+***
+
 * **Note: \* Click here for general settings regarding export \***
    * This link will take you to the Global Settings > [[Export Settings|Export Settings]] page so you may change the export settings there. The `Return` button on the Export Settings page will return you to the ExportTools Settings page. The `Return to ExportTools` button will return you to the ExportTools module page.
 * **Poster width * height**
