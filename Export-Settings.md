@@ -10,6 +10,8 @@ The message will no longer display once you have configured the `Select Export D
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/02-exporttools-settings-01.png)
 
+***
+
 * **Select Export Directory**
    * This option will allow you to select a folder for any output files to be stored in. A WebTools-NG folder will be created in your desired location and inside of the WebTools-NG folder, a module folder will be created, EG: ExportTools.
 * **Select Date/Time Format**
