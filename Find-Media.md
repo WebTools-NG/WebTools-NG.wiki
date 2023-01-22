@@ -23,13 +23,18 @@ Please check the [[Find Media Settings|Find Media Settings]] <img src="https://g
 
 Click on the `Select Media Library` drop down menu and select the library you wish to work with.
 
-**Note:** _Make sure you go to the Global Settings -> [[Library Mapping|Library Mapping]] page and configure the folder path correctly, if needed._
-
 Once the library has been selected above, click on the `Run` button to find any missing media.
 
 The progress will be displayed in the `Status:` box.
 
-Check the .csv and/or .xlsx file to see the list of missing files.
+***
+
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/findmedia/find-media-01c.png)
+
+**Note:** _You may see the message shown above if you have not configured the folder path, go to the Global Settings > [[Library Mapping|Library Mapping]] page and configure or correct the folder path._
+
+***
+Check the .csv and/or .xlsx file to see the list of missing files. If there are no missing files, then the .csv and/or .xlsx file will be empty.
 
 ***
 
