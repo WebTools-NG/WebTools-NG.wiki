@@ -34,7 +34,7 @@ The progress will be displayed in the `Status:` box.
 **Note:** _You may see the message shown above if you have not configured the folder path, go to the Global Settings > [[Library Mapping|Library Mapping]] page and configure or correct the folder path._
 
 ***
-Check the .csv and/or .xlsx file to see the list of missing files. If there are no missing files, then the .csv and/or .xlsx file will be empty.
+Check the .csv and/or .xlsx file to see the list of missing files. If there are no missing files, then the .csv and/or .xlsx file may be empty.
 
 ***
 
