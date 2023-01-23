@@ -1,4 +1,4 @@
-To install WebTools-NG, simply download the package required for your PC/Laptop's OS (`Windows/Mac/Linux`).
+To install WebTools-NG, simply download the package required for your PC/Laptop's OS, `Windows`, `Mac` or `Linux`.
 
 After downloading the WebTools-NG Installer package, install the package as required by your OS.
 
@@ -14,7 +14,7 @@ Set the appropriate executable permissions for the WebTools-NG.appimage package.
 After installation, double click on the icon found on your Desktop, Applications folder or  
 Downloads folder, to open WebTools-NG.
 
-You can download the latest installer package for `Windows/Mac/Linux` from [latest releases](https://github.com/WebTools-NG/WebTools-NG/releases/latest).
+You can download the latest installer package for `Windows`, `Mac` or `Linux` from [latest releases](https://github.com/WebTools-NG/WebTools-NG/releases/latest).
 
 ***
 
