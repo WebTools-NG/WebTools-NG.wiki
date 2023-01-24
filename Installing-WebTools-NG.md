@@ -24,9 +24,9 @@ You may download the latest installer package for `Windows`, `Mac` or `Linux` fr
 
 Download the `WebTools-NG.appimage` package from the latest [releases](https://github.com/WebTools-NG/WebTools-NG/releases/latest) page using Firefox or any other browser.
 
-Then, navigate to the downloads folder, right click on the package and select Properties. On the Permissions tab, enable `Allow executing file as program`.
+Navigate to the downloads folder, right click on the package and select Properties. On the Permissions tab, enable `Allow executing file as program`.
 
-Then simply right click on the package and select `Run as program` to open WebTools-NG.
+Right click on the package and select `Run as program` to open WebTools-NG.
 
 You may move the .appimage package to any location you wish.
 
