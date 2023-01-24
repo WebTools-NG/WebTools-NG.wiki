@@ -36,9 +36,6 @@ Any assistance you provide will be greatly appreciated and acknowledged.
 * **Any catches?**
   * Yes <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/wink.png" width="18px"></a>
   * If after 14 days, you have not made any translations or otherwise contributed, you may be deleted from the list of credits, so only active translators will receive any credit
-* **How do I see my translations in action?**
-  * The second you make a change on the translation site, it's active
-  * To see it in WebTools-NG, go to the [Language](https://github.com/WebTools-NG/WebTools-NG/wiki/Language) page, and click on `Force download`
 * **How do I find a string to translate in POEditor?**
   * Open WebTools-NG and highlight a string to translate by left clicking the mouse and dragging the pointer across the string to translate.
   * The text should now be highlighted in blue, as shown below:
@@ -47,6 +44,10 @@ Any assistance you provide will be greatly appreciated and acknowledged.
   * Hold down <kbd>CTRL</kbd> + <kbd>V</kbd> to paste the string into the search box at POEditor and hit <kbd>ENTER</kbd> to search for the string. Then translate the string into your language.
   * You may use Google Translate or similar to help with the translation if needed.
   * Try not to copy keywords such as `Language`, in this case, when searching for the strings to translate.
+* **How do I see my translations in action?**
+  * The second you make a change on the translation site, it's active
+  * To see it in WebTools-NG, go to the [Language](https://github.com/WebTools-NG/WebTools-NG/wiki/Language) page, and click on `Force download`
+
 ***
 
 <a href="https://poeditor.com/"><img alt="POEditor" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/poeditor.png" width="50"></a>&nbsp;&nbsp;Thanks go to <a href="https://poeditor.com/">POEditor</a>, for providing translations for free, since we are a non profit, Open Source project.
