@@ -29,9 +29,9 @@ The progress will be displayed in the `Status:` box.
 
 ***
 
-![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/findmedia/find-media-01c.png)
+**Note:** _You may see the message shown below if you have not configured the folder path, go to the Global Settings > [[Library Mapping|Library Mapping]] page and configure or correct the folder path._
 
-**Note:** _You may see the message shown above if you have not configured the folder path, go to the Global Settings > [[Library Mapping|Library Mapping]] page and configure or correct the folder path._
+![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/findmedia/find-media-01c.png)
 
 ***
 Check the .csv and/or .xlsx file to see the list of missing files. If there are no missing files, then the .csv and/or .xlsx file may be empty.
