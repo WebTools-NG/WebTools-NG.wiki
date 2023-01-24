@@ -45,7 +45,7 @@ The Plex.TV module allows you to discover some details about the people you shar
 
 ***
 
-**Note:** _Before you can use WebTools-NG you need to sign in. A Sign in with plex.tv dialogue will open and you can enter your Plex username, password and 2FA code (If you enabled 2FA in Plex). For security reasons, the password and 2FA code will NOT be saved._
+**Note:** _Before you can use WebTools-NG you need to sign in. A Sign in with plex.tv dialogue will open and you may enter your Plex username, password and 2FA code (If you enabled 2FA in Plex). For security reasons, the password and 2FA code will NOT be saved._
 
 _Also note, that we currently **ONLY** support authorisation using your plex.tv credentials, and **NOT** using a Google or Facebook login._
 
