@@ -1,6 +1,7 @@
-This page outlines the various settings in Plex Media Server and their use.
+This page outlines the various Advanced/Hidden settings found in Plex Media Server, and their use.
 
-For more information regarding these settings, please visit the [Plex Advanced/Hidden server settings](https://support.plex.tv/articles/201105343-advanced-hidden-server-settings/) page or ask on the [Plex Forums](https://forums.plex.tv/) if you wish to know more about these hidden/advanced settings.
+For more information regarding these settings, please visit the <a href="https://support.plex.tv/articles/201105343-advanced-hidden-server-settings/">Plex Advanced/Hidden server settings</a> page or ask on the <a href="https://forums.plex.tv/">Plex Forums</a> if you wish to know more about these Advanced/Hidden settings.
+
 
 ***
 
