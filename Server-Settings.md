@@ -14,7 +14,7 @@ To access the module, click on `Plex Media Server` on the sidebar menu, then cli
 
 If you are unsure what these settings do, then please leave them alone, as you may easily misconfigure your Plex Media Server and render it inoperable.
 
-For more information regarding these settings, please visit the [Plex Advanced/Hidden server settings](https://support.plex.tv/articles/201105343-advanced-hidden-server-settings/) page or ask on the [Plex Forums](https://forums.plex.tv/) if you wish to know more about these hidden/advanced settings.
+For more information regarding these settings, please visit the [Plex Advanced/Hidden server settings](https://support.plex.tv/articles/201105343-advanced-hidden-server-settings/) page or ask on the [Plex Forums](https://forums.plex.tv/) if you wish to know more about these Advanced/Hidden settings.
 
 If you do make any changes, make sure you document exactly what was changed and where the change is located, so you may undo any changes you made, if/when needed.
 
