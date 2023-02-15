@@ -16,20 +16,19 @@ WebTools-NG contains several handy modules that will assist you in maintaining a
 
 The Tool modules that are currently available in WebTools-NG include the following:
 
-## Download
-
+## <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/download.png" width="32"> Download
 The Download module allows you to download media from any server that is shared with you, without transcoding the file/s at all.
 
 The server owner MUST grant you download rights and you will need to have an active Plex Pass in order to use this module.
 
-## ExportTools
+## <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/export-tools-01.png" width="32"> ExportTools
 ExportTools allows you to output a .csv and/or .xlsx file that contains a full list of your selected Plex library contents.
 
 This is handy for diagnosing problems with your Plex library or if you simply want to see what information Plex holds about your media.
 
 It may show missing files, mis-identified files or any number of other data that may be useful in checking the health of your Plex library and it's media.
 
-## Plex Media Server
+## <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/plex-logo.png" width="32"> Plex Media Server
 The Plex Media Server module is a landing page for several sub-modules including:
 
 * [[Butler Scheduled Tasks|Butler Scheduled Tasks]]
@@ -39,7 +38,7 @@ The Plex Media Server module is a landing page for several sub-modules including
 
 You may select the sub-module you wish to use from the menu on the left of the window, below the Plex Media Server module.
 
-## Plex.TV
+## <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/plex-tv.png" width="32"> Plex.TV
 
 The Plex.TV module allows you to discover some details about the people you share your server/s with.
 
