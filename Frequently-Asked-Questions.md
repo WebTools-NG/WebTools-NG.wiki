@@ -2,7 +2,7 @@ This is an ongoing list of questions we get asked frequently.
 
 ***
 
-### WebTools-NG
+### <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/webtools-48-ng.png" width="32"> WebTools-NG
 
 * **What is WebTools-NG?**
   * See the [[About WebTools-NG|About WebTools NG]] page for more details
@@ -22,7 +22,7 @@ This is an ongoing list of questions we get asked frequently.
 
 ***
 
-### ExportTools  
+### <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/export-tools-01.png" width="32"> ExportTools  
 * **Why is a CSV file generated, when I selected to export to xlsx?**
   * The CSV file is used to generate the xlsx file, and as such, it is necessary
 * **ExportTools module is missing a field**
@@ -30,7 +30,7 @@ This is an ongoing list of questions we get asked frequently.
 
 ***
 
-### Commandline execution (Automation)
+### <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/windows-cmd.png" width="32"> Commandline execution (Automation)
   * Currently, this is not supported
     * See [GitHub Issue #370](https://github.com/WebTools-NG/WebTools-NG/issues/370) for any progress regarding Automation
 
