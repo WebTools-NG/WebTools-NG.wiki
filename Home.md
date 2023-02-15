@@ -1,4 +1,4 @@
-# <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/webtools-48-ng.png" width="32"> Welcome to the WebTools-NG help Wiki
+# <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/webtools-48-ng.png" width="32"> Welcome to the WebTools-NG Help Wiki
 
 ![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/wtng-logo.png)
 
