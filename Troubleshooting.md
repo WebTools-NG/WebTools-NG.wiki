@@ -12,7 +12,7 @@ To get decent logs, you need to reconfigure WebTools-NG, so after launch, go to 
 
 **Note:** _Remember to switch the **Log level to use (Change only if asked by the devs)** level back to **info**, since higher levels may have an impact on performance._
 
-## WebTools-NG logs & system files
+## <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/webtools-48-ng.png" width="32"> WebTools-NG logs & system files
 
 **For Windows**, go to the File Menu > Open Log Directory. This will open `C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\logs`.
 Go back/up one folder to `C:\Users\**Your User Name**\AppData\Roaming\WebTools-NG\` to view all of the WebTools-NG system files.
@@ -23,7 +23,7 @@ The system files are located at `~Library/Application Support/WebTools-NG/`.
 **For Ubuntu Linux**, the logs are located at `home/.config/WebTools-NG/logs`. The system files are located at `home/.config/WebTools-NG/`.
 The locations will be similar in other Linux distributions.
 
-## Download
+## <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/download.png" width="32"> Download
 
 Make sure you have selected a server to work with. Most operations will fail if you have not selected a server.
 
@@ -39,7 +39,7 @@ If any of the methods above fail, then you should check your network connection.
 
 You should also exercise some patience, as this may only be a temporary situation.
  
-## Microsoft Excel
+## <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/microsoft-excel.png" width="32"> Microsoft Excel
 
 If importing a .csv file into Microsoft Excel and you find blank/missing fields or the text formatting is messed up, open the .csv file using a plain text editor and confirm the data is actually missing before submitting a Github Issue report, thanks. We highly recommend you use Libre Office instead, it is free.
 
@@ -50,7 +50,7 @@ See the [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]] page for
 
 ***
 
-## Beta Testing
+## <img alt="TMDB" src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/beta.png" width="32"> Beta Testing
 
 If you have the time, please consider signing up for [[Beta Testing|Beta Testing]].
 
