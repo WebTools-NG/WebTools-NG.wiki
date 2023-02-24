@@ -22,7 +22,7 @@ After selecting a task and clicking on `Run Task`, you may see the following dia
 
 <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/general/butler-dialogue.png">
 
-Open Plex/Web and click on the activity icon (top right of window) to see any messages displayed there.
+Open Plex/Web and click on the activity icon <img src="https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/icons/activity.png"> (top right of window) to see any messages displayed there.
 
 ***
 
