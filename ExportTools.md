@@ -54,6 +54,8 @@ After clicking on the Export Media button, you may be presented with the followi
 
 _If you select the `Sub Type` to be Playlists, then you are not able to select anything in the `Select Media Library` drop down menu and the output will be a complete list of all of your existing playlists, but not their contents._
 
+_It should also be noted that some `Smart` playlists may not output any results at all._
+
 **Note:** _If you select Library in the `Select Export Type` menu and then select `Libraries` in the `Select Sub Type` menu, there will be no selections available in the `Select Media Library` or `Export Level` menus, as the Library selection will output the definitions of your Libraries and NOT their contents._
 
 ***
