@@ -21,7 +21,7 @@ To create a custom level of your very own, follow the steps below:
 <br>![](https://github.com/WebTools-NG/WebTools-NG/blob/master/wiki/modules/exporttools/save-custom-level.png)
    * It is a good idea to include the library type or field type/s in the name of your Custom Level, so you don't forget which library type or fields your Custom Level is intended to output.
    * Click on `Save` when you are done.
-   * Make sure your 'Custom Level' is selected in the `Custom Level` drop down menu.
+   * Make sure your 'Custom Level' is selected in the `Custom Level` drop down menu on the ExportTools page.
 * **Available fields**
    * Scroll down to `Available fields` and select a field you wish to include in your Custom Level from the list of available fields.
    * Click and hold the left mouse button on your selected field and drag it to the `Custom fields` box on the right.
@@ -43,6 +43,18 @@ To create a custom level of your very own, follow the steps below:
 **Note:** _When exporting Art and/or Posters, do note that the art and/or posters may not be in the specified resolution. This is due to the way Plex exports the images. The resolution may depend on the image resolution and aspect ratio of the images that your Plex Media Server has stored and the image resolution and aspect ratio you have specified in the settings._
 
 **Note:** _If you choose to output the `Sort Title` field, then be aware it may not be populated, because Plex tend to generate this field on the fly in Plex/Web and it may not be captured by ExportTools._
+
+***
+
+### To Edit a Custom Level
+
+To edit a Custom Level, go to the Custom Levels page.
+
+Select the type of export you wish to use from the **Select type to customise** drop down menu, then select a previously saved Custom Level from the **Custom Level** drop down menu.
+
+Now, you may add or remove any of the **Available fields** to or from the **Custom fields** area.
+
+Click on **Save level** when you are done editing the Custom Level.
 
 ***
 
