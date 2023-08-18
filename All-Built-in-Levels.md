@@ -2,6 +2,9 @@
 
 You may use these built-in levels to export your media data.
 
+The following tables show the `Media Type`, the `Level number` followed by the included levels for each built-in level and media type.
+The built-in level `All`, includes all possible levels for that media type.
+
 | Audio Albums     | Audio Artists     | Audio Tracks       | Movies                | TV Shows                  | TV Episodes      |
 | :---:            | :---:             | :---:              | :---:                 | :---:                     | :---:            |
 | **Level 1**      | **Level 1**       | **Level 1**        | **Level 1**           | **Level 1**               | **Level 1**      |
