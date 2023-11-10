@@ -4,7 +4,7 @@
 * [[Installing WebTools-NG|Installing WebTools NG]]
 * [[Configure WebTools-NG|Configure WebTools NG]]
 
-### Tool Modules
+## Tool Modules
 * [[Download|Download]]
     * [[Download Settings|Download Settings]]
 * [[ExportTools|ExportTools]]
@@ -22,7 +22,7 @@
     * [[View State Copy|View State Copy]] 
 * [[Plex.TV|Plex.TV]]
 
-### Options
+## Options
 * [[Language|Language]]
 * [[Global Settings|Global Settings]]
     * [[General Settings|General Settings]]
@@ -30,29 +30,29 @@
     * [[PMS Settings|PMS Settings]]
     * [[Library Mapping|Library Mapping]]
 
-### Help
+## Help
 * [[Help (Hints, Tips and Videos)|Help (Hints, Tips and Videos)]]
 * [[Troubleshooting|Troubleshooting]]
 * [[Known Issues|Known-Issues]]
 * [[Frequently Asked Questions (FAQ)|Frequently Asked Questions]]
 
-### Menus
+## Menus
 * [[File Menu|File Menu]]
 * [[Edit Menu|Edit Menu]]
 * [[View Menu|View Menu]]
 * [[Help Menu|Help Menu]]
 
-### About Us
+## About Us
 * [[About Us|About Us]]
 
-### Contact Us
+## Contact Us
 * [[Contact Us|About Us]]
 
-### Legal
+## Legal
 * [[Legal|Legal]]
 
-### Beta Testing
+## Beta Testing
 * [[Beta Testing|Beta Testing]]
 
-### Changelog
+## Changelog
 * [[Changelog|https://github.com/WebTools-NG/WebTools-NG/blob/master/CHANGELOG.md]]
