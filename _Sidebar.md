@@ -4,7 +4,7 @@
 * [[Installing WebTools-NG|Installing WebTools NG]]
 * [[Configure WebTools-NG|Configure WebTools NG]]
 
-## Tool Modules
+**Tool Modules**
 * [[Download|Download]]
     * [[Download Settings|Download Settings]]
 * [[ExportTools|ExportTools]]
