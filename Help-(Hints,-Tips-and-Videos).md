@@ -74,7 +74,7 @@ Under the Missing column, you may notice:
 * The Text Import Wizard will open
 * Click on `Delimited` and checkmark `My data has headers`
 * Click `Next`
-* Under `Delimiters`, deselect Tab and then select `Other` and input the separator `|` (the default character or use the character you used in [[Export Settings|Export Settings]])
+* Under `Delimiters`, deselect Tab and then select `Other` and input the separator `|` (the default character or use the character you used in Global Settings > [[Export Settings|Export Settings]])
 * Click `Next`
 * Select `Text`
 * In the preview window, you should see the data in appropriate columns
