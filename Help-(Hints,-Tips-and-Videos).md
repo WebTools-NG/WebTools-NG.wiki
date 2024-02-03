@@ -72,8 +72,9 @@ Under the Missing column, you may notice:
 * Navigate to the folder containing the file
 * Select the file and click on `Import`
 * The Text Import Wizard will open
-* Click on `Delimited` and checkmark `My data has headers`
+* Click on `Delimited`
 * In the `File origin:` drop down menu, select `65001 : Unicode (UTF-8)`
+* Checkmark `My data has headers`
 * Click `Next`
 * Under `Delimiters`, deselect Tab and then select `Other` and input the separator `|` (the default character or use the character you used in Global Settings > [[Export Settings|Export Settings]])
 * Click `Next`
